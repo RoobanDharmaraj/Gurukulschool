@@ -87,6 +87,12 @@ export const whyChooseUs = [
   },
 ] as const;
 
+export const schoolAnnouncements = [
+  "Cambridge curriculum: Nursery to Grade 5",
+  "Olympiad exams",
+  ...whyChooseUs.slice(2).map(({ title }) => title),
+];
+
 export const familyConversations = [
   {
     number: "01",

@@ -1,5 +1,6 @@
 import { SchoolAbout, SchoolFamilies } from "@/components/school/school-about";
 import { SchoolWhyChooseUs } from "@/components/school/school-why-choose-us";
+import { SchoolHighlightsTicker } from "@/components/school/school-highlights-ticker";
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
@@ -71,6 +72,7 @@ export default function HeritagePage() {
             </span>
           </div>
         </section>
+        <SchoolHighlightsTicker />
         <div className={styles.heritagePillars}>
           <div className={styles.wrap}>
             {[
