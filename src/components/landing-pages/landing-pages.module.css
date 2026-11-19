@@ -1768,6 +1768,22 @@
 .groveLife .inlineLink {
   margin-top: 25px;
 }
+.landingLife .groveLife p {
+  color: #5c6b58;
+  font-size: 1rem;
+}
+.landingLife .groveLife .kicker {
+  font-size: 0.875rem;
+}
+.landingLife .inlineLink {
+  min-height: 48px;
+  padding-block: 10px;
+  font-size: 0.875rem;
+}
+.landingLife .inlineLink:focus-visible {
+  outline: 2px solid #516b41;
+  outline-offset: 5px;
+}
 .grove .admissionCta {
   background: #123e35;
   color: #f5f4e8;

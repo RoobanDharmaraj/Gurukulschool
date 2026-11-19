@@ -8,6 +8,7 @@ import {
   ArrowUpRight,
   BookOpen,
   HeartHandshake,
+  Leaf,
   Phone,
   ShieldCheck,
 } from "lucide-react";
@@ -106,28 +107,34 @@ export default function HeritagePage() {
         <HeritageAbout />
         <SchoolWhyChooseUs />
         <HeritageLearning />
-        <section className={styles.section} id="life">
-          <div className={`${styles.wrap} ${styles.heritageLife}`}>
-            <Photo {...images.community} />
+        <section
+          className={`${styles.section} ${styles.grove} ${styles.landingLife}`}
+          id="life"
+          aria-labelledby="school-life-title"
+        >
+          <div className={`${styles.wrap} ${styles.groveLife}`}>
+            <div className={styles.groveLifePhotos}>
+              <Photo {...images.children} />
+              <Photo {...images.classroom} />
+              <span aria-hidden="true">
+                <Leaf size={32} strokeWidth={1.2} />
+              </span>
+            </div>
             <div>
-              <span className={styles.kicker}>BEYOND THE TEXTBOOK</span>
-              <h2>
-                Learning to do well.
+              <span className={styles.kicker}>LIFE, IN ALL ITS COLOURS</span>
+              <h2 id="school-life-title">
+                More than a<br />
+                timetable.
                 <br />
-                <em>Growing to do good.</em>
+                <em>A place to thrive.</em>
               </h2>
               <p>
-                From an assembly that brings everyone together to a conversation
-                that sparks a new idea, the school day is full of small lessons
-                in respect, curiosity and community.
+                The rhythm of a school day makes space for more than lessons.
+                For art and stories, questions and quiet thought, friendship and
+                shared celebrations.
               </p>
-              <ul>
-                <li>Academic foundations & thoughtful preparation</li>
-                <li>Art, reading & cultural expression</li>
-                <li>Teamwork, participation & everyday responsibility</li>
-              </ul>
               <Link href="/campus/" className={styles.inlineLink}>
-                Discover school life <ArrowUpRight size={16} />
+                A glimpse of school life
               </Link>
             </div>
           </div>
