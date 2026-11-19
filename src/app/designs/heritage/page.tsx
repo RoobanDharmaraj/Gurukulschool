@@ -1,8 +1,5 @@
-import {
-  SchoolAbout,
-  SchoolPurpose,
-  SchoolFamilies,
-} from "@/components/school/school-about";
+import { SchoolAbout, SchoolFamilies } from "@/components/school/school-about";
+import { SchoolWhyChooseUs } from "@/components/school/school-why-choose-us";
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
@@ -104,7 +101,7 @@ export default function HeritagePage() {
           </div>
         </div>
         <SchoolAbout variant="heritage" />
-        <SchoolPurpose variant="heritage" />
+        <SchoolWhyChooseUs />
         <HeritageLearning />
         <section className={styles.section} id="life">
           <div className={`${styles.wrap} ${styles.heritageLife}`}>

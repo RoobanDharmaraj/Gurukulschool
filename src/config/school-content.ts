@@ -48,6 +48,45 @@ export const schoolPurpose = [
   },
 ];
 
+export const whyChooseUs = [
+  {
+    title: "Cambridge foundations",
+    description:
+      "An enquiry-led curriculum from Nursery to Grade 5 that nurtures curiosity, understanding and confident learning.",
+    icon: "curriculum",
+  },
+  {
+    title: "Olympiad opportunities",
+    description:
+      "Olympiad exams encourage children to stretch their thinking, solve problems and enjoy an academic challenge.",
+    icon: "olympiad",
+  },
+  {
+    title: "Learning by doing",
+    description:
+      "Stories, creative projects and hands-on discovery help children connect classroom ideas with the world around them.",
+    icon: "discovery",
+  },
+  {
+    title: "Character & confidence",
+    description:
+      "Kindness, respect and responsibility are part of everyday learning, helping children grow in confidence and care for others.",
+    icon: "character",
+  },
+  {
+    title: "Room to be themselves",
+    description:
+      "Art, movement and imagination make space for individual interests, creative expression and a growing sense of independence.",
+    icon: "creativity",
+  },
+  {
+    title: "Families as partners",
+    description:
+      "Open conversations and a close partnership with parents help us understand each child and support their next steps together.",
+    icon: "families",
+  },
+] as const;
+
 export const familyConversations = [
   {
     number: "01",
