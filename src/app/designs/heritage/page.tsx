@@ -1,4 +1,5 @@
 import { HeritageFamilies } from "@/components/school/heritage-families";
+import { HeritageAdmissions } from "@/components/school/heritage-admissions";
 import { HeritageAbout } from "@/components/school/heritage-about";
 import { SchoolWhyChooseUs } from "@/components/school/school-why-choose-us";
 import { SchoolHighlightsTicker } from "@/components/school/school-highlights-ticker";
@@ -16,11 +17,7 @@ import { DesignHeader } from "@/components/landing-pages/design-header";
 import { TopHeader } from "@/components/layout/top-header";
 import { AdmissionsPopup } from "@/components/landing-pages/admissions-popup";
 import { HeritageLearning } from "@/components/landing-pages/heritage-learning";
-import {
-  AdmissionCta,
-  DesignFooter,
-  Photo,
-} from "@/components/landing-pages/shared";
+import { DesignFooter, Photo } from "@/components/landing-pages/shared";
 import { indianSchoolImages as images } from "@/config/designs";
 import styles from "@/components/landing-pages/landing-pages.module.css";
 
@@ -140,15 +137,7 @@ export default function HeritagePage() {
         <SchoolWhyChooseUs />
         <HeritageLearning />
         <HeritageFamilies />
-        <AdmissionCta
-          title={
-            <>
-              A meaningful education
-              <br />
-              starts with a conversation.
-            </>
-          }
-        />
+        <HeritageAdmissions />
       </main>
       <DesignFooter variant="heritage" />
       <AdmissionsPopup />
