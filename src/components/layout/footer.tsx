@@ -1,5 +1,5 @@
-import { SchoolFooter } from "@/components/layout/school-footer";
+import { SiteFooter } from "@/components/layout/site-footer";
 
 export function Footer() {
-  return <SchoolFooter />;
+  return <SiteFooter />;
 }

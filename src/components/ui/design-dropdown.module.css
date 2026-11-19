@@ -138,14 +138,15 @@
   background: var(--paper, var(--ivory, #f8f7f1));
 }
 .footer .trigger {
-  font-size: 8px;
-  gap: 6px;
-  padding: 0;
-  line-height: 1.8;
+  min-height: 44px;
+  font-size: 0.875rem;
+  gap: 8px;
+  padding: 8px 0;
+  line-height: 1.5;
 }
 .footer .trigger > svg {
-  width: 11px;
-  height: 11px;
+  width: 14px;
+  height: 14px;
 }
 .footer .panel {
   top: auto;
@@ -155,11 +156,11 @@
 }
 @media (max-width: 520px) {
   .footer .trigger {
-    font-size: 7px;
+    font-size: 0.875rem;
   }
   .footer .panel {
-    right: auto;
-    left: 0;
+    right: 0;
+    left: auto;
     width: 280px;
   }
   .mobile .trigger {

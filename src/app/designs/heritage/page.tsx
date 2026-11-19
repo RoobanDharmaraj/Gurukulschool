@@ -1,6 +1,9 @@
-import { HeritageFamilies } from "@/components/school/heritage-families";
+import { LandingGallery } from "@/components/sections/landing-gallery";
 import { HeritageAdmissions } from "@/components/school/heritage-admissions";
 import { EnrichmentProgrammes } from "@/components/school/enrichment-programmes";
+import { UpdatesBoard } from "@/components/sections/updates-board";
+import { SchoolLeadership } from "@/components/school/school-leadership";
+import { SchoolStatistics } from "@/components/school/school-statistics";
 import { HeritageAbout } from "@/components/school/heritage-about";
 import { SchoolWhyChooseUs } from "@/components/school/school-why-choose-us";
 import { SchoolHighlightsTicker } from "@/components/school/school-highlights-ticker";
@@ -18,7 +21,7 @@ import { DesignHeader } from "@/components/landing-pages/design-header";
 import { TopHeader } from "@/components/layout/top-header";
 import { AdmissionsPopup } from "@/components/landing-pages/admissions-popup";
 import { HeritageLearning } from "@/components/landing-pages/heritage-learning";
-import { DesignFooter, Photo } from "@/components/landing-pages/shared";
+import { Photo } from "@/components/landing-pages/shared";
 import { indianSchoolImages as images } from "@/config/designs";
 import styles from "@/components/landing-pages/landing-pages.module.css";
 
@@ -73,6 +76,7 @@ export default function HeritagePage() {
           </div>
         </section>
         <SchoolHighlightsTicker />
+        <SchoolStatistics />
         <div className={styles.heritagePillars}>
           <div className={styles.wrap}>
             {[
@@ -136,12 +140,13 @@ export default function HeritagePage() {
           </div>
         </section>
         <SchoolWhyChooseUs />
+        <SchoolLeadership />
         <HeritageLearning />
         <EnrichmentProgrammes />
-        <HeritageFamilies />
+        <UpdatesBoard preview />
+        <LandingGallery />
         <HeritageAdmissions />
       </main>
-      <DesignFooter variant="heritage" />
       <AdmissionsPopup />
     </div>
   );

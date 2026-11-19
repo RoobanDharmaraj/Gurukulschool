@@ -8,6 +8,7 @@ import "@fontsource/dm-serif-display/400-italic.css";
 import "./globals.css";
 import { ScrollReveal } from "@/components/layout/scroll-reveal";
 import { SchoolChatbot } from "@/components/chatbot/school-chatbot";
+import { Footer } from "@/components/layout/footer";
 import { school } from "@/config/school";
 
 export const metadata: Metadata = {
@@ -53,6 +54,7 @@ export default function RootLayout({
           Skip to content
         </a>
         {children}
+        <Footer />
         <SchoolChatbot />
         <ScrollReveal />
       </body>

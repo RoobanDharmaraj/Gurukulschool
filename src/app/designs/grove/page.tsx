@@ -16,7 +16,6 @@ import {
 import { DesignHeader } from "@/components/landing-pages/design-header";
 import {
   AdmissionCta,
-  DesignFooter,
   Photo,
   StageCards,
 } from "@/components/landing-pages/shared";
@@ -134,7 +133,6 @@ export default function GrovePage() {
           }
         />
       </main>
-      <DesignFooter variant="grove" />
     </div>
   );
 }

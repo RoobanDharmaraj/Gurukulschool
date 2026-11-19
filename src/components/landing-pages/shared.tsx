@@ -1,4 +1,3 @@
-import { SchoolFooter } from "@/components/layout/school-footer";
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -9,7 +8,7 @@ import {
   Sparkles,
   Sprout,
 } from "lucide-react";
-import { schoolStages, type DesignSlug } from "@/config/designs";
+import { schoolStages } from "@/config/designs";
 import styles from "./landing-pages.module.css";
 
 export function StageIcon({ name }: { name: string }) {
@@ -77,10 +76,6 @@ export function AdmissionCta({
     </section>
   );
 }
-export function DesignFooter({ variant }: { variant: DesignSlug }) {
-  return <SchoolFooter variant={variant} />;
-}
-
 export function Photo({
   src,
   alt,

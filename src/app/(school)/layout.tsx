@@ -1,5 +1,4 @@
 import { Header } from "@/components/layout/header";
-import { Footer } from "@/components/layout/footer";
 
 export default function SchoolLayout({
   children,
@@ -10,7 +9,6 @@ export default function SchoolLayout({
     <>
       <Header />
       <main id="main">{children}</main>
-      <Footer />
     </>
   );
 }
