@@ -7,7 +7,7 @@ import { school } from "@/config/school";
 export const metadata: Metadata = {
   title: "Our school",
   description:
-    "Get to know Oakfield School, Bengaluru: a sample LKG–Class 12 school built around curiosity, care and belonging.",
+    "Get to know Gurukul School, Bengaluru: a sample LKG–Class 12 school built around curiosity, care and belonging.",
   alternates: { canonical: "/about/" },
 };
 export default function AboutPage() {
@@ -15,7 +15,7 @@ export default function AboutPage() {
     <>
       <PageHero
         breadcrumb="Our school"
-        label="THE OAKFIELD WAY"
+        label="THE GURUKUL WAY"
         title={
           <>
             A little care.
@@ -43,7 +43,7 @@ export default function AboutPage() {
               with <em>belonging.</em>
             </h2>
             <p>
-              Oakfield is a fictional school concept for families in Bengaluru,
+              Gurukul is a fictional school concept for families in Bengaluru,
               offering a learning journey from LKG to Class 12. Our vision
               brings academic learning, creativity and the everyday practice of
               kindness together.

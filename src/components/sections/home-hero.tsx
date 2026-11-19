@@ -30,7 +30,7 @@ export function HomeHero() {
             href="/admissions/"
             className={`button button-green ${styles.primary}`}
           >
-            Discover Oakfield <ArrowUpRight size={18} />
+            Discover Gurukul <ArrowUpRight size={18} />
           </Link>
           <a href="#our-story" className={styles.secondary}>
             <span>

@@ -10,7 +10,7 @@ test("school chatbot matches questions, falls back, resets and supports the keyb
     exact: true,
   });
   await launcher.click();
-  const chat = page.getByRole("dialog", { name: "Ask Oakfield" });
+  const chat = page.getByRole("dialog", { name: "Ask Gurukul" });
   const input = chat.getByRole("textbox", { name: "Your school question" });
   const log = chat.getByRole("log");
   await expect(input).toBeFocused();
@@ -48,7 +48,7 @@ test("school chatbot matches questions, falls back, resets and supports the keyb
   await expect(log).not.toContainText(
     "does not publish a verified fee schedule",
   );
-  await expect(log).toContainText("Hello! Welcome to Oakfield School");
+  await expect(log).toContainText("Hello! Welcome to Gurukul School");
   await expect(input).toBeFocused();
   await chat.getByRole("button", { name: "Admissions", exact: true }).click();
   await expect(log).toContainText(
@@ -61,7 +61,7 @@ test("school chatbot matches questions, falls back, resets and supports the keyb
   await log.getByRole("link", { name: "Send an admission enquiry" }).click();
   await page.waitForURL("**/contact/#enquiry");
   await expect(
-    page.getByRole("dialog", { name: "Ask Oakfield" }),
+    page.getByRole("dialog", { name: "Ask Gurukul" }),
   ).not.toBeVisible();
   await expect(page.getByLabel("Parent / guardian name")).toBeVisible();
 });
@@ -79,7 +79,7 @@ test("chatbot is available on alternative homepages and remains within the viewp
     await page
       .getByRole("button", { name: "Open school chatbot", exact: true })
       .click();
-    const chat = page.getByRole("dialog", { name: "Ask Oakfield" });
+    const chat = page.getByRole("dialog", { name: "Ask Gurukul" });
     const bounds = await chat.boundingBox();
     const viewport = page.viewportSize()!;
     expect(bounds!.x).toBeGreaterThanOrEqual(0);

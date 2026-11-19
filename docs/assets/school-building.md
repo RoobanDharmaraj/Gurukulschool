@@ -3,7 +3,7 @@
 - Asset: `public/images/school-building.png`
 - Creation: built-in image-generation tool, new image, transparent background.
 - Use: decorative architectural backdrop in `src/components/school/school-about.tsx`.
-- Subject: a fictional Indian school. This image does not document an actual Oakfield campus.
+- Subject: a fictional Indian school. This image does not document an actual Gurukul campus.
 - The original generated file remains at its generation location; the website consumes the copy inside this repository.
 
 ## Generation prompt

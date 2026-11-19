@@ -37,13 +37,13 @@ export function DesignHeader({ variant }: { variant: DesignSlug }) {
         <Link
           href={variant === "heritage" ? "/" : `/designs/${variant}/`}
           className={styles.wordmark}
-          aria-label="Oakfield School landing page"
+          aria-label="Gurukul School landing page"
         >
           <span className={styles.brandSymbol}>
             <Mark size={27} strokeWidth={1.35} />
           </span>
           <span>
-            Oakfield<span>SCHOOL · BENGALURU</span>
+            Gurukul<span>SCHOOL · BENGALURU</span>
           </span>
         </Link>
         <nav

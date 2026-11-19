@@ -24,7 +24,7 @@ import styles from "@/components/landing-pages/landing-pages.module.css";
 export const metadata: Metadata = {
   title: "Home 2",
   description:
-    "A classic Indian school landing page in navy and gold, for Oakfield School, Bengaluru. LKG to Class 12.",
+    "A classic Indian school landing page in navy and gold, for Gurukul School, Bengaluru. LKG to Class 12.",
   alternates: { canonical: "/designs/heritage/" },
 };
 
@@ -67,7 +67,7 @@ export default function HeritagePage() {
               </a>
             </div>
             <span className={styles.heritageHeroCaption}>
-              THE OAKFIELD WAY / LEARN WITH PURPOSE. LIVE WITH CHARACTER.
+              THE GURUKUL WAY / LEARN WITH PURPOSE. LIVE WITH CHARACTER.
             </span>
           </div>
         </section>

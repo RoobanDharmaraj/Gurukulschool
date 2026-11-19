@@ -1,4 +1,4 @@
-# Oakfield School
+# Gurukul School
 
 A custom Next.js website for a fictional Indian school in Bengaluru, from LKG to Class 12. Built with TypeScript, Tailwind CSS, locally hosted fonts and reusable components. Includes the original school website plus four independently designed landing pages. No blog or CMS is included.
 
@@ -28,7 +28,7 @@ Both pages are linked from desktop and mobile menus and the footer, and included
 
 ## School chatbot
 
-The floating **Ask Oakfield** chatbot is available across the site. Its questions, answer text, matching phrases, suggested questions and fallback message live in `src/data/school-chatbot.json`. Edit that file to update the knowledge base, then rebuild. Answers use the school details currently available; replace unconfirmed details with verified information as it becomes available.
+The floating **Ask Gurukul** chatbot is available across the site. Its questions, answer text, matching phrases, suggested questions and fallback message live in `src/data/school-chatbot.json`. Edit that file to update the knowledge base, then rebuild. Answers use the school details currently available; replace unconfirmed details with verified information as it becomes available.
 
 Matching runs locally in `src/lib/school-chatbot.ts`. It handles full and partial questions, punctuation, common spelling variants and class-number context. Low-confidence or ambiguous questions receive the stored fallback with a Contact link. The chatbot uses no external AI service and keeps the conversation only in memory; refreshing the page clears it. **Start a new chat** clears it immediately.
 
@@ -96,13 +96,13 @@ Every page has a title, description and canonical URL. Sitemap, robots, social s
 
 ## Photography
 
-Images are stored locally, so visitors do not make image requests to third-party sites. Photographs are illustrative stock photographs and do not depict an actual Oakfield campus. The Indian school images used on the current pages are:
+Images are stored locally, so visitors do not make image requests to third-party sites. Photographs are illustrative stock photographs and do not depict an actual Gurukul campus. The Indian school images used on the current pages are:
 
 - `india-children.jpg`: Akshaya Patra, [Pixabay](https://pixabay.com/photos/children-india-education-classroom-876543/), Pixabay Content License.
 - `india-classroom.jpg`: Haseeb Modi, [Unsplash](https://unsplash.com/photos/a-group-of-children-sitting-at-desks-in-a-classroom-OcDJhBm8Jnc), Unsplash License. Depicts a classroom in Chennai, used illustratively.
 - `india-community.jpg`: Rohan Batra, [Pexels](https://www.pexels.com/photo/happy-school-children-in-india-celebrating-together-40582287/), Pexels License.
 
-`public/images/school-building.png` is an original illustrative image made with the built-in image-generation tool. It depicts a fictional Indian school and is not a photograph of an actual Oakfield campus. Its transparent background lets it sit behind the About section in each colour scheme. The full generation prompt and asset notes are in [docs/assets/school-building.md](docs/assets/school-building.md).
+`public/images/school-building.png` is an original illustrative image made with the built-in image-generation tool. It depicts a fictional Indian school and is not a photograph of an actual Gurukul campus. Its transparent background lets it sit behind the About section in each colour scheme. The full generation prompt and asset notes are in [docs/assets/school-building.md](docs/assets/school-building.md).
 
 Other supporting stock images and original source assets retained in the project:
 

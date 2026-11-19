@@ -12,7 +12,7 @@ export default function NotFound() {
       </h1>
       <p>That page doesn’t seem to be here.</p>
       <Link className="button button-green" href="/">
-        Back to Oakfield
+        Back to Gurukul
         <ArrowUpRight size={18} />
       </Link>
     </main>

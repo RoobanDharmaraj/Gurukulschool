@@ -27,7 +27,7 @@ import styles from "@/components/landing-pages/landing-pages.module.css";
 export const metadata: Metadata = {
   title: "Horizon",
   description:
-    "A bold, contemporary Indian school landing page for curious minds at Oakfield School, Bengaluru.",
+    "A bold, contemporary Indian school landing page for curious minds at Gurukul School, Bengaluru.",
   alternates: { canonical: "/designs/horizon/" },
 };
 export default function HorizonPage() {
@@ -57,7 +57,7 @@ export default function HorizonPage() {
               with curiosity at its heart.
             </p>
             <a href="#admissions" className={styles.primaryButton}>
-              Let’s explore Oakfield <ArrowUpRight size={19} />
+              Let’s explore Gurukul <ArrowUpRight size={19} />
             </a>
             <div className={styles.horizonFoot}>
               <ArrowDownRight size={23} />

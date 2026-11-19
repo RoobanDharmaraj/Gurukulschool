@@ -44,7 +44,7 @@ export function SchoolDay() {
     <section className={styles.section} aria-labelledby="school-day-title">
       <div className={`container ${styles.layout}`}>
         <div className={styles.intro} data-animate>
-          <span className={styles.eyebrow}>EVERYDAY AT OAKFIELD</span>
+          <span className={styles.eyebrow}>EVERYDAY AT GURUKUL</span>
           <h2 id="school-day-title">
             A school day,
             <br />

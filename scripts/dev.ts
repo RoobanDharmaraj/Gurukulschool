@@ -85,7 +85,7 @@ const server = createServer(async (incoming, outgoing) => {
 });
 server.listen(port, host, () =>
   console.log(
-    `\nOakfield School ${production ? "production" : "development"} preview\nLocal: http://${host}:${port}\n`,
+    `\nGurukul School ${production ? "production" : "development"} preview\nLocal: http://${host}:${port}\n`,
   ),
 );
 for (const signal of ["SIGINT", "SIGTERM"] as const)

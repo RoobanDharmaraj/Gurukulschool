@@ -4,7 +4,7 @@ export type SchoolFaq = (typeof knowledge.faqs)[number];
 
 // Ignore conversational filler, but keep topic words and class numbers.
 const stopWords = new Set(
-  "a an the is are am was were be been being do does did can could would should will i we you your yours my our us me it its for to of in on at by with and or about please tell know want need some any what which how school oakfield child children student students offer offered provide provided available detail details information much there have has get regarding like learn learning".split(
+  "a an the is are am was were be been being do does did can could would should will i we you your yours my our us me it its for to of in on at by with and or about please tell know want need some any what which how school gurukul child children student students offer offered provide provided available detail details information much there have has get regarding like learn learning".split(
     " ",
   ),
 );

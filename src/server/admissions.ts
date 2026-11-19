@@ -137,7 +137,7 @@ export async function handleAdmission(
         from: env.ADMISSIONS_FROM_EMAIL,
         to: [env.ADMISSIONS_TO_EMAIL],
         reply_to: data.email,
-        subject: `${data.enquiryType} · ${data.grade} · Oakfield School`,
+        subject: `${data.enquiryType} · ${data.grade} · Gurukul School`,
         text: lines.join("\n\n"),
         html: `<h2>New school enquiry</h2>${lines.map((line) => `<p>${escape(line)}</p>`).join("")}`,
       }),

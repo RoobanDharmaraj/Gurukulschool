@@ -5,16 +5,16 @@ import { Admissions } from "@/components/sections/admissions";
 import { SchoolDay } from "@/components/sections/school-day";
 
 export const metadata: Metadata = {
-  title: "Life at Oakfield",
+  title: "Life at Gurukul",
   description:
-    "Discover a vision for school life at Oakfield, Bengaluru: learning, creativity, books and outdoor exploration.",
+    "Discover a vision for school life at Gurukul, Bengaluru: learning, creativity, books and outdoor exploration.",
   alternates: { canonical: "/campus/" },
 };
 export default function CampusPage() {
   return (
     <>
       <PageHero
-        breadcrumb="Life at Oakfield"
+        breadcrumb="Life at Gurukul"
         label="A DAY FULL OF POSSIBILITY"
         title={
           <>

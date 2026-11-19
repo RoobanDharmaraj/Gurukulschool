@@ -7,7 +7,7 @@ import { Faq } from "@/components/sections/faq";
 export const metadata: Metadata = {
   title: "Admissions & school visits",
   description:
-    "Start an admission enquiry for LKG–Class 12 at Oakfield School, Bengaluru, or request a school visit.",
+    "Start an admission enquiry for LKG–Class 12 at Gurukul School, Bengaluru, or request a school visit.",
   alternates: { canonical: "/admissions/" },
 };
 const steps = [

@@ -27,7 +27,7 @@ import styles from "@/components/landing-pages/landing-pages.module.css";
 export const metadata: Metadata = {
   title: "Home 4",
   description:
-    "A warm and playful Indian school landing page for Oakfield School, Bengaluru, from LKG to Class 12.",
+    "A warm and playful Indian school landing page for Gurukul School, Bengaluru, from LKG to Class 12.",
   alternates: { canonical: "/designs/bloom/" },
 };
 export default function BloomPage() {

@@ -173,7 +173,7 @@ export function SchoolFooter({
           </div>
         </div>
         <div className={styles.wordmarkBand} aria-hidden="true">
-          <span>oakfield</span>
+          <span>gurukul</span>
           <Mark className={styles.wordmarkIcon} strokeWidth={0.8} />
           <span className={styles.wordmarkCaption}>
             A PLACE TO BELONG. A WORLD TO DISCOVER.

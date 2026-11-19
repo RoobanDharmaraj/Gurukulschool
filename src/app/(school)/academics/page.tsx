@@ -9,7 +9,7 @@ import { Admissions } from "@/components/sections/admissions";
 export const metadata: Metadata = {
   title: "Learning from LKG to Class 12",
   description:
-    "Explore the early years, primary, middle and senior school learning stages at Oakfield School, Bengaluru.",
+    "Explore the early years, primary, middle and senior school learning stages at Gurukul School, Bengaluru.",
   alternates: { canonical: "/academics/" },
 };
 export default function AcademicsPage() {

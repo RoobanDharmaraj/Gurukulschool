@@ -5,7 +5,7 @@ export function Brand({ light = false }: { light?: boolean }) {
     <Link
       href="/"
       className={`brand ${light ? "brand-light" : ""}`}
-      aria-label="Oakfield School home"
+      aria-label="Gurukul School home"
     >
       <svg
         className="brand-mark"
@@ -31,7 +31,7 @@ export function Brand({ light = false }: { light?: boolean }) {
         />
       </svg>
       <span className="brand-text">
-        oakfield<span>S C H O O L · B E N G A L U R U</span>
+        gurukul<span>S C H O O L · B E N G A L U R U</span>
       </span>
     </Link>
   );

@@ -26,7 +26,7 @@ import styles from "@/components/landing-pages/landing-pages.module.css";
 export const metadata: Metadata = {
   title: "Home 3",
   description:
-    "A calm, nature-inspired Indian school landing page for Oakfield School, Bengaluru. Rooted in care, LKG to Class 12.",
+    "A calm, nature-inspired Indian school landing page for Gurukul School, Bengaluru. Rooted in care, LKG to Class 12.",
   alternates: { canonical: "/designs/grove/" },
 };
 export default function GrovePage() {
@@ -51,7 +51,7 @@ export default function GrovePage() {
               An Indian school journey from LKG to Class 12.
             </p>
             <a href="#admissions" className={styles.primaryButton}>
-              Find your place at Oakfield <ArrowUpRight size={17} />
+              Find your place at Gurukul <ArrowUpRight size={17} />
             </a>
             <div className={styles.grovePanorama}>
               <Photo {...images.classroom} priority sizes="100vw" />

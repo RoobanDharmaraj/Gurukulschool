@@ -13,11 +13,11 @@ import { school } from "@/config/school";
 export const metadata: Metadata = {
   metadataBase: new URL(school.siteUrl),
   title: {
-    default: "Oakfield School, Bengaluru | A place to grow, LKG–Class 12",
-    template: "%s | Oakfield School, Bengaluru",
+    default: "Gurukul School, Bengaluru | A place to grow, LKG–Class 12",
+    template: "%s | Gurukul School, Bengaluru",
   },
   description:
-    "Discover Oakfield School in Bengaluru. Explore our learning journey from LKG to Class 12, school life, and admission enquiries. A sample school website.",
+    "Discover Gurukul School in Bengaluru. Explore our learning journey from LKG to Class 12, school life, and admission enquiries. A sample school website.",
   openGraph: {
     type: "website",
     locale: "en_IN",

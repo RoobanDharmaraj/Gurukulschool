@@ -86,7 +86,7 @@ export function SchoolChatbot() {
               <Sprout size={25} strokeWidth={1.4} />
             </span>
             <div className={styles.heading}>
-              <h2 id={`${id}-title`}>Ask Oakfield</h2>
+              <h2 id={`${id}-title`}>Ask Gurukul</h2>
               <p>School & academic help</p>
             </div>
             <button
@@ -128,7 +128,7 @@ export function SchoolChatbot() {
                 className={`${styles.message} ${styles[message.role]}`}
               >
                 <span className={styles.speaker}>
-                  {message.role === "user" ? "You" : "Oakfield guide"}
+                  {message.role === "user" ? "You" : "Gurukul guide"}
                 </span>
                 <p>{message.text}</p>
                 {message.link && (
@@ -206,7 +206,7 @@ export function SchoolChatbot() {
         ) : (
           <>
             <MessageCircle size={23} strokeWidth={1.6} />
-            <span>Ask Oakfield</span>
+            <span>Ask Gurukul</span>
           </>
         )}
       </button>

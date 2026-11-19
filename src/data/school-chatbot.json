@@ -1,5 +1,5 @@
 {
-  "welcome": "Hello! Welcome to Oakfield School. I can help with classes, academics, admissions and school life. What would you like to know?",
+  "welcome": "Hello! Welcome to Gurukul School. I can help with classes, academics, admissions and school life. What would you like to know?",
   "fallback": "I couldn’t find a clear answer to that question. I can help with school and academic questions, such as admissions, classes, subjects and school life. For anything else, please contact the school team.",
   "suggestions": [
     { "label": "Admissions", "question": "How do I apply for admission?" },
@@ -33,7 +33,7 @@
         "school photographs",
         "photo gallery"
       ],
-      "answer": "Visit the Gallery to explore photographs grouped into Learning, Creativity and Community. Select an image to open the photo viewer. These are illustrative sample photographs, rather than verified images of an Oakfield campus.",
+      "answer": "Visit the Gallery to explore photographs grouped into Learning, Creativity and Community. Select an image to open the photo viewer. These are illustrative sample photographs, rather than verified images of an Gurukul campus.",
       "link": { "label": "Open the gallery", "href": "/gallery/" }
     },
     {
@@ -68,7 +68,7 @@
         "kindergarten to class 12",
         "which standards"
       ],
-      "answer": "Oakfield’s school journey runs from LKG and UKG through Classes 1–12. The four learning stages are early years, primary, middle and senior school. Please confirm places for your preferred class with the school.",
+      "answer": "Gurukul’s school journey runs from LKG and UKG through Classes 1–12. The four learning stages are early years, primary, middle and senior school. Please confirm places for your preferred class with the school.",
       "link": { "label": "Explore the learning stages", "href": "/academics/" }
     },
     {
@@ -232,7 +232,7 @@
     },
     {
       "id": "location",
-      "question": "Where is Oakfield School located?",
+      "question": "Where is Gurukul School located?",
       "phrases": [
         "location",
         "located",
@@ -243,7 +243,7 @@
         "directions",
         "map"
       ],
-      "answer": "Oakfield is presented as a school in Bengaluru, Karnataka, India. A verified street address has not been added. Please contact the school to confirm the exact address and directions before planning a visit.",
+      "answer": "Gurukul is presented as a school in Bengaluru, Karnataka, India. A verified street address has not been added. Please contact the school to confirm the exact address and directions before planning a visit.",
       "link": { "label": "Contact the school", "href": "/contact/" }
     },
     {
@@ -367,7 +367,7 @@
         "school life"
       ],
       "answer": "Our vision for school life makes room for creativity, reading, movement, teamwork and discovery beyond lessons. Please confirm the current activities, facilities and class-wise arrangements with the school.",
-      "link": { "label": "Explore life at Oakfield", "href": "/campus/" }
+      "link": { "label": "Explore life at Gurukul", "href": "/campus/" }
     },
     {
       "id": "languages",
@@ -441,12 +441,12 @@
         "values",
         "vision",
         "mission",
-        "about oakfield",
+        "about gurukul",
         "school philosophy",
         "indian values"
       ],
-      "answer": "Oakfield’s vision brings Indian values and an enquiring approach to learning together. It emphasises knowledge with character, confidence with kindness, responsibility and a close partnership with families.",
-      "link": { "label": "Get to know Oakfield", "href": "/about/" }
+      "answer": "Gurukul’s vision brings Indian values and an enquiring approach to learning together. It emphasises knowledge with character, confidence with kindness, responsibility and a close partnership with families.",
+      "link": { "label": "Get to know Gurukul", "href": "/about/" }
     }
   ]
 }

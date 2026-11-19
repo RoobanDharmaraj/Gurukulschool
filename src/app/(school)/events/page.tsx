@@ -5,7 +5,7 @@ import { UpdatesBoard } from "@/components/sections/updates-board";
 export const metadata: Metadata = {
   title: "Events & Notices",
   description:
-    "Explore Oakfield School’s sample events and notice board, with community activities, academic updates and information for families in Bengaluru.",
+    "Explore Gurukul School’s sample events and notice board, with community activities, academic updates and information for families in Bengaluru.",
   alternates: { canonical: "/events/" },
 };
 

@@ -8,7 +8,7 @@ import { school } from "@/config/school";
 export const metadata: Metadata = {
   title: "Contact & admission enquiries",
   description:
-    "Get in touch about Oakfield School, Bengaluru. Enquire about LKG–Class 12 admissions or request a campus visit.",
+    "Get in touch about Gurukul School, Bengaluru. Enquire about LKG–Class 12 admissions or request a campus visit.",
   alternates: { canonical: "/contact/" },
 };
 export default function ContactPage() {

@@ -18,7 +18,7 @@ test("all school pages have working routes, titles and canonical URLs", async ({
     const response = await page.goto(route);
     expect(response?.status()).toBe(200);
     await expect(page.locator("h1")).toBeVisible();
-    await expect(page).toHaveTitle(/Oakfield School/);
+    await expect(page).toHaveTitle(/Gurukul School/);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
       "href",
       new RegExp(`${route}$`),

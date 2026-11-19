@@ -1,7 +1,7 @@
 // All school-specific content lives here. This is a fictional demonstration school.
 export const school = {
-  name: "Oakfield School",
-  shortName: "Oakfield",
+  name: "Gurukul School",
+  shortName: "Gurukul",
   location: "Bengaluru, Karnataka",
   grades: "LKG – Class 12",
   tagline: "Rooted in care. Growing with curiosity.",
@@ -20,7 +20,7 @@ export const school = {
 export const navigation = [
   { label: "Our school", href: "/about/" },
   { label: "Learning", href: "/academics/" },
-  { label: "Life at Oakfield", href: "/campus/" },
+  { label: "Life at Gurukul", href: "/campus/" },
   { label: "Admissions", href: "/admissions/" },
   { label: "Events & Notices", href: "/events/" },
   { label: "Gallery", href: "/gallery/" },
