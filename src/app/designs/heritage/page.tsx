@@ -105,8 +105,6 @@ export default function HeritagePage() {
           </div>
         </div>
         <HeritageAbout />
-        <SchoolWhyChooseUs />
-        <HeritageLearning />
         <section
           className={`${styles.section} ${styles.grove} ${styles.landingLife}`}
           id="life"
@@ -139,6 +137,8 @@ export default function HeritagePage() {
             </div>
           </div>
         </section>
+        <SchoolWhyChooseUs />
+        <HeritageLearning />
         <SchoolFamilies variant="heritage" />
         <AdmissionCta
           title={
