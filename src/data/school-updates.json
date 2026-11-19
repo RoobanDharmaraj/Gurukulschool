@@ -1,0 +1,89 @@
+[
+  {
+    "id": "family-reading-morning",
+    "type": "event",
+    "title": "Family reading morning",
+    "category": "Community",
+    "date": "2026-12-05",
+    "audience": "Children and families",
+    "image": "/images/library.jpg",
+    "imageAlt": "Books on library shelves",
+    "summary": "Good stories are even better together. A morning imagined around books, conversation and shared discovery.",
+    "details": [
+      "This sample event brings children and families together to explore stories, share a favourite book and discover a new author.",
+      "The proposed programme includes a shared reading circle, a creative response to a story and ideas for making reading part of everyday family life.",
+      "This is a demonstration event. The date, venue, timings and registration arrangements must be confirmed by the school before families make plans."
+    ]
+  },
+  {
+    "id": "young-discoverers-day",
+    "type": "event",
+    "title": "Young discoverers’ day",
+    "category": "Learning",
+    "date": "2026-12-12",
+    "audience": "Primary and middle-school families",
+    "image": "/images/india-classroom.jpg",
+    "imageAlt": "Indian children learning together in a classroom",
+    "summary": "Big questions, little experiments and ideas worth sharing. A celebration of curiosity and creative thinking.",
+    "details": [
+      "A sample celebration of learning through questions, observation and hands-on exploration.",
+      "The proposed activities invite children to explain an idea, explore a simple challenge and share something they have discovered with their families.",
+      "This is a demonstration event. Participation, class groups, venue and the final schedule are subject to confirmation by the school."
+    ]
+  },
+  {
+    "id": "creative-expressions",
+    "type": "event",
+    "title": "Creative expressions showcase",
+    "category": "Creativity",
+    "date": "2027-01-09",
+    "audience": "The school community",
+    "image": "/images/creative.jpg",
+    "imageAlt": "Colourful art materials for making and creating",
+    "summary": "A space for original ideas, colourful creations and the confidence to share a little of yourself.",
+    "details": [
+      "This sample showcase is imagined as a celebration of children’s creativity, from visual art and storytelling to collaborative projects.",
+      "Families would have the opportunity to see the process behind a piece of work and hear children describe their ideas in their own words.",
+      "This is a demonstration event. The school must confirm the programme, date, venue and visitor arrangements before publication as an official event."
+    ]
+  },
+  {
+    "id": "admission-enquiries",
+    "type": "notice",
+    "title": "Planning your child’s next chapter",
+    "category": "Admissions",
+    "audience": "Prospective families",
+    "summary": "Start with an enquiry for LKG, UKG or Classes 1–12, and ask about the next steps for your preferred class.",
+    "details": [
+      "Families can use the admission enquiry form to share their contact details, preferred class and questions for the school team.",
+      "Please confirm seat availability, the admission schedule, fees, eligibility and application requirements directly with the school. Sending an enquiry does not reserve a place.",
+      "This sample notice demonstrates how the school can publish admission updates. Replace it with an approved circular when available."
+    ]
+  },
+  {
+    "id": "visit-arrangements",
+    "type": "notice",
+    "title": "A little preparation for your school visit",
+    "category": "For parents",
+    "audience": "Families considering a visit",
+    "summary": "Share your preferred class and questions in advance. Visits take place after confirmation from the school.",
+    "details": [
+      "Select “Campus visit” in the enquiry form to request a conversation about visiting the school.",
+      "Before travelling, confirm the appointment, exact address and visitor arrangements with the school. An enquiry alone does not confirm a visit.",
+      "This sample notice is for demonstration. The school can replace it with its approved visitor guidance."
+    ]
+  },
+  {
+    "id": "academic-conversations",
+    "type": "notice",
+    "title": "Your questions about learning, answered",
+    "category": "Academics",
+    "audience": "Current and prospective families",
+    "summary": "Explore the four learning stages and ask the team for confirmed class-wise subjects, languages and assessment details.",
+    "details": [
+      "The Academics page introduces early years, primary, middle and senior-school learning, from LKG to Class 12.",
+      "For class-specific decisions, request the verified subject options, language choices, board affiliation and assessment arrangements directly from the school.",
+      "This sample notice demonstrates an academic update. Replace it with approved school information before using it as an official circular."
+    ]
+  }
+]

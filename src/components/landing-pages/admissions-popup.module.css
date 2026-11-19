@@ -1,0 +1,175 @@
+.dialog {
+  width: min(480px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 0;
+  overflow-y: auto;
+  border: 1px solid #d9d1bf;
+  border-top: 4px solid #d7ad66;
+  border-radius: 14px;
+  background: #faf7ef;
+  color: #142b49;
+  font-family: inherit;
+  box-shadow: 0 24px 80px #09172c50;
+}
+
+.dialog::backdrop {
+  background: #09172cb3;
+  backdrop-filter: blur(4px);
+}
+
+:global(html):has(.dialog[open]) {
+  overflow: hidden;
+}
+
+.content {
+  position: relative;
+  padding: 42px 32px 24px;
+  text-align: center;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #142b49;
+  cursor: pointer;
+}
+
+.close:hover {
+  background: #142b490d;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #886326;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.status::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #187c48;
+}
+
+.dialog .title {
+  margin: 20px 0 16px;
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: clamp(30px, 5vw, 39px);
+  line-height: 1.15;
+  letter-spacing: -1px;
+}
+
+.title > em {
+  color: #886326;
+}
+
+.dialog .description {
+  margin: 0 0 24px;
+  color: #5b6470;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.dialog .bookVisit,
+.dialog .call,
+.dialog .whatsapp {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid #142b49;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.dialog .bookVisit {
+  background: #142b49;
+  color: #fff;
+}
+
+.bookVisit > svg:last-child {
+  margin-left: auto;
+}
+
+.bookVisit > svg:first-child {
+  margin-right: auto;
+}
+
+.dialog .visitNote {
+  margin: 9px 0 22px;
+  color: #66707c;
+  font-size: 10px;
+}
+
+.contact {
+  padding-top: 18px;
+  border-top: 1px solid #d9d1bf;
+}
+
+.dialog .questions {
+  margin: 0 0 12px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.contactButtons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.dialog .call {
+  color: #142b49;
+}
+
+.dialog .whatsapp {
+  border-color: #187c48;
+  background: #187c48;
+  color: #fff;
+}
+
+.bookVisit:hover,
+.whatsapp:hover {
+  filter: brightness(1.12);
+}
+
+.call:hover {
+  background: #142b490d;
+}
+
+.later {
+  margin-top: 20px;
+  padding: 6px 12px;
+  border: 0;
+  background: transparent;
+  color: #66707c;
+  font-size: 11px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+@media (max-width: 520px) {
+  .content {
+    padding: 42px 22px 20px;
+  }
+}

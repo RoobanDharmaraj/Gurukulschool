@@ -1,0 +1,4321 @@
+.designRoot {
+  font-family: "DM Sans", sans-serif;
+  color: #292b26;
+  background: #f7f6f1;
+  line-height: 1.75;
+}
+.designRoot * {
+  box-sizing: border-box;
+}
+.designRoot h1,
+.designRoot h2,
+.designRoot h3 {
+  margin: 0;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+}
+.designRoot h1 {
+  font-size: clamp(58px, 6.2vw, 94px);
+  line-height: 1.03;
+}
+.designRoot h2 {
+  font-size: clamp(36px, 4vw, 58px);
+  line-height: 1.12;
+}
+.designRoot h3 {
+  font-size: 27px;
+  line-height: 1.2;
+}
+.designRoot p {
+  font-size: 14px;
+  line-height: 1.9;
+}
+.designRoot em {
+  color: inherit;
+}
+.designRoot a {
+  color: inherit;
+}
+.designRoot :is(section[id]) {
+  scroll-margin-top: 16px;
+}
+:global(html):has(.designRoot) {
+  --header-height: 84px;
+}
+.wrap {
+  width: min(1200px, calc(100% - 96px));
+  margin-inline: auto;
+}
+.section {
+  padding: 100px 0;
+}
+.kicker {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.9px;
+  line-height: 1.7;
+}
+.sectionHeading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 44px;
+}
+.sectionHeading > .kicker {
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.sectionHeading > p {
+  max-width: 490px;
+  margin: 22px auto 0;
+}
+.primaryButton {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 15px 24px;
+  min-height: 50px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--accent);
+  color: var(--button-ink) !important;
+  border: 1px solid transparent;
+  transition:
+    filter 0.25s,
+    box-shadow 0.25s;
+}
+.primaryButton:hover {
+  filter: brightness(1.08);
+  box-shadow: 0 6px 18px #00000012;
+}
+.primaryButton > svg {
+  transition: transform 0.25s;
+}
+.primaryButton:hover > svg {
+  transform: translate(2px, -2px);
+}
+.inlineLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  font-size: 12px;
+  font-weight: 600;
+  border-bottom: 1px solid currentColor;
+  padding: 5px 0 7px;
+  transition: gap 0.2s;
+}
+.inlineLink:hover {
+  gap: 30px;
+}
+.photo {
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+  background: #d9d9cc;
+}
+.photo img {
+  object-fit: cover;
+  transition: transform 0.8s;
+}
+.photo:hover img {
+  transform: scale(1.025);
+}
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 45;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 1px 0 #00000012;
+}
+.headerInner {
+  height: 84px;
+  width: min(1280px, calc(100% - 80px));
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+.wordmark {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+.wordmark > span:last-child {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 29px;
+  line-height: 1;
+  letter-spacing: -1.1px;
+}
+.wordmark > span:last-child > span {
+  font:
+    7px "DM Sans",
+    sans-serif;
+  letter-spacing: 2px;
+  display: block;
+  margin-top: 8px;
+}
+.brandSymbol {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 45px;
+}
+.desktopLinks {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.desktopLinks a {
+  font-size: 11px;
+  position: relative;
+}
+.desktopLinks a:after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s;
+}
+.desktopLinks a:hover:after {
+  transform: scaleX(1);
+}
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+.headerCall,
+.headerWhatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 42px;
+  padding: 10px 13px;
+  border: 1px solid currentColor;
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+.headerCall:hover {
+  background: color-mix(in srgb, currentColor 8%, transparent);
+}
+.headerWhatsapp {
+  color: #fff !important;
+  background: #187c48;
+  border-color: #187c48;
+}
+.headerWhatsapp:hover {
+  background: #12643a;
+}
+.headerEnquire {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  font-size: 11px;
+  padding: 10px 17px;
+  border: 1px solid currentColor;
+  white-space: nowrap;
+}
+.menuButton {
+  display: none;
+  place-items: center;
+  background: none;
+  border: 0;
+  color: inherit;
+  padding: 9px;
+}
+.mobileLinks {
+  display: none;
+}
+.heroButtons {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.stageGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.stageCard {
+  position: relative;
+  padding: 29px 25px 65px;
+  min-height: 300px;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+}
+.stageTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 34px;
+}
+.stageTop > small {
+  font-size: 10px;
+  opacity: 0.6;
+}
+.stageClasses {
+  font-size: 9px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.stageCard h3 {
+  font-size: 26px;
+  margin-top: 9px;
+}
+.stageCard p {
+  font-size: 12px;
+  margin-top: 15px;
+  opacity: 0.75;
+}
+.stageLink {
+  position: absolute;
+  right: 23px;
+  bottom: 21px;
+  width: 33px;
+  height: 33px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+.stageLink:hover {
+  background: var(--accent);
+  color: var(--button-ink);
+}
+.admissionCta {
+  padding: 72px 0;
+  background: var(--accent);
+  color: var(--button-ink);
+}
+.admissionCta > .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 70px;
+}
+.admissionCta h2 {
+  margin-top: 20px;
+  font-size: 46px;
+}
+.admissionCta p {
+  font-size: 12px;
+  max-width: 470px;
+  margin-top: 20px;
+  opacity: 0.8;
+}
+.ctaActions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 19px;
+  flex-shrink: 0;
+}
+.ctaActions > .primaryButton {
+  background: var(--ink);
+  color: var(--paper) !important;
+}
+.ctaActions > span {
+  font-size: 9px;
+  opacity: 0.75;
+}
+.footer {
+  padding: 35px 0;
+  background: var(--ink);
+  color: var(--paper);
+}
+.footer > .wrap {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px 35px;
+}
+.footerBrand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+.footerBrand > strong {
+  font-family: "DM Serif Display", serif;
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: -0.6px;
+}
+.footerBrand > span {
+  font-size: 9px;
+  opacity: 0.65;
+  margin-left: 10px;
+}
+.footer > .wrap > div:nth-child(2) {
+  display: flex;
+  gap: 26px;
+}
+.footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+}
+.footer p {
+  width: 80%;
+  font-size: 8px;
+  opacity: 0.55;
+  border-top: 1px solid #ffffff26;
+  padding-top: 19px;
+}
+.designCaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  font-size: 8px;
+  letter-spacing: 1px;
+  opacity: 0.6;
+}
+/* 01 — Heritage: formal crest, full-bleed photography, navy and gold. */
+.heritage {
+  --paper: #faf7ef;
+  --ink: #142b49;
+  --accent: #d7ad66;
+  --button-ink: #142b49;
+  --rule: #d9d1bf;
+  background: var(--paper);
+  color: var(--ink);
+}
+.heritageUtility {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px max(48px, calc((100vw - 1200px) / 2));
+  background: var(--ink);
+  color: #e7d4af;
+  font-size: 8px;
+  letter-spacing: 1.5px;
+}
+.heritage .brandSymbol {
+  border: 1px solid #d7ad6680;
+  border-radius: 50% 50% 42% 42%;
+  color: #a27c38;
+}
+.heritage .headerEnquire {
+  background: var(--ink);
+  color: white;
+  border-color: var(--ink);
+}
+.heritageHero {
+  position: relative;
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  background: var(--ink);
+  color: white;
+}
+.heritageHero > .photo {
+  position: absolute;
+  inset: 0;
+}
+.heritageHero > .photo img {
+  object-position: 50% 55%;
+}
+.heritageOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    #10233ff2 0%,
+    #10233fd1 34%,
+    #10233f38 76%,
+    #10233f28
+  );
+}
+.heritageHero > .wrap {
+  position: relative;
+  padding-block: 80px;
+}
+.heritageHero .kicker {
+  font-size: 9px;
+  color: #edcf91;
+}
+.heritageHero h1 {
+  font-size: clamp(65px, 6vw, 91px);
+  margin-top: 24px;
+  max-width: 760px;
+}
+.heritageHero h1 > em {
+  color: #efd39e;
+}
+.heritageHero p {
+  font-size: 13px;
+  color: #d6dce1;
+  margin-top: 25px;
+}
+.heritageHero .admissionsNotice {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 100%;
+  padding: 10px 15px;
+  border: 1px solid #d7ad6670;
+  border-radius: 8px;
+  background: #142b49cc;
+  color: #efd39e;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.admissionsNotice::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #43ce88;
+  box-shadow: 0 0 0 4px #43ce881a;
+}
+.heritageHero .heroButtons {
+  margin-top: 31px;
+}
+.heroCall {
+  --accent: #187c48;
+  --button-ink: #fff;
+}
+.lightLink {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 11px;
+}
+.heritageHeroCaption {
+  display: block;
+  font-size: 7px;
+  letter-spacing: 1.6px;
+  color: #d5ceb8;
+  margin-top: 56px;
+}
+.heritagePillars {
+  background: #ede9df;
+  border-bottom: 1px solid #e0dacb;
+}
+.heritagePillars > .wrap {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.heritagePillars > .wrap > div {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 29px 20px 29px 0;
+}
+.heritagePillars > .wrap > div + div {
+  border-left: 1px solid #d3cdbd;
+  padding-left: 28px;
+}
+.heritagePillars svg {
+  color: #b69151;
+}
+.heritagePillars strong {
+  display: block;
+  font-family: "DM Serif Display", serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+.heritagePillars small {
+  display: block;
+  font-size: 9px;
+  line-height: 1.8;
+  opacity: 0.65;
+  margin-top: 5px;
+}
+.heritageWelcome {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 100px;
+  align-items: center;
+}
+.heritageWelcome h2 {
+  margin-top: 21px;
+  font-size: 50px;
+}
+.heritageWelcome h2 em {
+  color: #92703c;
+}
+.heritageWelcome p {
+  font-size: 13px;
+  color: #67707a;
+  margin-top: 24px;
+}
+.heritageWelcome .inlineLink {
+  margin-top: 25px;
+}
+.heritagePortrait {
+  position: relative;
+  padding: 13px;
+  border: 1px solid #d1b47e;
+}
+.heritagePortrait > .photo {
+  height: 385px;
+}
+.heritagePortrait > span {
+  position: absolute;
+  bottom: 28px;
+  left: -38px;
+  background: var(--ink);
+  color: #e8d4ac;
+  padding: 25px 33px;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  line-height: 1.5;
+}
+.heritagePortrait small {
+  display: block;
+  font:
+    9px "DM Sans",
+    sans-serif;
+  color: #d3d7da;
+  margin-top: 8px;
+  letter-spacing: 0.7px;
+}
+.heritageLearning {
+  padding: 85px 0 95px;
+  background: #ece9df;
+}
+.heritageLearning .sectionHeading h2 {
+  font-size: 47px;
+}
+.heritageLearning .sectionHeading p {
+  font-size: 12px;
+  color: #737779;
+}
+.heritageLearning .stageGrid {
+  gap: 0;
+  border: 1px solid var(--rule);
+}
+.heritage .stageCard {
+  border: 0;
+  border-right: 1px solid var(--rule);
+  background: transparent;
+  min-height: 300px;
+}
+.heritage .stageCard:last-child {
+  border-right: 0;
+}
+.heritage .stageTop > svg {
+  color: #a68147;
+}
+.heritageLife {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 75px;
+  align-items: center;
+}
+.heritageLife > .photo {
+  height: 420px;
+}
+.heritageLife h2 {
+  font-size: 45px;
+  margin-top: 22px;
+}
+.heritageLife p {
+  font-size: 12px;
+  color: #67707a;
+  margin-top: 22px;
+}
+.heritageLife ul {
+  padding-left: 17px;
+  font-size: 11px;
+  color: #67707a;
+  line-height: 2.2;
+  margin-block: 20px;
+}
+.heritage .admissionCta h2 {
+  font-size: 45px;
+}
+/* 02 — Horizon: oversized sans type, cobalt, lime and geometric panels. */
+.horizon {
+  --paper: #f8f8f2;
+  --ink: #1a2c47;
+  --accent: #d9f470;
+  --button-ink: #183b28;
+  --rule: #cbd2c9;
+  color: var(--ink);
+  background: var(--paper);
+}
+.horizon :is(h1, h2, h3) {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.07em;
+}
+.horizon .header {
+  color: #214bde;
+}
+.horizon .wordmark > span:last-child {
+  font-family: "DM Sans", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+}
+.horizon .wordmark > span:last-child > span {
+  font-size: 6px;
+  letter-spacing: 1.5px;
+  font-weight: 500;
+}
+.horizon .brandSymbol {
+  background: #234fe9;
+  color: white;
+  border-radius: 12px;
+}
+.horizon .headerEnquire {
+  background: #234fe9;
+  color: white;
+  border-color: #234fe9;
+  border-radius: 30px;
+}
+.horizonHero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  padding-block: 55px 70px;
+}
+.horizonTag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 8px;
+  letter-spacing: 0.8px;
+  font-weight: 600;
+}
+.horizonTag > span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #234fe9;
+}
+.horizonCopy h1 {
+  position: relative;
+  font-size: clamp(77px, 7.3vw, 112px);
+  line-height: 0.94;
+  margin-top: 30px;
+  max-width: 550px;
+}
+.horizonCopy h1 > span {
+  color: #234fe9;
+}
+.horizonAsterisk {
+  position: absolute;
+  right: 3px;
+  top: 70px;
+  width: 77px;
+  height: 77px;
+  color: #234fe9;
+  transform: rotate(8deg);
+}
+.horizonCopy > p {
+  font-size: 12px;
+  color: #6b746c;
+  line-height: 1.9;
+  margin-top: 26px;
+}
+.horizonCopy > .primaryButton {
+  background: #234fe9;
+  color: white !important;
+  border-radius: 40px;
+  margin-top: 26px;
+}
+.horizonFoot {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 8px;
+  letter-spacing: 0.7px;
+  margin-top: 30px;
+  color: #78816c;
+}
+.horizonFoot > svg {
+  color: #234fe9;
+}
+.horizonMosaic {
+  height: 530px;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 0.66fr;
+  gap: 14px;
+}
+.horizonMosaic > .photo:first-child {
+  grid-column: span 2;
+  border-radius: 140px 10px 10px 10px;
+}
+.horizonMosaic > .photo:nth-of-type(3) {
+  border-radius: 10px 10px 80px 10px;
+}
+.horizonSticker {
+  position: absolute;
+  z-index: 2;
+  top: -12px;
+  right: -15px;
+  background: var(--accent);
+  color: #283625;
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 500;
+  padding: 22px 24px;
+  border-radius: 5px;
+  transform: rotate(7deg);
+  box-shadow: 0 6px 12px #0000000a;
+}
+.horizonSticker > strong {
+  font-weight: 700;
+}
+.horizonSticker > svg {
+  display: block;
+  margin-top: 9px;
+}
+.horizonLocation {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 24px;
+  background: #234fe9;
+  color: white;
+  border-radius: 10px 10px 75px 10px;
+  font-size: 21px;
+  line-height: 1.2;
+  letter-spacing: -0.7px;
+}
+.horizonTicker {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 24px;
+  padding: 24px 35px;
+  background: #234fe9;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 21px;
+  letter-spacing: -1px;
+}
+.horizonTicker > svg {
+  width: 26px;
+  height: 26px;
+}
+.horizonIntro {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 30px 75px;
+  align-items: end;
+}
+.horizonIntro > .kicker {
+  grid-column: span 2;
+  color: #234fe9;
+}
+.horizonIntro > h2 {
+  font-size: 48px;
+}
+.horizonIntro > h2 > span {
+  color: #7e8a76;
+}
+.horizonIntro > div > p {
+  font-size: 12px;
+  color: #6b746c;
+  margin-top: 15px;
+}
+.horizonIntro .inlineLink {
+  margin-top: 22px;
+  color: #234fe9;
+}
+.horizonLearning {
+  background: #eaece4;
+  padding: 85px 0;
+}
+.horizonSectionTop {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 43px;
+}
+.horizonSectionTop .kicker {
+  margin-bottom: 18px;
+  color: #65715c;
+}
+.horizonSectionTop h2 {
+  font-size: 51px;
+}
+.horizonSectionTop h2 span {
+  color: #234fe9;
+}
+.horizonSectionTop > p {
+  font-size: 12px;
+  color: #6b746c;
+  max-width: 340px;
+}
+.horizon .stageGrid {
+  gap: 13px;
+}
+.horizon .stageCard {
+  border-radius: 14px;
+  border: 0;
+  padding: 28px 23px 62px;
+  background: #f8f8f2;
+}
+.horizon .stageCard:nth-child(2) {
+  background: #234fe9;
+  color: white;
+}
+.horizon .stageCard:nth-child(3) {
+  background: var(--accent);
+}
+.horizon .stageCard h3 {
+  font-size: 24px;
+  letter-spacing: -0.8px;
+}
+.horizon .stageCard p {
+  font-size: 11px;
+}
+.horizon .stageCard:nth-child(2) .stageLink {
+  border-color: #ffffff60;
+}
+.horizonExperiences {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+.horizonExperiences > article {
+  position: relative;
+  padding: 30px;
+  background: #eef0e8;
+  border-radius: 13px;
+  min-height: 320px;
+}
+.horizonExperiences > article:nth-child(2) {
+  background: #e8eaff;
+}
+.horizonExperiences > article:nth-child(3) {
+  background: #f1eddc;
+}
+.horizonExperiences > article > svg:first-child {
+  color: #234fe9;
+}
+.horizonExperiences > article > span {
+  display: block;
+  font-size: 8px;
+  letter-spacing: 1px;
+  margin-top: 25px;
+}
+.horizonExperiences h3 {
+  font-size: 30px;
+  margin-top: 15px;
+  letter-spacing: -1.3px;
+}
+.horizonExperiences p {
+  font-size: 11px;
+  color: #66705f;
+  margin-top: 16px;
+  max-width: 270px;
+}
+.horizonExperiences > article > svg:last-child {
+  position: absolute;
+  top: 35px;
+  right: 28px;
+  width: 21px;
+  height: 21px;
+}
+.horizon .admissionCta {
+  background: #234fe9;
+  color: white;
+}
+.horizon .admissionCta h2 {
+  font-size: 53px;
+}
+.horizon .ctaActions > .primaryButton {
+  background: var(--accent);
+  color: #183b28 !important;
+  border-radius: 30px;
+}
+.horizon .footer {
+  background: #172b41;
+  color: #e8eddf;
+}
+/* 03 — Bloom: warm lilac, coral, rounded cards and playful cutouts. */
+.bloom {
+  --paper: #fffaf0;
+  --ink: #513267;
+  --accent: #f4a18a;
+  --button-ink: #4b2b50;
+  --rule: #e0d3de;
+  background: var(--paper);
+  color: var(--ink);
+}
+.bloom :is(h1, h2, h3) {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.06em;
+}
+.bloom .header {
+  box-shadow: none;
+}
+.bloom .wordmark > span:last-child {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700;
+  font-size: 27px;
+  letter-spacing: -1.4px;
+}
+.bloom .brandSymbol {
+  background: #efe0f4;
+  border-radius: 50%;
+  color: #8e5aac;
+}
+.bloom .headerEnquire {
+  background: #79509e;
+  color: white;
+  border: 0;
+  border-radius: 50px;
+}
+.bloomHero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+  padding: 65px 0 85px;
+}
+.bloomHello {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 9px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  color: #89663e;
+}
+.bloomHello > svg {
+  color: #c58c32;
+}
+.bloomHero h1 {
+  font-size: clamp(64px, 6.1vw, 91px);
+  line-height: 1.04;
+  margin-top: 24px;
+  position: relative;
+}
+.bloomHero h1 > span {
+  color: #a65b61;
+}
+.bloomSparkle {
+  position: absolute;
+  top: 0;
+  right: 14px;
+  width: 31px;
+  height: 31px;
+  transform: rotate(10deg);
+  color: #c69d47;
+}
+.bloomHero p {
+  font-size: 13px;
+  max-width: 400px;
+  color: #867886;
+  line-height: 1.9;
+  margin-top: 25px;
+}
+.bloomHero .primaryButton {
+  margin-top: 27px;
+  background: #79509e;
+  color: white !important;
+  border-radius: 50px;
+}
+.bloomAge {
+  display: block;
+  font-size: 9px;
+  color: #8b7c8a;
+  margin-top: 20px;
+}
+.bloomVisual {
+  position: relative;
+  margin: 25px 15px 10px 0;
+}
+.bloomVisual > .photo {
+  height: 470px;
+  border-radius: 48% 48% 9px 9px;
+  background: #e6d5ef;
+}
+.bloomVisual > .photo img {
+  object-position: 43% 50%;
+}
+.bloomSun {
+  position: absolute;
+  top: -35px;
+  left: -41px;
+  color: #dbb457;
+  background: var(--paper);
+  border-radius: 50%;
+  padding: 3px;
+}
+.bloomNote {
+  position: absolute;
+  left: -35px;
+  bottom: -23px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 21px;
+  background: #f8e5a2;
+  border-radius: 12px;
+  transform: rotate(-5deg);
+  box-shadow: 0 5px 18px #5132670a;
+  font-size: 10px;
+  color: #816546;
+}
+.bloomNote strong {
+  display: block;
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: #513267;
+  margin-top: 2px;
+}
+.bloomFlower {
+  position: absolute;
+  bottom: 30px;
+  right: -35px;
+  color: #b18ec7;
+  transform: rotate(10deg);
+}
+.bloomRibbon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 45px;
+  padding: 24px 32px;
+  background: #f4e9b7;
+  color: #74543a;
+  border-radius: 50% 50% 0 0 / 11% 11% 0 0;
+}
+.bloomRibbon > span {
+  font-size: 18px;
+  letter-spacing: -0.5px;
+}
+.bloomWelcome {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+  align-items: center;
+}
+.bloomWelcomeArt {
+  position: relative;
+  padding: 0 25px 42px 0;
+}
+.bloomWelcomeArt > .photo {
+  height: 340px;
+  border-radius: 15px 100px 15px 15px;
+}
+.bloomWelcomeArt > span {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 170px;
+  height: 170px;
+  background: #e9ddf3;
+  border: 6px solid var(--paper);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.5;
+  transform: rotate(6deg);
+}
+.bloomWelcomeArt > span > svg {
+  margin-bottom: 10px;
+  color: #9d6db4;
+}
+.bloomWelcomeArt strong {
+  font-family: "DM Serif Display", serif;
+  font-size: 23px;
+  font-weight: 400;
+}
+.bloomWelcome h2 {
+  margin-top: 20px;
+  font-size: 49px;
+}
+.bloomWelcome h2 > span {
+  color: #ac665f;
+}
+.bloomWelcome p {
+  font-size: 12px;
+  line-height: 1.9;
+  color: #867886;
+  margin-top: 22px;
+}
+.bloomWelcome .inlineLink {
+  margin-top: 24px;
+}
+.bloomLearning {
+  background: #f0e8f5;
+  padding: 85px 0;
+}
+.bloomLearning .sectionHeading h2 > span {
+  color: #9870ae;
+}
+.bloomLearning .sectionHeading p {
+  font-size: 12px;
+  color: #867886;
+}
+.bloom .stageGrid {
+  gap: 15px;
+}
+.bloom .stageCard {
+  border: 0;
+  border-radius: 55px 55px 15px 15px;
+  padding-top: 32px;
+  background: #fff9eb;
+}
+.bloom .stageCard:nth-child(2) {
+  background: #f4d8ce;
+}
+.bloom .stageCard:nth-child(3) {
+  background: #e1e9ca;
+}
+.bloom .stageCard:nth-child(4) {
+  background: #ddd9f2;
+}
+.bloom .stageTop {
+  margin-bottom: 25px;
+}
+.bloom .stageCard h3 {
+  font-size: 24px;
+  letter-spacing: -1px;
+}
+.bloom .stageCard p {
+  font-size: 11px;
+}
+.bloomActivities {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  text-align: center;
+  margin-top: 48px;
+}
+.bloomActivities article {
+  padding: 10px 15px;
+}
+.bloomActivities article > span {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 25px;
+  display: grid;
+  place-items: center;
+  background: #f5dfb1;
+  border-radius: 26px;
+  transform: rotate(-7deg);
+}
+.bloomActivities article:nth-child(2) > span {
+  background: #edcee0;
+  transform: rotate(7deg);
+}
+.bloomActivities article:nth-child(3) > span {
+  background: #dfebd3;
+  transform: rotate(-4deg);
+}
+.bloomActivities h3 {
+  font-size: 25px;
+  letter-spacing: -1px;
+}
+.bloomActivities p {
+  font-size: 12px;
+  color: #867886;
+  margin-top: 15px;
+}
+.bloom .admissionCta {
+  background: #edc7b7;
+  color: #513267;
+}
+.bloom .admissionCta h2 {
+  font-size: 47px;
+}
+.bloom .admissionCta h2 span {
+  color: #a85c64;
+}
+.bloom .ctaActions > .primaryButton {
+  background: #79509e;
+  color: #fff !important;
+  border-radius: 40px;
+}
+.bloom .footer {
+  background: #513267;
+  color: #fff5e4;
+}
+/* 04 — Journal: an oversized editorial masthead, rules and numbered chapters. */
+.journal {
+  --paper: #f5f0e6;
+  --ink: #2c3029;
+  --accent: #a64d36;
+  --button-ink: #fff7ea;
+  --rule: #ccc7ba;
+  background: var(--paper);
+  color: var(--ink);
+}
+.journal .headerInner {
+  height: 83px;
+}
+.journal .brandSymbol {
+  width: 30px;
+  color: #a64d36;
+}
+.journal .headerEnquire {
+  border: 0;
+  border-bottom: 1px solid #a64d36;
+  padding-inline: 0;
+  color: #a64d36;
+}
+.journalHero {
+  padding-top: 30px;
+}
+.journalDateline {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #b8b8a8;
+  padding-bottom: 15px;
+  font-size: 8px;
+  letter-spacing: 1.4px;
+}
+.journalHero h1 {
+  font-size: clamp(62px, 6.1vw, 91px);
+  line-height: 1.07;
+  margin-top: 35px;
+  letter-spacing: -3.5px;
+}
+.journalHero h1 em {
+  color: #a64d36;
+}
+.journalHeroBottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr 115px;
+  align-items: center;
+  gap: 80px;
+  margin: 25px 0 32px;
+}
+.journalHeroBottom > p {
+  font-size: 12px;
+  line-height: 1.8;
+  max-width: 300px;
+  color: #77796b;
+}
+.journalHeroBottom > a {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 9px;
+  letter-spacing: 1px;
+  justify-self: end;
+}
+.journalRoundel {
+  display: block;
+  text-align: center;
+  border: 1px solid #b5b6a3;
+  border-radius: 50%;
+  width: 112px;
+  height: 112px;
+  padding-top: 17px;
+  font-size: 7px;
+  line-height: 1.3;
+  letter-spacing: 0.8px;
+  transform: rotate(-9deg);
+  color: #a64d36;
+}
+.journalRoundel > svg {
+  display: inline-block;
+  margin-top: 7px;
+  margin-bottom: 3px;
+}
+.journalHeroPhoto {
+  height: 420px;
+}
+.journalHeroPhoto > img {
+  object-position: center 15%;
+}
+.journalPhotoCaption {
+  display: flex;
+  justify-content: space-between;
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: #77796b;
+  padding-top: 13px;
+}
+.journalManifesto {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 28px 75px;
+}
+.journalManifesto > .kicker {
+  grid-column: span 2;
+  color: #a64d36;
+}
+.journalManifesto > h2 {
+  font-size: 43px;
+}
+.journalManifesto h2 em {
+  color: #7e826d;
+}
+.journalManifesto > div > p {
+  font-size: 12px;
+  color: #77796b;
+  margin-bottom: 20px;
+}
+.journalManifesto .inlineLink {
+  color: #a64d36;
+}
+.journalLearning {
+  padding: 65px 0;
+  background: #eae6db;
+}
+.journalSectionTitle {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 25px;
+  border-top: 1px solid #aaa999;
+  padding-top: 25px;
+}
+.journalSectionTitle > span {
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: #848472;
+}
+.journalSectionTitle > span:first-child {
+  color: #a64d36;
+}
+.journalSectionTitle > h2 {
+  font-size: 43px;
+  flex: 1;
+}
+.journalStages {
+  margin-top: 35px;
+}
+.journalStages > article {
+  display: grid;
+  grid-template-columns: 70px 1fr 1fr 35px;
+  align-items: center;
+  gap: 25px;
+  padding: 32px 0;
+  border-top: 1px solid #c5c3b4;
+}
+.journalStages > article:last-child {
+  border-bottom: 1px solid #c5c3b4;
+}
+.journalStageNumber {
+  font-family: "DM Serif Display", serif;
+  font-size: 36px;
+  color: #aaad96;
+}
+.journalStages h3 {
+  font-size: 31px;
+  margin-top: 7px;
+}
+.journalStages .kicker {
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: #a64d36;
+}
+.journalStages p {
+  font-size: 12px;
+  color: #77796b;
+  max-width: 330px;
+}
+.journalStages a {
+  color: #a64d36;
+  padding: 6px;
+}
+.journalStories {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  margin-top: 35px;
+}
+.journalStories .photo {
+  height: 310px;
+  margin-bottom: 24px;
+}
+.journalStories > article > span {
+  font-size: 8px;
+  letter-spacing: 1.6px;
+  color: #a64d36;
+}
+.journalStories h3 {
+  font-size: 34px;
+  line-height: 1.18;
+  margin-top: 14px;
+  max-width: 480px;
+}
+.journalStories p {
+  font-size: 12px;
+  color: #77796b;
+  max-width: 450px;
+  margin-top: 18px;
+}
+.journal .admissionCta {
+  color: #fff8e8;
+}
+.journal .admissionCta h2 {
+  font-size: 58px;
+}
+.journal .ctaActions > .primaryButton {
+  background: #f5f0e6;
+  color: #a64d36 !important;
+}
+.journal .footer {
+  background: #2c3029;
+  color: #eee9da;
+}
+/* 05 — Grove: immersive green, panoramic imagery and quiet organic details. */
+.grove {
+  --paper: #f2f0e6;
+  --ink: #153f35;
+  --accent: #d6dfa9;
+  --button-ink: #143a30;
+  --rule: #c6cdba;
+  background: var(--paper);
+  color: var(--ink);
+}
+.grove .header {
+  background: #123e35;
+  color: #e9ecd8;
+  box-shadow: 0 1px 0 #ffffff1a;
+}
+.grove .brandSymbol {
+  border: 1px solid #d6dfa955;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  color: #d6dfa9;
+}
+.grove .headerEnquire {
+  color: #d6dfa9;
+  border-color: #d6dfa966;
+  border-radius: 30px;
+}
+.groveHero {
+  position: relative;
+  overflow: hidden;
+  background: #123e35;
+  color: #f5f4e8;
+  padding: 55px 0 0;
+  text-align: center;
+}
+.groveHero > .wrap {
+  position: relative;
+  z-index: 1;
+}
+.groveEyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 8px;
+  letter-spacing: 1.7px;
+  color: #b9cba7;
+}
+.groveHero h1 {
+  font-size: clamp(60px, 6vw, 88px);
+  line-height: 1.06;
+  margin: 24px auto 0;
+  max-width: 1100px;
+  letter-spacing: -3.8px;
+}
+.groveHero h1 em {
+  color: #d6dfa9;
+}
+.groveHero > div > p {
+  font-size: 12px;
+  color: #c2d0bc;
+  margin-top: 24px;
+}
+.groveHero .primaryButton {
+  margin-top: 27px;
+  border-radius: 35px;
+  font-size: 11px;
+  gap: 30px;
+}
+.grovePanorama {
+  position: relative;
+  margin-top: 46px;
+  padding: 0 70px;
+}
+.grovePanorama > .photo {
+  height: 365px;
+  border-radius: 140px 140px 0 0;
+}
+.grovePanorama > .photo > img {
+  object-position: 50% 45%;
+}
+.grovePhotoNote {
+  position: absolute;
+  bottom: 36px;
+  left: 35px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: #e1e6c1;
+  color: #294637;
+  padding: 19px 24px;
+  border-radius: 3px;
+  transform: rotate(-3deg);
+  font-size: 8px;
+  letter-spacing: 1px;
+  text-align: left;
+  line-height: 1.8;
+}
+.groveScroll {
+  position: absolute;
+  bottom: 35px;
+  right: 30px;
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  border: 1px solid #cbd8bb;
+  border-radius: 50%;
+  background: #143a3090;
+  color: #e9ecd8;
+}
+.groveOutline {
+  position: absolute;
+  width: 900px;
+  height: 900px;
+  border: 1px solid #ffffff0d;
+  border-radius: 50%;
+  top: 80px;
+  left: -500px;
+  box-shadow:
+    0 0 0 60px #123e35,
+    0 0 0 61px #ffffff08,
+    0 0 0 120px #123e35,
+    0 0 0 121px #ffffff06;
+}
+.grovePhilosophy {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 100px;
+  align-items: center;
+}
+.grovePhilosophy h2 {
+  font-size: 61px;
+  margin-top: 25px;
+}
+.grovePhilosophy h2 em {
+  color: #84916c;
+}
+.grovePhilosophy .groveLead {
+  font-family: "DM Serif Display", serif;
+  font-size: 27px;
+  line-height: 1.5;
+  letter-spacing: -0.5px;
+  color: #3f5b46;
+}
+.grovePhilosophy > div > p:not(.groveLead) {
+  font-size: 12px;
+  color: #77816b;
+  line-height: 1.9;
+  margin-top: 22px;
+}
+.grovePhilosophy .inlineLink {
+  margin-top: 25px;
+}
+.groveValues {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #d2d6c6;
+  padding-top: 22px;
+  margin-top: 35px;
+  gap: 18px;
+}
+.groveValues > span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+}
+.groveValues svg {
+  color: #8d9b70;
+  stroke-width: 1.3;
+}
+.groveLearning {
+  background: #e1e5d5;
+  padding: 85px 0;
+}
+.groveLearningHeading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+.groveLearningHeading .kicker {
+  justify-content: center;
+  color: #7d886c;
+}
+.groveLearningHeading h2 {
+  margin-top: 21px;
+  font-size: 52px;
+}
+.groveLearningHeading p {
+  font-size: 12px;
+  color: #77816b;
+  margin-top: 22px;
+}
+.grove .stageGrid {
+  gap: 18px;
+}
+.grove .stageCard {
+  border: 1px solid #b8c3a3;
+  border-radius: 100px 100px 6px 6px;
+  padding-top: 42px;
+  background: #edf0e2;
+  min-height: 335px;
+  text-align: center;
+}
+.grove .stageTop {
+  justify-content: center;
+  position: relative;
+  margin-bottom: 25px;
+}
+.grove .stageTop > small {
+  position: absolute;
+  right: 0;
+  top: 1px;
+  font-size: 8px;
+}
+.grove .stageTop > svg {
+  height: 32px;
+  width: 32px;
+  color: #829460;
+}
+.grove .stageCard h3 {
+  font-size: 27px;
+}
+.grove .stageCard p {
+  font-size: 11px;
+}
+.grove .stageLink {
+  right: calc(50% - 16px);
+  border-color: #c1cbaa;
+}
+.groveLife {
+  display: grid;
+  grid-template-columns: 1.15fr 0.9fr;
+  gap: 85px;
+  align-items: center;
+}
+.groveLifePhotos {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17px;
+  align-items: start;
+  min-height: 430px;
+}
+.groveLifePhotos > .photo:first-child {
+  height: 350px;
+  border-radius: 90px 5px 5px 5px;
+}
+.groveLifePhotos > .photo:nth-child(2) {
+  height: 340px;
+  margin-top: 65px;
+  border-radius: 5px 5px 90px 5px;
+}
+.groveLifePhotos > span {
+  position: absolute;
+  bottom: 5px;
+  left: 26%;
+  display: grid;
+  place-items: center;
+  width: 80px;
+  height: 80px;
+  background: var(--accent);
+  border-radius: 50%;
+  border: 5px solid var(--paper);
+  color: #516b41;
+}
+.groveLife h2 {
+  font-size: 51px;
+  margin-top: 21px;
+}
+.groveLife h2 em {
+  color: #84916c;
+}
+.groveLife p {
+  font-size: 12px;
+  color: #77816b;
+  margin-top: 24px;
+}
+.groveLife .inlineLink {
+  margin-top: 25px;
+}
+.grove .admissionCta {
+  background: #123e35;
+  color: #f5f4e8;
+}
+.grove .admissionCta h2 {
+  font-size: 54px;
+}
+.grove .admissionCta h2 em {
+  color: #d6dfa9;
+}
+.grove .ctaActions > .primaryButton {
+  background: #d6dfa9;
+  color: #153f35 !important;
+  border-radius: 30px;
+}
+.grove .footer {
+  background: #0c2e27;
+  color: #e9ecd8;
+}
+/* Design collection: a comparison page, separate from all school landing pages. */
+.showcase {
+  background: #f6f4ee;
+  color: #26382e;
+  min-height: 100vh;
+}
+.showcaseHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: min(1280px, calc(100% - 80px));
+  margin: auto;
+  height: 93px;
+  border-bottom: 1px solid #d7dacd;
+}
+.showcaseBrand {
+  font-family: "DM Serif Display", serif;
+  font-size: 34px;
+  letter-spacing: -1.5px;
+  line-height: 1;
+}
+.showcaseBrand > span {
+  display: block;
+  font:
+    7px "DM Sans",
+    sans-serif;
+  letter-spacing: 2px;
+  margin-top: 8px;
+}
+.showcaseBack {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 11px;
+}
+.showcaseIntro {
+  padding-block: 65px 55px;
+}
+.showcaseIntro > .kicker {
+  color: #7b876b;
+}
+.showcaseIntro > h1 {
+  font-size: clamp(60px, 6.7vw, 92px);
+  margin-top: 22px;
+  letter-spacing: -4px;
+}
+.showcaseIntro > h1 em {
+  color: #748367;
+}
+.showcaseIntro > p {
+  font-size: 13px;
+  color: #78816f;
+  margin-top: 24px;
+}
+.showcaseMeta {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin-top: 29px;
+  font-size: 9px;
+  letter-spacing: 0.3px;
+  color: #6f7c65;
+}
+.showcaseMeta > span + span {
+  border-left: 1px solid #c8cfbb;
+  padding-left: 17px;
+  margin-left: 17px;
+}
+.collectionGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px 35px;
+  padding-bottom: 65px;
+}
+.collectionCard {
+  display: block;
+  border-radius: 6px;
+  transition: transform 0.25s;
+}
+.collectionCard:hover {
+  transform: translateY(-4px);
+}
+.previewWindow {
+  height: 305px;
+  border-radius: 7px;
+  overflow: hidden;
+  box-shadow: 0 2px 14px #24362d0b;
+  border: 1px solid #26382e15;
+}
+.previewToolbar {
+  height: 26px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 10px;
+  background: #ffffffb3;
+  border-bottom: 1px solid #0000000a;
+}
+.previewToolbar > span {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #00000025;
+}
+.previewToolbar > small {
+  font-size: 5px;
+  margin-left: auto;
+  letter-spacing: 0.5px;
+  opacity: 0.55;
+}
+.previewComposition {
+  position: relative;
+  height: calc(100% - 26px);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 15px;
+  padding: 30px;
+}
+.previewText {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 19px;
+}
+.previewText > span:first-child {
+  font-size: 6px;
+  letter-spacing: 0.8px;
+}
+.previewText > strong {
+  font-family: "DM Serif Display", serif;
+  font-size: 37px;
+  line-height: 1.03;
+  letter-spacing: -1.3px;
+  font-weight: 400;
+}
+.previewPill {
+  font-size: 6px;
+  padding: 7px 10px;
+  border: 1px solid currentColor;
+}
+.previewImage {
+  position: relative;
+  height: 205px;
+  overflow: hidden;
+}
+.previewDecoration {
+  position: absolute;
+  z-index: 3;
+  right: 18px;
+  top: 13px;
+  font-size: 42px;
+  line-height: 1;
+}
+.collectionCaption {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 22px 3px 0;
+}
+.collectionNumber {
+  font-size: 9px;
+  line-height: 2;
+  color: #88917f;
+  padding-top: 3px;
+}
+.collectionCaption h2 {
+  font-size: 31px;
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+}
+.collectionCaption p {
+  font-size: 11px;
+  color: #7e8675;
+  line-height: 1.8;
+  max-width: 350px;
+  margin-top: 10px;
+}
+.palette {
+  display: flex;
+  gap: 5px;
+  margin-top: 15px;
+}
+.palette > span {
+  height: 11px;
+  width: 11px;
+  display: block;
+  border-radius: 50%;
+  border: 1px solid #00000014;
+}
+.collectionArrow {
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border: 1px solid #cdd4c2;
+  border-radius: 50%;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.heritagePreview .previewComposition {
+  background: #142b49;
+  color: #e8c795;
+}
+.heritagePreview .previewImage {
+  opacity: 0.7;
+}
+.heritagePreview .previewPill {
+  background: #d7ad66;
+  color: #142b49;
+  border-color: #d7ad66;
+}
+.heritagePreview .previewDecoration {
+  display: none;
+}
+.horizonPreview .previewComposition {
+  background: #e9ece2;
+  color: #234fe9;
+}
+.horizonPreview .previewText > strong {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700;
+  font-size: 39px;
+  letter-spacing: -2px;
+}
+.horizonPreview .previewImage {
+  border-radius: 70px 4px 4px 4px;
+}
+.horizonPreview .previewPill {
+  background: #234fe9;
+  color: white;
+  border-radius: 15px;
+}
+.horizonPreview .previewDecoration {
+  color: #234fe9;
+  background: #d9f470;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 26px;
+  transform: rotate(7deg);
+  right: 19px;
+  top: 20px;
+}
+.bloomPreview .previewComposition {
+  background: #fff3dd;
+  color: #70448b;
+}
+.bloomPreview .previewText > strong {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  font-size: 35px;
+  letter-spacing: -1.9px;
+}
+.bloomPreview .previewImage {
+  border-radius: 50% 50% 8px 8px;
+  height: 215px;
+}
+.bloomPreview .previewPill {
+  background: #79509e;
+  color: white;
+  border-radius: 15px;
+}
+.bloomPreview .previewDecoration {
+  color: #d8af51;
+  font-size: 52px;
+}
+.journalPreview .previewComposition {
+  background: #eee8dc;
+  color: #a64d36;
+  display: flex;
+  align-items: flex-start;
+  padding: 24px;
+  flex-direction: column;
+  gap: 15px;
+}
+.journalPreview .previewText {
+  gap: 9px;
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+.journalPreview .previewText > strong {
+  font-size: 29px;
+  max-width: 90%;
+}
+.journalPreview .previewText > span:first-child {
+  font-size: 5px;
+  line-height: 1;
+}
+.journalPreview .previewPill {
+  display: none;
+}
+.journalPreview .previewImage {
+  width: 100%;
+  height: 140px;
+  flex-shrink: 0;
+}
+.journalPreview .previewDecoration {
+  display: none;
+}
+.grovePreview .previewComposition {
+  background: #123e35;
+  color: #d6dfa9;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px 40px;
+}
+.grovePreview .previewText {
+  gap: 9px;
+  align-items: center;
+  text-align: center;
+}
+.grovePreview .previewText > strong {
+  font-size: 33px;
+  max-width: 360px;
+}
+.grovePreview .previewText > span:first-child {
+  font-size: 5px;
+}
+.grovePreview .previewPill {
+  display: none;
+}
+.grovePreview .previewImage {
+  height: 130px;
+  width: 100%;
+  flex-shrink: 0;
+  border-radius: 50px 50px 0 0;
+}
+.grovePreview .previewDecoration {
+  display: none;
+}
+.showcaseOriginal {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 30px 0 48px;
+  border-top: 1px solid #cdd4c2;
+}
+.showcaseOriginal > span {
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: #7c896f;
+  max-width: 130px;
+}
+.showcaseOriginal > p {
+  font-size: 12px;
+  color: #78816f;
+  max-width: 530px;
+}
+.showcaseOriginal > a {
+  display: flex;
+  gap: 17px;
+  align-items: center;
+  font-size: 11px;
+  border-bottom: 1px solid #9aa88a;
+  padding-bottom: 8px;
+  white-space: nowrap;
+}
+.showcaseFooter {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+  border-top: 1px solid #d7dacd;
+  width: min(1280px, calc(100% - 80px));
+  margin: auto;
+  padding: 24px 0;
+  font-size: 9px;
+  color: #7f8977;
+}
+.showcaseFooter > a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .heritageHero h1,
+  .horizonCopy h1,
+  .bloomHero h1,
+  .journalHero h1,
+  .groveHero h1,
+  .showcaseIntro h1 {
+    animation: rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .heritageHero p,
+  .horizonCopy > p,
+  .bloomHero > div > p,
+  .groveHero > div > p {
+    animation: rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+  }
+  .horizonMosaic,
+  .bloomVisual,
+  .journalHeroPhoto,
+  .grovePanorama {
+    animation: rise 1s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+  }
+  .stageLink > svg {
+    transition: transform 0.2s;
+  }
+  .stageLink:hover > svg {
+    transform: translate(2px, -2px);
+  }
+}
+@media (min-width: 1600px) {
+  .wrap {
+    width: min(1280px, calc(100% - 144px));
+  }
+  .headerInner {
+    width: min(1360px, calc(100% - 120px));
+  }
+  .heritageHero {
+    min-height: 680px;
+  }
+  .horizonHero {
+    gap: 80px;
+  }
+  .horizonMosaic {
+    height: 570px;
+  }
+  .bloomHero {
+    gap: 100px;
+  }
+  .bloomVisual > .photo {
+    height: 510px;
+  }
+}
+@media (max-width: 1200px) {
+  .desktopLinks {
+    display: none;
+  }
+  .headerEnquire {
+    margin-left: auto;
+  }
+  .menuButton {
+    display: grid;
+  }
+  .mobileLinks {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 10px 24px 20px;
+    background: var(--paper);
+    color: var(--ink);
+    box-shadow: 0 15px 20px #0000000e;
+    max-height: calc(100dvh - 84px);
+    overflow-y: auto;
+  }
+  .mobileLinks > a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-top: 1px solid var(--rule);
+    font-size: 13px;
+  }
+  .grove .mobileLinks {
+    background: #123e35;
+    color: #f2f0e6;
+  }
+  .grove .mobileLinks > a {
+    border-top-color: #ffffff25;
+  }
+}
+@media (max-width: 1100px) {
+  .wrap {
+    width: calc(100% - 64px);
+  }
+  .headerInner {
+    width: calc(100% - 56px);
+    gap: 20px;
+  }
+  .desktopLinks {
+    gap: 20px;
+  }
+  .wordmark > span:last-child {
+    font-size: 26px;
+  }
+  .headerEnquire {
+    font-size: 10px;
+    padding: 10px 14px;
+    gap: 15px;
+  }
+  .heritageWelcome {
+    gap: 65px;
+  }
+  .heritageWelcome h2 {
+    font-size: 43px;
+  }
+  .heritagePillars strong {
+    font-size: 16px;
+  }
+  .heritagePillars > .wrap > div {
+    gap: 12px;
+    padding-right: 15px;
+  }
+  .heritagePillars > .wrap > div + div {
+    padding-left: 20px;
+  }
+  .heritagePillars small {
+    font-size: 8px;
+  }
+  .heritageLife {
+    gap: 50px;
+  }
+  .heritageLife h2 {
+    font-size: 40px;
+  }
+  .stageGrid {
+    gap: 14px;
+  }
+  .stageCard {
+    padding: 25px 19px 60px;
+  }
+  .stageCard h3 {
+    font-size: 24px;
+  }
+  .stageCard p {
+    font-size: 11px;
+  }
+  .horizonHero {
+    gap: 35px;
+  }
+  .horizonCopy h1 {
+    font-size: 91px;
+  }
+  .horizonAsterisk {
+    width: 55px;
+    height: 55px;
+    right: 0;
+    top: 70px;
+  }
+  .horizonMosaic {
+    height: 500px;
+  }
+  .horizonSticker {
+    font-size: 14px;
+    right: -8px;
+    padding: 18px;
+  }
+  .horizonLocation {
+    font-size: 18px;
+    padding: 20px;
+  }
+  .horizonTicker {
+    font-size: 17px;
+    gap: 16px;
+  }
+  .horizonTicker > svg {
+    width: 22px;
+  }
+  .horizonIntro {
+    gap: 25px 45px;
+  }
+  .horizonIntro > h2 {
+    font-size: 42px;
+  }
+  .horizon .stageCard {
+    padding-inline: 18px;
+  }
+  .horizon .stageCard h3 {
+    font-size: 22px;
+  }
+  .horizonExperiences {
+    gap: 18px;
+  }
+  .horizonExperiences > article {
+    padding: 26px 23px;
+  }
+  .horizonExperiences h3 {
+    font-size: 27px;
+  }
+  .bloomHero {
+    gap: 45px;
+  }
+  .bloomHero h1 {
+    font-size: 76px;
+  }
+  .bloomSparkle {
+    right: 0;
+    width: 26px;
+  }
+  .bloomVisual > .photo {
+    height: 440px;
+  }
+  .bloomWelcome {
+    gap: 55px;
+  }
+  .bloomWelcome h2 {
+    font-size: 43px;
+  }
+  .bloom .stageCard {
+    padding-inline: 19px;
+  }
+  .bloom .stageCard h3 {
+    font-size: 21px;
+  }
+  .bloomActivities {
+    gap: 25px;
+  }
+  .journalHero h1 {
+    font-size: 77px;
+  }
+  .journalManifesto {
+    gap: 25px 45px;
+  }
+  .journalManifesto > h2 {
+    font-size: 39px;
+  }
+  .journalHeroBottom {
+    gap: 45px;
+  }
+  .journalStages > article {
+    grid-template-columns: 55px 1fr 1fr 35px;
+    gap: 20px;
+  }
+  .groveHero h1 {
+    font-size: 76px;
+  }
+  .grovePanorama {
+    padding-inline: 45px;
+  }
+  .grovePhilosophy {
+    gap: 60px;
+  }
+  .grovePhilosophy h2 {
+    font-size: 54px;
+  }
+  .grovePhilosophy .groveLead {
+    font-size: 24px;
+  }
+  .groveValues {
+    gap: 12px;
+  }
+  .groveValues > span {
+    gap: 6px;
+    font-size: 9px;
+  }
+  .groveLife {
+    gap: 50px;
+  }
+  .groveLife h2 {
+    font-size: 45px;
+  }
+  .grove .stageGrid {
+    gap: 13px;
+  }
+  .grove .stageCard {
+    padding-inline: 16px;
+  }
+  .grove .stageCard h3 {
+    font-size: 24px;
+  }
+  .admissionCta > .wrap {
+    gap: 45px;
+  }
+  .admissionCta h2,
+  .heritage .admissionCta h2 {
+    font-size: 40px;
+  }
+  .horizon .admissionCta h2 {
+    font-size: 46px;
+  }
+  .bloom .admissionCta h2 {
+    font-size: 42px;
+  }
+  .journal .admissionCta h2 {
+    font-size: 49px;
+  }
+  .grove .admissionCta h2 {
+    font-size: 47px;
+  }
+  .previewComposition {
+    padding: 23px;
+    gap: 17px;
+  }
+  .previewText > strong {
+    font-size: 33px;
+  }
+  .horizonPreview .previewText > strong {
+    font-size: 34px;
+  }
+  .bloomPreview .previewText > strong {
+    font-size: 31px;
+  }
+  .previewDecoration {
+    font-size: 34px;
+  }
+  .collectionGrid {
+    gap: 45px 25px;
+  }
+  .showcaseOriginal {
+    gap: 25px;
+  }
+  .showcaseOriginal > p {
+    max-width: 420px;
+  }
+}
+@media (max-width: 800px) {
+  .wrap {
+    width: calc(100% - 48px);
+  }
+  .section {
+    padding: 70px 0;
+  }
+  .designRoot h1 {
+    font-size: 68px;
+  }
+  .headerInner {
+    height: 78px;
+    width: calc(100% - 40px);
+    gap: 15px;
+  }
+  .kicker {
+    font-size: 9px;
+  }
+  .primaryButton {
+    font-size: 11px;
+    padding: 14px 20px;
+    gap: 23px;
+    min-height: 47px;
+  }
+  .heritageUtility {
+    padding: 7px 24px;
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+  .heritageHero {
+    min-height: 580px;
+  }
+  .heritageHero > .wrap {
+    padding-block: 65px;
+  }
+  .heritageHero h1 {
+    font-size: 72px;
+  }
+  .heritageHero .kicker {
+    font-size: 8px;
+  }
+  .heritageHero p {
+    font-size: 13px;
+  }
+  .heritageOverlay {
+    background: linear-gradient(90deg, #10233ff0, #10233fc5 50%, #10233f60);
+  }
+  .heritagePillars > .wrap {
+    grid-template-columns: 1fr;
+  }
+  .heritagePillars > .wrap > div,
+  .heritagePillars > .wrap > div + div {
+    border-left: 0;
+    padding: 18px 0;
+    gap: 19px;
+  }
+  .heritagePillars > .wrap > div + div {
+    border-top: 1px solid #d3cdbd;
+  }
+  .heritagePillars strong {
+    font-size: 19px;
+  }
+  .heritagePillars small {
+    font-size: 10px;
+  }
+  .heritageWelcome {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+  .heritageWelcome h2 {
+    font-size: 47px;
+  }
+  .heritageWelcome > div:first-child {
+    max-width: 580px;
+  }
+  .heritagePortrait {
+    max-width: 550px;
+    margin-left: 25px;
+  }
+  .heritagePortrait > .photo {
+    height: 360px;
+  }
+  .heritagePortrait > span {
+    left: -30px;
+  }
+  .heritageLearning {
+    padding-block: 65px;
+  }
+  .heritageLearning .sectionHeading h2 {
+    font-size: 43px;
+  }
+  .stageGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+  .heritage .stageGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .heritage .stageCard:nth-child(2) {
+    border-right: 0;
+  }
+  .heritage .stageCard:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--rule);
+  }
+  .heritageLife {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .heritageLife > .photo {
+    height: 360px;
+  }
+  .heritageLife h2 {
+    font-size: 44px;
+  }
+  .horizonHero {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding-block: 40px 55px;
+  }
+  .horizonCopy h1 {
+    font-size: 75px;
+  }
+  .horizonAsterisk {
+    width: 43px;
+    height: 43px;
+    right: -8px;
+    top: 63px;
+  }
+  .horizonTag {
+    font-size: 6px;
+    letter-spacing: 0.4px;
+  }
+  .horizonCopy > p {
+    font-size: 11px;
+  }
+  .horizonCopy > p > br {
+    display: none;
+  }
+  .horizonMosaic {
+    height: 445px;
+    gap: 10px;
+  }
+  .horizonMosaic > .photo:first-child {
+    border-top-left-radius: 100px;
+  }
+  .horizonSticker {
+    font-size: 12px;
+    padding: 14px;
+    right: -5px;
+    top: -12px;
+  }
+  .horizonSticker > svg {
+    width: 23px;
+    height: 23px;
+  }
+  .horizonLocation {
+    font-size: 16px;
+    padding: 18px 15px;
+    border-bottom-right-radius: 50px;
+  }
+  .horizonLocation > svg {
+    width: 20px;
+  }
+  .horizonMosaic > .photo:nth-of-type(3) {
+    border-bottom-right-radius: 50px;
+  }
+  .horizonFoot {
+    font-size: 6px;
+    gap: 9px;
+    margin-top: 24px;
+  }
+  .horizonFoot > svg {
+    width: 19px;
+  }
+  .horizonTicker {
+    font-size: 13px;
+    gap: 13px;
+    padding: 23px 24px;
+  }
+  .horizonTicker > svg {
+    width: 18px;
+    height: 18px;
+  }
+  .horizonIntro {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .horizonIntro > .kicker {
+    grid-column: auto;
+  }
+  .horizonIntro > h2 {
+    font-size: 45px;
+  }
+  .horizonIntro > div {
+    max-width: 550px;
+  }
+  .horizonLearning {
+    padding: 65px 0;
+  }
+  .horizonSectionTop {
+    gap: 25px;
+  }
+  .horizonSectionTop h2 {
+    font-size: 42px;
+  }
+  .horizonSectionTop > p {
+    font-size: 11px;
+    max-width: 270px;
+  }
+  .horizon .stageCard {
+    min-height: 290px;
+    padding-inline: 25px;
+  }
+  .horizon .stageCard h3 {
+    font-size: 27px;
+  }
+  .horizonExperiences {
+    gap: 13px;
+  }
+  .horizonExperiences > article {
+    padding: 24px 18px;
+    min-height: 330px;
+  }
+  .horizonExperiences h3 {
+    font-size: 24px;
+  }
+  .horizonExperiences p {
+    font-size: 10px;
+  }
+  .horizonExperiences > article > svg:first-child {
+    width: 28px;
+  }
+  .horizonExperiences > article > svg:last-child {
+    right: 16px;
+    top: 29px;
+    width: 16px;
+  }
+  .horizonExperiences > article > span {
+    font-size: 7px;
+    letter-spacing: 0.6px;
+  }
+  .bloomHero {
+    gap: 30px;
+    padding-block: 45px 70px;
+  }
+  .bloomHero h1 {
+    font-size: 60px;
+  }
+  .bloomHero p {
+    font-size: 11px;
+  }
+  .bloomHello {
+    font-size: 7px;
+    letter-spacing: 0.5px;
+  }
+  .bloomSparkle {
+    width: 23px;
+    right: 8px;
+    top: -3px;
+  }
+  .bloomVisual {
+    margin-right: 5px;
+  }
+  .bloomVisual > .photo {
+    height: 370px;
+  }
+  .bloomSun {
+    top: -30px;
+    left: -25px;
+  }
+  .bloomSun > svg {
+    width: 65px;
+    height: 65px;
+  }
+  .bloomNote {
+    left: -20px;
+    bottom: -20px;
+    padding: 15px;
+    gap: 9px;
+  }
+  .bloomNote strong {
+    font-size: 15px;
+  }
+  .bloomNote > svg {
+    width: 15px;
+  }
+  .bloomNote {
+    font-size: 8px;
+  }
+  .bloomFlower {
+    right: -20px;
+    bottom: 35px;
+  }
+  .bloomFlower > svg {
+    width: 47px;
+    height: 47px;
+  }
+  .bloomAge {
+    font-size: 7px;
+  }
+  .bloomRibbon {
+    gap: 22px;
+    padding: 22px;
+  }
+  .bloomRibbon > span {
+    font-size: 15px;
+  }
+  .bloomRibbon > svg {
+    width: 22px;
+  }
+  .bloomWelcome {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .bloomWelcomeArt {
+    max-width: 560px;
+  }
+  .bloomWelcomeArt > .photo {
+    height: 350px;
+  }
+  .bloomWelcome > div:nth-child(2) {
+    max-width: 550px;
+  }
+  .bloomWelcome h2 {
+    font-size: 46px;
+  }
+  .bloomLearning {
+    padding-block: 65px;
+  }
+  .bloom .stageCard {
+    min-height: 295px;
+    padding-inline: 25px;
+  }
+  .bloom .stageCard h3 {
+    font-size: 26px;
+  }
+  .bloomActivities {
+    gap: 20px;
+  }
+  .bloomActivities article {
+    padding: 5px;
+  }
+  .bloomActivities h3 {
+    font-size: 22px;
+  }
+  .bloomActivities p {
+    font-size: 11px;
+  }
+  .journalHero {
+    padding-top: 25px;
+  }
+  .journalHero h1 {
+    font-size: 63px;
+    letter-spacing: -2.7px;
+  }
+  .journalHeroBottom {
+    grid-template-columns: 1fr 1fr 95px;
+    gap: 25px;
+  }
+  .journalHeroBottom > p {
+    font-size: 11px;
+  }
+  .journalHeroBottom > a {
+    font-size: 7px;
+    gap: 10px;
+  }
+  .journalRoundel {
+    width: 90px;
+    height: 90px;
+    padding-top: 12px;
+    font-size: 5.7px;
+  }
+  .journalRoundel > svg {
+    width: 24px;
+    height: 24px;
+  }
+  .journalHeroPhoto {
+    height: 350px;
+  }
+  .journalPhotoCaption {
+    font-size: 7px;
+    gap: 20px;
+  }
+  .journalManifesto {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .journalManifesto > .kicker {
+    grid-column: auto;
+  }
+  .journalManifesto > h2 {
+    font-size: 42px;
+  }
+  .journalManifesto > div {
+    max-width: 550px;
+  }
+  .journalSectionTitle {
+    gap: 20px;
+  }
+  .journalSectionTitle > h2 {
+    font-size: 35px;
+  }
+  .journalSectionTitle > span {
+    font-size: 6px;
+    max-width: 100px;
+  }
+  .journalStages > article {
+    grid-template-columns: 38px 1fr 1fr 30px;
+    gap: 18px;
+  }
+  .journalStages h3 {
+    font-size: 26px;
+  }
+  .journalStages p {
+    font-size: 11px;
+  }
+  .journalStages .kicker {
+    font-size: 7px;
+  }
+  .journalStageNumber {
+    font-size: 29px;
+  }
+  .journalStories {
+    gap: 28px;
+  }
+  .journalStories .photo {
+    height: 260px;
+  }
+  .journalStories h3 {
+    font-size: 29px;
+  }
+  .journalStories p {
+    font-size: 11px;
+  }
+  .groveHero {
+    padding-top: 42px;
+  }
+  .groveHero h1 {
+    font-size: 65px;
+    letter-spacing: -2.8px;
+  }
+  .groveHero > div > p {
+    font-size: 12px;
+  }
+  .groveEyebrow {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+  .grovePanorama {
+    padding-inline: 30px;
+    margin-top: 40px;
+  }
+  .grovePanorama > .photo {
+    height: 320px;
+    border-radius: 100px 100px 0 0;
+  }
+  .grovePhotoNote {
+    left: 0;
+    bottom: 30px;
+    padding: 16px;
+    font-size: 7px;
+  }
+  .groveScroll {
+    right: 0;
+    bottom: 30px;
+    width: 43px;
+    height: 43px;
+  }
+  .grovePhilosophy {
+    gap: 35px;
+    grid-template-columns: 1fr 1fr;
+  }
+  .grovePhilosophy h2 {
+    font-size: 47px;
+  }
+  .grovePhilosophy .groveLead {
+    font-size: 23px;
+  }
+  .grovePhilosophy > div > p:not(.groveLead) {
+    font-size: 11px;
+  }
+  .groveValues {
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+    padding-top: 19px;
+  }
+  .groveLearning {
+    padding-block: 65px;
+  }
+  .groveLearningHeading h2 {
+    font-size: 46px;
+  }
+  .grove .stageGrid {
+    gap: 20px;
+  }
+  .grove .stageCard {
+    min-height: 320px;
+    padding-inline: 25px;
+  }
+  .grove .stageCard h3 {
+    font-size: 27px;
+  }
+  .groveLife {
+    gap: 35px;
+    grid-template-columns: 1.05fr 1fr;
+  }
+  .groveLifePhotos {
+    gap: 12px;
+    min-height: 380px;
+  }
+  .groveLifePhotos > .photo:first-child {
+    height: 300px;
+    border-top-left-radius: 65px;
+  }
+  .groveLifePhotos > .photo:nth-child(2) {
+    height: 290px;
+    margin-top: 55px;
+    border-bottom-right-radius: 65px;
+  }
+  .groveLifePhotos > span {
+    bottom: 0;
+    left: 25%;
+    width: 65px;
+    height: 65px;
+  }
+  .groveLife h2 {
+    font-size: 41px;
+  }
+  .groveLife p {
+    font-size: 11px;
+  }
+  .admissionCta {
+    padding: 60px 0;
+  }
+  .admissionCta > .wrap {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+  .admissionCta h2,
+  .heritage .admissionCta h2 {
+    font-size: 43px;
+  }
+  .admissionCta p {
+    max-width: 540px;
+  }
+  .ctaActions {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 20px 30px;
+    align-items: center;
+  }
+  .ctaActions > span {
+    grid-column: span 2;
+  }
+  .horizon .admissionCta h2 {
+    font-size: 47px;
+  }
+  .bloom .admissionCta h2 {
+    font-size: 44px;
+  }
+  .journal .admissionCta h2 {
+    font-size: 52px;
+  }
+  .grove .admissionCta h2 {
+    font-size: 49px;
+  }
+  .footerBrand > strong {
+    font-size: 21px;
+  }
+  .footerBrand > span {
+    font-size: 8px;
+  }
+  .footer > .wrap > div:nth-child(2) {
+    gap: 20px;
+  }
+  .footer p {
+    font-size: 7px;
+  }
+  .showcaseHeader,
+  .showcaseFooter {
+    width: calc(100% - 48px);
+  }
+  .showcaseIntro {
+    padding-block: 50px 40px;
+  }
+  .showcaseIntro > h1 {
+    font-size: 72px;
+    letter-spacing: -3px;
+  }
+  .collectionGrid {
+    gap: 40px 25px;
+  }
+  .previewWindow {
+    height: 260px;
+  }
+  .previewComposition {
+    padding: 19px;
+    gap: 12px;
+  }
+  .previewText > strong {
+    font-size: 28px;
+    letter-spacing: -1px;
+  }
+  .previewText {
+    gap: 16px;
+  }
+  .previewText > span:first-child {
+    font-size: 4.5px;
+    letter-spacing: 0.5px;
+  }
+  .previewImage {
+    height: 175px;
+  }
+  .previewPill {
+    font-size: 5px;
+    padding: 6px 8px;
+  }
+  .horizonPreview .previewText > strong {
+    font-size: 29px;
+    letter-spacing: -1.4px;
+  }
+  .horizonPreview .previewDecoration {
+    font-size: 19px;
+    padding: 7px;
+    right: 12px;
+    top: 15px;
+  }
+  .bloomPreview .previewText > strong {
+    font-size: 27px;
+    letter-spacing: -1px;
+  }
+  .bloomPreview .previewImage {
+    height: 175px;
+  }
+  .bloomPreview .previewDecoration {
+    font-size: 38px;
+    right: 10px;
+  }
+  .journalPreview .previewComposition {
+    padding: 18px;
+    gap: 15px;
+  }
+  .journalPreview .previewText > strong {
+    font-size: 26px;
+  }
+  .journalPreview .previewImage {
+    height: 115px;
+  }
+  .grovePreview .previewComposition {
+    padding: 18px 25px;
+  }
+  .grovePreview .previewText > strong {
+    font-size: 27px;
+  }
+  .grovePreview .previewImage {
+    height: 110px;
+  }
+  .collectionCaption {
+    gap: 10px;
+    padding-top: 18px;
+  }
+  .collectionCaption h2 {
+    font-size: 29px;
+  }
+  .collectionCaption p {
+    font-size: 10px;
+  }
+  .collectionArrow {
+    height: 30px;
+    width: 30px;
+  }
+  .collectionArrow > svg {
+    width: 19px;
+  }
+  .showcaseOriginal {
+    flex-wrap: wrap;
+    gap: 20px 30px;
+  }
+  .showcaseOriginal > span {
+    max-width: 130px;
+  }
+  .showcaseOriginal > p {
+    flex: 1;
+    max-width: none;
+    min-width: 230px;
+  }
+  .showcaseOriginal > a {
+    margin-left: auto;
+  }
+  .showcaseFooter {
+    font-size: 8px;
+  }
+}
+@media (max-width: 520px) {
+  .wrap {
+    width: calc(100% - 40px);
+  }
+  .section {
+    padding: 55px 0;
+  }
+  .designRoot h2 {
+    font-size: 36px;
+  }
+  .designRoot p {
+    font-size: 12px;
+  }
+  .headerInner {
+    height: 75px;
+    width: calc(100% - 32px);
+    gap: 9px;
+  }
+  .wordmark {
+    gap: 6px;
+  }
+  .wordmark > span:last-child {
+    font-size: 24px;
+  }
+  .wordmark > span:last-child > span {
+    font-size: 5.5px;
+    letter-spacing: 1.4px;
+    margin-top: 6px;
+  }
+  .brandSymbol {
+    width: 30px;
+    height: 36px;
+  }
+  .brandSymbol > svg {
+    width: 23px;
+  }
+  .headerEnquire {
+    font-size: 9px;
+    padding: 9px 11px;
+    gap: 11px;
+  }
+  .headerEnquire > svg {
+    width: 13px;
+  }
+  .menuButton {
+    padding: 5px;
+  }
+  .menuButton > svg {
+    width: 21px;
+  }
+  .mobileLinks {
+    padding-inline: 20px;
+    max-height: calc(100dvh - 75px);
+  }
+  .kicker {
+    font-size: 8px;
+    letter-spacing: 1.3px;
+  }
+  .primaryButton {
+    font-size: 10px;
+    gap: 22px;
+    padding: 13px 18px;
+  }
+  .inlineLink {
+    font-size: 11px;
+    gap: 17px;
+  }
+  .sectionHeading {
+    margin-bottom: 30px;
+  }
+  .sectionHeading > p {
+    font-size: 11px;
+    margin-top: 17px;
+  }
+  .sectionHeading > p > br {
+    display: none;
+  }
+  .stageGrid {
+    gap: 12px;
+  }
+  .stageCard {
+    min-height: 300px;
+    padding: 23px 16px 60px;
+  }
+  .stageCard h3 {
+    font-size: 23px;
+  }
+  .stageTop {
+    margin-bottom: 22px;
+  }
+  .stageTop > svg {
+    width: 23px;
+  }
+  .stageTop > small {
+    font-size: 8px;
+  }
+  .stageClasses {
+    font-size: 7px;
+    letter-spacing: 0.7px;
+  }
+  .stageCard p {
+    font-size: 10px;
+    line-height: 1.85;
+    margin-top: 13px;
+  }
+  .stageLink {
+    right: 17px;
+    bottom: 17px;
+    width: 29px;
+    height: 29px;
+  }
+  .stageLink > svg {
+    width: 17px;
+  }
+  .heritageUtility {
+    padding: 7px 20px;
+    font-size: 6px;
+    letter-spacing: 0.7px;
+  }
+  .heritage .brandSymbol {
+    width: 30px;
+    height: 35px;
+  }
+  .heritageHero {
+    min-height: 580px;
+  }
+  .heritageHero > .wrap {
+    padding-block: 55px;
+  }
+  .heritageHero h1 {
+    font-size: 59px;
+    line-height: 1.06;
+    letter-spacing: -2.4px;
+    margin-top: 23px;
+  }
+  .heritageHero .kicker {
+    font-size: 7px;
+    letter-spacing: 1px;
+    max-width: 290px;
+  }
+  .heritageHero p {
+    font-size: 12px;
+    margin-top: 24px;
+  }
+  .heritageHero .heroButtons {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 23px;
+    margin-top: 29px;
+  }
+  .lightLink {
+    font-size: 10px;
+    gap: 14px;
+  }
+  .heritageHeroCaption {
+    font-size: 6px;
+    letter-spacing: 1px;
+    margin-top: 40px;
+    max-width: 290px;
+  }
+  .heritageHero > .photo > img {
+    object-position: 55% 50%;
+  }
+  .heritageOverlay {
+    background: linear-gradient(90deg, #10233ff2, #10233fce 65%, #10233f99);
+  }
+  .heritagePillars > .wrap > div,
+  .heritagePillars > .wrap > div + div {
+    padding: 19px 0;
+    gap: 17px;
+  }
+  .heritagePillars svg {
+    width: 25px;
+  }
+  .heritagePillars strong {
+    font-size: 18px;
+  }
+  .heritagePillars small {
+    font-size: 9px;
+  }
+  .heritageWelcome {
+    gap: 35px;
+  }
+  .heritageWelcome h2 {
+    font-size: 39px;
+    margin-top: 18px;
+  }
+  .heritageWelcome p {
+    font-size: 12px;
+    margin-top: 20px;
+  }
+  .heritagePortrait {
+    margin-left: 15px;
+    padding: 9px;
+  }
+  .heritagePortrait > .photo {
+    height: 300px;
+  }
+  .heritagePortrait > span {
+    left: -24px;
+    bottom: 22px;
+    padding: 19px 25px;
+    font-size: 19px;
+  }
+  .heritagePortrait small {
+    font-size: 8px;
+  }
+  .heritageLearning {
+    padding-block: 55px;
+  }
+  .heritageLearning .sectionHeading h2 {
+    font-size: 36px;
+  }
+  .heritageLearning .sectionHeading p {
+    font-size: 11px;
+  }
+  .heritage .stageCard {
+    padding: 25px 18px 57px;
+    min-height: 290px;
+  }
+  .heritage .stageCard h3 {
+    font-size: 22px;
+  }
+  .heritage .stageCard p {
+    font-size: 10px;
+  }
+  .heritageLife > .photo {
+    height: 300px;
+  }
+  .heritageLife h2 {
+    font-size: 37px;
+    margin-top: 18px;
+  }
+  .heritageLife p {
+    font-size: 11px;
+  }
+  .heritageLife ul {
+    font-size: 10px;
+  }
+  .horizon .wordmark > span:last-child {
+    font-size: 23px;
+  }
+  .horizon .wordmark > span:last-child > span {
+    font-size: 5px;
+    letter-spacing: 1.2px;
+  }
+  .horizon .brandSymbol {
+    width: 31px;
+    height: 34px;
+    border-radius: 9px;
+  }
+  .horizonHero {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding-block: 35px 45px;
+  }
+  .horizonTag {
+    font-size: 7px;
+    letter-spacing: 0.6px;
+  }
+  .horizonCopy h1 {
+    font-size: 89px;
+    line-height: 0.95;
+    max-width: 350px;
+    margin-top: 26px;
+  }
+  .horizonAsterisk {
+    right: 5px;
+    top: 74px;
+    width: 59px;
+    height: 59px;
+  }
+  .horizonCopy > p {
+    font-size: 12px;
+    max-width: 290px;
+    margin-top: 25px;
+  }
+  .horizonCopy > .primaryButton {
+    margin-top: 25px;
+  }
+  .horizonFoot {
+    font-size: 7px;
+    margin-top: 25px;
+  }
+  .horizonMosaic {
+    height: 410px;
+    margin-right: 5px;
+  }
+  .horizonMosaic > .photo:first-child {
+    border-top-left-radius: 100px;
+  }
+  .horizonSticker {
+    font-size: 13px;
+    padding: 17px;
+    right: -8px;
+    top: -12px;
+  }
+  .horizonLocation {
+    font-size: 19px;
+    padding: 20px;
+    border-bottom-right-radius: 60px;
+  }
+  .horizonTicker {
+    flex-wrap: wrap;
+    font-size: 14px;
+    gap: 13px 20px;
+    justify-content: center;
+    padding: 21px 25px;
+  }
+  .horizonTicker > span {
+    flex-basis: 35%;
+    text-align: center;
+  }
+  .horizonTicker > svg {
+    width: 16px;
+    height: 16px;
+  }
+  .horizonTicker > svg:nth-child(4),
+  .horizonTicker > svg:nth-child(8) {
+    display: none;
+  }
+  .horizonIntro > h2 {
+    font-size: 38px;
+  }
+  .horizonIntro > div > p {
+    font-size: 12px;
+  }
+  .horizonLearning {
+    padding-block: 55px;
+  }
+  .horizonSectionTop {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+  .horizonSectionTop h2 {
+    font-size: 40px;
+  }
+  .horizonSectionTop > p {
+    font-size: 11px;
+    max-width: 300px;
+  }
+  .horizon .stageGrid {
+    gap: 12px;
+  }
+  .horizon .stageCard {
+    padding: 23px 16px 58px;
+    min-height: 300px;
+    border-radius: 11px;
+  }
+  .horizon .stageCard h3 {
+    font-size: 22px;
+  }
+  .horizon .stageCard p {
+    font-size: 10px;
+  }
+  .horizonExperiences {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .horizonExperiences > article {
+    padding: 27px;
+    min-height: 270px;
+  }
+  .horizonExperiences h3 {
+    font-size: 32px;
+  }
+  .horizonExperiences > article > span {
+    font-size: 8px;
+    margin-top: 22px;
+  }
+  .horizonExperiences p {
+    font-size: 12px;
+    max-width: 280px;
+  }
+  .horizonExperiences > article > svg:last-child {
+    width: 21px;
+    height: 21px;
+    right: 25px;
+    top: 31px;
+  }
+  .bloom .wordmark > span:last-child {
+    font-size: 24px;
+  }
+  .bloomHero {
+    grid-template-columns: 1fr;
+    gap: 45px;
+    padding-block: 32px 68px;
+  }
+  .bloomHello {
+    font-size: 8px;
+    letter-spacing: 0.8px;
+  }
+  .bloomHero h1 {
+    font-size: 67px;
+    line-height: 1.03;
+    margin-top: 24px;
+  }
+  .bloomSparkle {
+    right: 2px;
+    top: 7px;
+    width: 29px;
+    height: 29px;
+  }
+  .bloomHero p {
+    font-size: 12px;
+    margin-top: 24px;
+    max-width: 315px;
+  }
+  .bloomHero .primaryButton {
+    margin-top: 25px;
+  }
+  .bloomAge {
+    font-size: 8px;
+    margin-top: 17px;
+  }
+  .bloomVisual {
+    margin: 12px 11px 0 15px;
+  }
+  .bloomVisual > .photo {
+    height: 365px;
+  }
+  .bloomSun {
+    left: -27px;
+    top: -28px;
+  }
+  .bloomSun > svg {
+    width: 70px;
+    height: 70px;
+  }
+  .bloomNote {
+    left: -22px;
+    bottom: -20px;
+    padding: 18px;
+    gap: 10px;
+    font-size: 9px;
+  }
+  .bloomNote strong {
+    font-size: 17px;
+  }
+  .bloomFlower {
+    right: -22px;
+    bottom: 28px;
+  }
+  .bloomFlower > svg {
+    width: 55px;
+    height: 55px;
+  }
+  .bloomRibbon {
+    gap: 17px;
+    padding: 22px 20px;
+    flex-wrap: wrap;
+  }
+  .bloomRibbon > span {
+    font-size: 14px;
+  }
+  .bloomRibbon > svg {
+    width: 23px;
+    height: 23px;
+  }
+  .bloomRibbon > svg:last-child {
+    display: none;
+  }
+  .bloomRibbon > span:nth-last-child(2) {
+    display: none;
+  }
+  .bloomWelcomeArt {
+    padding-right: 15px;
+    padding-bottom: 35px;
+  }
+  .bloomWelcomeArt > .photo {
+    height: 280px;
+    border-top-right-radius: 85px;
+  }
+  .bloomWelcomeArt > span {
+    width: 140px;
+    height: 140px;
+    font-size: 11px;
+  }
+  .bloomWelcomeArt strong {
+    font-size: 21px;
+  }
+  .bloomWelcomeArt > span > svg {
+    width: 26px;
+    height: 26px;
+    margin-bottom: 8px;
+  }
+  .bloomWelcome h2 {
+    font-size: 41px;
+    margin-top: 18px;
+  }
+  .bloomWelcome p {
+    font-size: 12px;
+  }
+  .bloomLearning {
+    padding-block: 55px;
+  }
+  .bloomLearning .sectionHeading h2 {
+    font-size: 37px;
+  }
+  .bloom .stageGrid {
+    gap: 12px;
+  }
+  .bloom .stageCard {
+    border-radius: 45px 45px 12px 12px;
+    padding: 29px 16px 60px;
+    min-height: 305px;
+  }
+  .bloom .stageCard h3 {
+    font-size: 22px;
+  }
+  .bloom .stageCard p {
+    font-size: 10px;
+  }
+  .bloomActivities {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    margin-top: 35px;
+  }
+  .bloomActivities article {
+    max-width: 300px;
+    margin-inline: auto;
+  }
+  .bloomActivities article > span {
+    height: 68px;
+    width: 68px;
+    margin-bottom: 22px;
+  }
+  .bloomActivities h3 {
+    font-size: 27px;
+  }
+  .bloomActivities p {
+    font-size: 12px;
+  }
+  .journal .brandSymbol {
+    width: 27px;
+  }
+  .journal .headerEnquire {
+    font-size: 9px;
+    gap: 10px;
+  }
+  .journalHero {
+    padding-top: 23px;
+  }
+  .journalDateline {
+    font-size: 6px;
+    letter-spacing: 0.7px;
+    gap: 20px;
+  }
+  .journalHero h1 {
+    font-size: 53px;
+    line-height: 1.08;
+    letter-spacing: -2.2px;
+    margin-top: 29px;
+  }
+  .journalHeroBottom {
+    grid-template-columns: 1fr 80px;
+    gap: 18px;
+    margin-block: 22px 27px;
+  }
+  .journalHeroBottom > p {
+    font-size: 11px;
+    max-width: 240px;
+  }
+  .journalHeroBottom > a {
+    grid-row: 2;
+    justify-self: start;
+    font-size: 7px;
+    gap: 13px;
+  }
+  .journalRoundel {
+    grid-column: 2;
+    grid-row: span 2;
+    align-self: center;
+    width: 80px;
+    height: 80px;
+    font-size: 5px;
+    padding-top: 11px;
+  }
+  .journalRoundel > svg {
+    width: 20px;
+    height: 20px;
+    margin-top: 5px;
+  }
+  .journalHeroPhoto {
+    height: 285px;
+  }
+  .journalHeroPhoto > img {
+    object-position: 58% 50%;
+  }
+  .journalPhotoCaption {
+    font-size: 5.5px;
+    gap: 15px;
+    letter-spacing: 0.5px;
+  }
+  .journalPhotoCaption > span:last-child {
+    text-align: right;
+  }
+  .journalManifesto > h2 {
+    font-size: 36px;
+  }
+  .journalManifesto > div > p {
+    font-size: 12px;
+  }
+  .journalLearning {
+    padding-block: 50px;
+  }
+  .journalSectionTitle {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 20px;
+    padding-top: 20px;
+  }
+  .journalSectionTitle > h2 {
+    font-size: 34px;
+    flex-basis: 70%;
+  }
+  .journalSectionTitle > span {
+    font-size: 6px;
+    max-width: none;
+  }
+  .journalSectionTitle > span:last-child {
+    margin-left: auto;
+  }
+  .journalStages {
+    margin-top: 24px;
+  }
+  .journalStages > article {
+    grid-template-columns: 30px 1fr 25px;
+    gap: 15px;
+    padding: 25px 0;
+  }
+  .journalStages > article > p {
+    grid-column: 2;
+    grid-row: 2;
+    font-size: 11px;
+    margin-top: 0;
+    max-width: 260px;
+  }
+  .journalStages > article > a {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  .journalStages h3 {
+    font-size: 29px;
+    margin-top: 7px;
+  }
+  .journalStages .kicker {
+    font-size: 7px;
+  }
+  .journalStageNumber {
+    font-size: 27px;
+    align-self: start;
+  }
+  .journalStories {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    margin-top: 27px;
+  }
+  .journalStories .photo {
+    height: 265px;
+    margin-bottom: 20px;
+  }
+  .journalStories > article > span {
+    font-size: 7px;
+  }
+  .journalStories h3 {
+    font-size: 31px;
+    max-width: 340px;
+    margin-top: 12px;
+  }
+  .journalStories p {
+    font-size: 12px;
+  }
+  .grove .brandSymbol {
+    width: 33px;
+    height: 33px;
+  }
+  .groveHero {
+    padding-top: 34px;
+  }
+  .groveEyebrow {
+    font-size: 6px;
+    letter-spacing: 0.9px;
+    gap: 7px;
+  }
+  .groveEyebrow > svg {
+    width: 14px;
+  }
+  .groveHero h1 {
+    font-size: 54px;
+    line-height: 1.08;
+    letter-spacing: -2.2px;
+    margin-top: 24px;
+  }
+  .groveHero > div > p {
+    font-size: 11px;
+    margin-top: 23px;
+  }
+  .groveHero .primaryButton {
+    font-size: 10px;
+    margin-top: 25px;
+    gap: 20px;
+  }
+  .grovePanorama {
+    padding-inline: 10px;
+    margin-top: 37px;
+  }
+  .grovePanorama > .photo {
+    height: 310px;
+    border-radius: 80px 80px 0 0;
+  }
+  .grovePanorama > .photo > img {
+    object-position: 55% 50%;
+  }
+  .grovePhotoNote {
+    left: -4px;
+    bottom: 28px;
+    padding: 14px 17px;
+    font-size: 6px;
+    gap: 10px;
+    letter-spacing: 0.7px;
+  }
+  .grovePhotoNote > svg {
+    width: 23px;
+    height: 23px;
+  }
+  .groveScroll {
+    right: 0;
+    bottom: 29px;
+    width: 37px;
+    height: 37px;
+  }
+  .groveScroll > svg {
+    width: 18px;
+  }
+  .grovePhilosophy {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .grovePhilosophy h2 {
+    font-size: 47px;
+    margin-top: 20px;
+  }
+  .grovePhilosophy .groveLead {
+    font-size: 25px;
+    line-height: 1.5;
+  }
+  .grovePhilosophy > div > p:not(.groveLead) {
+    font-size: 12px;
+    margin-top: 21px;
+  }
+  .groveValues {
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 28px;
+    padding-top: 21px;
+  }
+  .groveValues > span {
+    font-size: 9px;
+    gap: 7px;
+  }
+  .groveValues svg {
+    width: 18px;
+  }
+  .groveLearning {
+    padding-block: 55px;
+  }
+  .groveLearningHeading h2 {
+    font-size: 39px;
+    margin-top: 18px;
+  }
+  .groveLearningHeading p {
+    font-size: 11px;
+    margin-top: 20px;
+  }
+  .groveLearningHeading p > br {
+    display: none;
+  }
+  .groveLearningHeading {
+    margin-bottom: 32px;
+  }
+  .grove .stageGrid {
+    gap: 13px;
+  }
+  .grove .stageCard {
+    padding: 34px 15px 59px;
+    border-radius: 75px 75px 5px 5px;
+    min-height: 315px;
+  }
+  .grove .stageTop > svg {
+    width: 28px;
+    height: 28px;
+  }
+  .grove .stageTop > small {
+    font-size: 6px;
+    right: 0;
+  }
+  .grove .stageCard h3 {
+    font-size: 24px;
+  }
+  .grove .stageCard p {
+    font-size: 10px;
+  }
+  .groveLife {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+  .groveLifePhotos {
+    min-height: 370px;
+    gap: 14px;
+  }
+  .groveLifePhotos > .photo:first-child {
+    height: 295px;
+  }
+  .groveLifePhotos > .photo:nth-child(2) {
+    height: 295px;
+    margin-top: 50px;
+  }
+  .groveLifePhotos > span {
+    width: 70px;
+    height: 70px;
+    bottom: 0;
+    left: 27%;
+  }
+  .groveLife h2 {
+    font-size: 43px;
+    margin-top: 20px;
+  }
+  .groveLife p {
+    font-size: 12px;
+  }
+  .admissionCta {
+    padding: 50px 0;
+  }
+  .admissionCta > .wrap {
+    gap: 27px;
+  }
+  .admissionCta h2,
+  .heritage .admissionCta h2 {
+    font-size: 36px;
+    line-height: 1.15;
+    margin-top: 20px;
+  }
+  .admissionCta p {
+    font-size: 11px;
+    margin-top: 19px;
+  }
+  .ctaActions {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    width: 100%;
+  }
+  .ctaActions > .primaryButton {
+    font-size: 11px;
+    min-width: 210px;
+    justify-content: space-between;
+  }
+  .ctaActions > .inlineLink {
+    font-size: 10px;
+  }
+  .ctaActions > span {
+    font-size: 8px;
+  }
+  .horizon .admissionCta h2 {
+    font-size: 40px;
+  }
+  .bloom .admissionCta h2 {
+    font-size: 38px;
+  }
+  .journal .admissionCta h2 {
+    font-size: 44px;
+  }
+  .grove .admissionCta h2 {
+    font-size: 43px;
+  }
+  .footer {
+    padding-block: 29px;
+  }
+  .footer > .wrap {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 21px;
+  }
+  .footerBrand {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .footerBrand > strong {
+    font-size: 22px;
+  }
+  .footerBrand > span {
+    font-size: 8px;
+    margin-left: 7px;
+  }
+  .footer > .wrap > div:nth-child(2) {
+    gap: 23px;
+  }
+  .footer a {
+    font-size: 9px;
+  }
+  .footer p {
+    width: 100%;
+    font-size: 7px;
+    padding-top: 17px;
+    padding-bottom: 15px;
+  }
+  .designCaption {
+    font-size: 7px;
+    bottom: 0;
+  }
+  .showcaseHeader {
+    height: 83px;
+    width: calc(100% - 40px);
+  }
+  .showcaseBrand {
+    font-size: 29px;
+  }
+  .showcaseBrand > span {
+    font-size: 5.5px;
+    letter-spacing: 1.6px;
+  }
+  .showcaseBack {
+    font-size: 8px;
+    gap: 7px;
+  }
+  .showcaseBack > svg {
+    width: 12px;
+  }
+  .showcaseIntro {
+    padding-block: 37px 35px;
+  }
+  .showcaseIntro > .kicker {
+    font-size: 6.5px;
+    letter-spacing: 0.8px;
+    gap: 7px;
+  }
+  .showcaseIntro > .kicker > svg {
+    width: 13px;
+  }
+  .showcaseIntro > h1 {
+    font-size: 58px;
+    line-height: 1.04;
+    letter-spacing: -2.7px;
+    margin-top: 24px;
+  }
+  .showcaseIntro > p {
+    font-size: 11px;
+    margin-top: 23px;
+    max-width: 320px;
+  }
+  .showcaseIntro > p > br {
+    display: none;
+  }
+  .showcaseMeta {
+    font-size: 7px;
+    flex-wrap: wrap;
+    gap: 10px 0;
+    margin-top: 23px;
+  }
+  .showcaseMeta > span + span {
+    padding-left: 10px;
+    margin-left: 10px;
+  }
+  .collectionGrid {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    padding-bottom: 40px;
+  }
+  .previewWindow {
+    height: 285px;
+  }
+  .previewComposition {
+    padding: 25px;
+    gap: 16px;
+  }
+  .previewText > strong {
+    font-size: 35px;
+    letter-spacing: -1.3px;
+  }
+  .previewText > span:first-child {
+    font-size: 5px;
+    letter-spacing: 0.6px;
+  }
+  .previewImage {
+    height: 195px;
+  }
+  .previewPill {
+    font-size: 6px;
+    padding: 7px 9px;
+  }
+  .horizonPreview .previewText > strong {
+    font-size: 37px;
+    letter-spacing: -1.9px;
+  }
+  .horizonPreview .previewDecoration {
+    font-size: 23px;
+    padding: 9px;
+    right: 14px;
+    top: 20px;
+  }
+  .bloomPreview .previewText > strong {
+    font-size: 34px;
+    letter-spacing: -1.5px;
+  }
+  .bloomPreview .previewImage {
+    height: 200px;
+  }
+  .bloomPreview .previewDecoration {
+    font-size: 47px;
+    right: 13px;
+    top: 16px;
+  }
+  .journalPreview .previewComposition {
+    padding: 23px;
+    gap: 17px;
+  }
+  .journalPreview .previewText > strong {
+    font-size: 30px;
+  }
+  .journalPreview .previewImage {
+    height: 130px;
+  }
+  .grovePreview .previewComposition {
+    padding: 20px 30px;
+  }
+  .grovePreview .previewText > strong {
+    font-size: 33px;
+  }
+  .grovePreview .previewImage {
+    height: 130px;
+  }
+  .collectionCaption {
+    padding: 19px 1px 0;
+    gap: 13px;
+  }
+  .collectionCaption h2 {
+    font-size: 31px;
+  }
+  .collectionCaption p {
+    font-size: 11px;
+    max-width: 280px;
+    margin-top: 8px;
+  }
+  .collectionArrow {
+    width: 32px;
+    height: 32px;
+  }
+  .palette {
+    margin-top: 13px;
+  }
+  .showcaseOriginal {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 17px;
+    padding-block: 26px 35px;
+  }
+  .showcaseOriginal > span {
+    max-width: none;
+    font-size: 7px;
+  }
+  .showcaseOriginal > p {
+    font-size: 11px;
+    min-width: 0;
+    max-width: 330px;
+  }
+  .showcaseOriginal > a {
+    margin-left: 0;
+    font-size: 10px;
+  }
+  .showcaseFooter {
+    width: calc(100% - 40px);
+    flex-direction: column;
+    gap: 14px;
+    font-size: 8px;
+    padding-block: 22px;
+  }
+  .showcaseFooter > a {
+    font-size: 9px;
+  }
+}
+@media (max-width: 600px) {
+  .headerInner {
+    height: auto;
+    min-height: 75px;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-block: 12px;
+  }
+  .headerActions {
+    order: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.2fr;
+    width: 100%;
+    margin-left: 0;
+  }
+  .headerActions > a {
+    justify-content: center;
+    min-height: 42px;
+    margin-left: 0;
+    padding: 10px 8px;
+    font-size: 11px;
+    gap: 7px;
+  }
+  .menuButton {
+    margin-left: auto;
+  }
+  .mobileLinks {
+    max-height: calc(100dvh - 125px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .designRoot *,
+  .designRoot *:before,
+  .designRoot *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .collectionCard:hover {
+    transform: none;
+  }
+}

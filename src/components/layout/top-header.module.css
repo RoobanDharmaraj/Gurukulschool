@@ -1,0 +1,31 @@
+.bar {
+  flex-wrap: wrap;
+  gap: 6px 24px;
+  font-size: 11px;
+  letter-spacing: 0.25px;
+}
+
+.contacts,
+.admissions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+}
+
+.bar a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: inherit;
+}
+
+.bar a:hover {
+  text-decoration: underline;
+}
+
+.admissions > a,
+.contacts > a,
+.contacts > span {
+  white-space: nowrap;
+}

@@ -1,0 +1,853 @@
+.information {
+  --school-paper: #f8f7f1;
+  --school-ink: #273b32;
+  --school-accent: #1f493d;
+  --school-muted: #70786b;
+  --school-wash: #edf0e5;
+  --school-rule: #d5dbca;
+  color: var(--school-ink);
+  background: var(--school-paper);
+}
+.information[data-variant="heritage"] {
+  --school-paper: #faf7ef;
+  --school-ink: #142b49;
+  --school-accent: #9a7338;
+  --school-muted: #6c7380;
+  --school-wash: #eee9de;
+  --school-rule: #d8d0c0;
+}
+.information[data-variant="horizon"] {
+  --school-paper: #f8f8f2;
+  --school-ink: #1a2c47;
+  --school-accent: #234fe9;
+  --school-muted: #6b746c;
+  --school-wash: #edf0fb;
+  --school-rule: #d4d9e5;
+}
+.information[data-variant="bloom"] {
+  --school-paper: #fffaf0;
+  --school-ink: #513267;
+  --school-accent: #79509e;
+  --school-muted: #867886;
+  --school-wash: #f3ebf7;
+  --school-rule: #e1d5e5;
+}
+.information[data-variant="journal"] {
+  --school-paper: #f5f0e6;
+  --school-ink: #2c3029;
+  --school-accent: #a64d36;
+  --school-muted: #77796b;
+  --school-wash: #ece6db;
+  --school-rule: #d0c9bb;
+}
+.information[data-variant="grove"] {
+  --school-paper: #f2f0e6;
+  --school-ink: #153f35;
+  --school-accent: #526c3e;
+  --school-muted: #77816b;
+  --school-wash: #e5e9da;
+  --school-rule: #cbd2bf;
+}
+.about {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 100px 0 345px;
+  min-height: 895px;
+  scroll-margin-top: 20px;
+}
+.aboutInner,
+.contentInner,
+.familyInner {
+  width: min(1200px, calc(100% - 104px));
+  margin-inline: auto;
+  position: relative;
+  z-index: 1;
+}
+.aboutInner {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  line-height: 1.7;
+  color: var(--school-accent);
+}
+.eyebrow > span {
+  height: 1px;
+  width: 65px;
+  display: block;
+  background: var(--school-accent);
+  opacity: 0.65;
+}
+.information .title {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 43px;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  font-weight: 400;
+  color: var(--school-ink);
+  margin: 23px 0 0;
+}
+.information .title > em {
+  font-style: normal;
+  color: var(--school-accent);
+}
+.information[data-variant="horizon"] .title,
+.information[data-variant="bloom"] .title {
+  font-family: "DM Sans", sans-serif;
+  font-size: 39px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -1.8px;
+}
+.bodyCopy {
+  margin-top: 24px;
+}
+.information .bodyCopy > p,
+.information .familyIntroduction > p {
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  line-height: 1.95;
+  color: var(--school-muted);
+  margin: 0;
+}
+.information .bodyCopy > p + p {
+  margin-top: 14px;
+}
+.information .aboutSignature {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--school-ink);
+  margin-top: 25px;
+}
+.information .aboutSignature > strong {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-weight: 400;
+  font-size: 24px;
+  color: var(--school-accent);
+  letter-spacing: -0.5px;
+}
+.action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  background: var(--school-accent);
+  color: #fff !important;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  min-height: 49px;
+  padding: 13px 22px;
+  margin-top: 28px;
+  transition:
+    filter 0.2s,
+    box-shadow 0.2s;
+}
+.action:hover {
+  filter: brightness(1.12);
+  box-shadow: 0 5px 15px #00000012;
+}
+.action > svg,
+.textAction > svg {
+  transition: transform 0.2s;
+}
+.action:hover > svg,
+.textAction:hover > svg {
+  transform: translate(2px, -2px);
+}
+.highlights {
+  border: 1px solid var(--school-rule);
+  background: var(--school-wash);
+}
+.highlight {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  gap: 23px;
+  padding: 28px 25px 28px 29px;
+  border-left: 4px solid var(--school-accent);
+  min-height: 144px;
+}
+.highlight:first-child {
+  background: var(--school-paper);
+}
+.highlight + .highlight {
+  border-top: 1px solid var(--school-rule);
+}
+.factValue {
+  display: block;
+  font-family: "DM Sans", sans-serif;
+  font-size: 38px;
+  font-weight: 600;
+  letter-spacing: -1.5px;
+  line-height: 1.1;
+  color: var(--school-accent);
+}
+.textValue {
+  font-size: 27px;
+  letter-spacing: -1px;
+}
+.information .highlight h3 {
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.6;
+  margin: 10px 0 0;
+  color: var(--school-ink);
+}
+.information .highlight > p {
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  line-height: 1.9;
+  color: var(--school-muted);
+  margin: 0;
+}
+.aboutBackdrop {
+  position: absolute;
+  z-index: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 345px;
+  pointer-events: none;
+}
+.aboutBackdrop > img {
+  object-fit: contain;
+  object-position: center bottom;
+}
+.backdropFade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    var(--school-paper) 0%,
+    transparent 35%
+  );
+}
+.buildingCaption {
+  position: absolute;
+  z-index: 2;
+  bottom: 13px;
+  right: 25px;
+  font:
+    6px "DM Sans",
+    sans-serif;
+  letter-spacing: 1.1px;
+  color: var(--school-ink);
+  padding: 6px 8px;
+  background: color-mix(in srgb, var(--school-paper) 85%, transparent);
+}
+.purpose {
+  padding: 85px 0 95px;
+  background: var(--school-wash);
+}
+.purposeHeading {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  column-gap: 80px;
+  align-items: end;
+}
+.purposeHeading > .eyebrow {
+  grid-column: span 2;
+}
+.purposeHeading .title {
+  font-size: 48px;
+  margin-top: 22px;
+}
+.information .purposeHeading > p {
+  font:
+    12px/1.95 "DM Sans",
+    sans-serif;
+  color: var(--school-muted);
+  max-width: 360px;
+  margin: 0 0 5px;
+}
+.purposeGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-top: 38px;
+}
+.purposeCard {
+  padding: 33px 35px 30px;
+  border: 1px solid var(--school-rule);
+  background: var(--school-paper);
+}
+.purposeCardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.purposeCardTop > span {
+  display: grid;
+  place-items: center;
+  width: 57px;
+  height: 57px;
+  border: 1px solid var(--school-rule);
+  border-radius: 50%;
+  color: var(--school-accent);
+}
+.purposeCardTop > small {
+  font:
+    10px "DM Sans",
+    sans-serif;
+  color: var(--school-muted);
+}
+.purposeCard h3 {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.6px;
+  margin: 24px 0 0;
+}
+.information .purposeCard > p {
+  font:
+    12px/1.95 "DM Sans",
+    sans-serif;
+  color: var(--school-muted);
+  max-width: 470px;
+  margin-top: 17px;
+}
+.purposeDetail {
+  display: block;
+  border-top: 1px solid var(--school-rule);
+  padding-top: 19px;
+  margin-top: 24px;
+  font:
+    10px/1.8 "DM Sans",
+    sans-serif;
+  color: var(--school-accent);
+}
+.families {
+  padding: 100px 0;
+}
+.familyInner {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 105px;
+  align-items: center;
+}
+.familyMark {
+  display: grid;
+  place-items: center;
+  height: 61px;
+  width: 61px;
+  background: var(--school-wash);
+  border-radius: 50%;
+  color: var(--school-accent);
+  margin-bottom: 26px;
+}
+.familyIntroduction .title {
+  font-size: 52px;
+  margin-top: 22px;
+}
+.familyIntroduction .title > em {
+  font-style: italic;
+}
+.information .familyIntroduction > p {
+  margin-top: 22px;
+  max-width: 410px;
+}
+.information .familyIntroduction > p + p {
+  margin-top: 15px;
+}
+.textAction {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  border-bottom: 1px solid var(--school-rule);
+  padding: 6px 0 8px;
+  font:
+    500 11px "DM Sans",
+    sans-serif;
+  color: var(--school-accent) !important;
+  margin-top: 25px;
+}
+.familySteps {
+  border-top: 1px solid var(--school-rule);
+}
+.familyStep {
+  display: grid;
+  grid-template-columns: 36px 1fr;
+  gap: 20px;
+  padding: 29px 0;
+  border-bottom: 1px solid var(--school-rule);
+}
+.familyStep > span {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 28px;
+  line-height: 1.1;
+  letter-spacing: -0.7px;
+  color: var(--school-accent);
+  opacity: 0.65;
+}
+.information .familyStep h3 {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.5px;
+  margin: 0;
+}
+.information .familyStep p {
+  font:
+    12px/1.9 "DM Sans",
+    sans-serif;
+  color: var(--school-muted);
+  margin-top: 13px;
+}
+.information[data-variant="bloom"] .action,
+.information[data-variant="grove"] .action {
+  border-radius: 30px;
+}
+.information[data-variant="horizon"] .purposeCard,
+.information[data-variant="bloom"] .purposeCard {
+  border-radius: 15px;
+}
+.information[data-variant="bloom"] .purposeCard h3,
+.information[data-variant="horizon"] .purposeCard h3 {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  font-size: 27px;
+  letter-spacing: -1px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .information [data-reveal="pending"][data-enter="left"] {
+    transform: translate3d(-16px, 15px, 0);
+  }
+  .information [data-reveal="pending"][data-enter="right"] {
+    transform: translate3d(16px, 15px, 0);
+  }
+  .information [data-reveal="pending"][data-enter="building"] {
+    transform: translate3d(0, 35px, 0);
+  }
+}
+@media (min-width: 1600px) {
+  .aboutBackdrop {
+    height: 385px;
+  }
+  .about {
+    padding-bottom: 385px;
+    min-height: 960px;
+  }
+  .aboutInner,
+  .contentInner,
+  .familyInner {
+    width: min(1280px, calc(100% - 144px));
+  }
+}
+@media (max-width: 1100px) {
+  .aboutInner,
+  .contentInner,
+  .familyInner {
+    width: calc(100% - 64px);
+  }
+  .about {
+    padding-top: 80px;
+    padding-bottom: 315px;
+    min-height: 850px;
+  }
+  .aboutInner {
+    gap: 45px;
+    grid-template-columns: 1.12fr 1fr;
+  }
+  .information .title {
+    font-size: 38px;
+  }
+  .information[data-variant="horizon"] .title,
+  .information[data-variant="bloom"] .title {
+    font-size: 35px;
+  }
+  .highlight {
+    padding: 25px 20px;
+    gap: 17px;
+    min-height: 145px;
+  }
+  .factValue {
+    font-size: 34px;
+  }
+  .textValue {
+    font-size: 24px;
+  }
+  .information .highlight h3 {
+    font-size: 9px;
+  }
+  .information .highlight > p {
+    font-size: 10px;
+  }
+  .aboutBackdrop {
+    height: 310px;
+  }
+  .purposeHeading {
+    gap: 25px 45px;
+  }
+  .purposeHeading .title {
+    font-size: 42px;
+  }
+  .purposeCard {
+    padding: 29px;
+  }
+  .familyInner {
+    gap: 60px;
+  }
+  .familyIntroduction .title {
+    font-size: 47px;
+  }
+  .information .familyStep h3 {
+    font-size: 24px;
+  }
+  .information .familyStep p {
+    font-size: 11px;
+  }
+}
+@media (max-width: 800px) {
+  .aboutInner,
+  .contentInner,
+  .familyInner {
+    width: calc(100% - 48px);
+  }
+  .about {
+    padding: 65px 0 280px;
+    min-height: 0;
+  }
+  .aboutInner {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .introduction {
+    max-width: 620px;
+  }
+  .information .title {
+    font-size: 43px;
+    max-width: 600px;
+  }
+  .information[data-variant="horizon"] .title,
+  .information[data-variant="bloom"] .title {
+    font-size: 39px;
+  }
+  .information .bodyCopy > p {
+    font-size: 13px;
+  }
+  .highlights {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .highlight {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 18px;
+    padding: 25px 20px;
+    min-height: 235px;
+    border-left: 0;
+    border-top: 3px solid var(--school-accent);
+  }
+  .highlight + .highlight {
+    border-top: 3px solid var(--school-accent);
+    border-left: 1px solid var(--school-rule);
+  }
+  .information .highlight h3 {
+    font-size: 10px;
+  }
+  .information .highlight > p {
+    font-size: 11px;
+  }
+  .factValue {
+    font-size: 35px;
+  }
+  .textValue {
+    font-size: 25px;
+  }
+  .aboutBackdrop {
+    height: 270px;
+  }
+  .purpose {
+    padding: 65px 0;
+  }
+  .purposeHeading {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .purposeHeading > .eyebrow {
+    grid-column: auto;
+  }
+  .purposeHeading .title {
+    font-size: 43px;
+    margin-top: 0;
+  }
+  .information .purposeHeading > p {
+    max-width: 480px;
+    margin: 0;
+    font-size: 12px;
+  }
+  .purposeGrid {
+    gap: 20px;
+    margin-top: 29px;
+  }
+  .purposeCard {
+    padding: 27px;
+  }
+  .information .purposeCard > p {
+    font-size: 11px;
+  }
+  .purposeDetail {
+    font-size: 9px;
+  }
+  .familyInner {
+    gap: 40px;
+    grid-template-columns: 1fr;
+  }
+  .families {
+    padding: 70px 0;
+  }
+  .familyIntroduction .title {
+    font-size: 46px;
+  }
+  .information .familyIntroduction > p {
+    max-width: 550px;
+    font-size: 13px;
+  }
+  .information .familyStep h3 {
+    font-size: 27px;
+  }
+  .information .familyStep p {
+    font-size: 12px;
+  }
+  .familyMark {
+    height: 55px;
+    width: 55px;
+    margin-bottom: 22px;
+  }
+  .familySteps {
+    max-width: 650px;
+  }
+  .buildingCaption {
+    font-size: 5px;
+    right: 15px;
+    bottom: 10px;
+  }
+}
+@media (max-width: 520px) {
+  .aboutInner,
+  .contentInner,
+  .familyInner {
+    width: calc(100% - 40px);
+  }
+  .about {
+    padding: 52px 0 200px;
+  }
+  .eyebrow {
+    font-size: 8px;
+    gap: 10px;
+    letter-spacing: 1.2px;
+  }
+  .eyebrow > span {
+    width: 48px;
+  }
+  .information .title {
+    font-size: 35px;
+    line-height: 1.22;
+    letter-spacing: -1px;
+    margin-top: 21px;
+  }
+  .information[data-variant="horizon"] .title,
+  .information[data-variant="bloom"] .title {
+    font-size: 32px;
+    letter-spacing: -1.3px;
+    line-height: 1.23;
+  }
+  .bodyCopy {
+    margin-top: 21px;
+  }
+  .information .bodyCopy > p {
+    font-size: 12px;
+    line-height: 1.9;
+  }
+  .information .bodyCopy > p + p {
+    margin-top: 15px;
+  }
+  .information .aboutSignature {
+    font-size: 11px;
+    gap: 4px 8px;
+    margin-top: 24px;
+  }
+  .information .aboutSignature > strong {
+    font-size: 22px;
+  }
+  .action {
+    font-size: 10px;
+    min-height: 46px;
+    padding: 12px 18px;
+    gap: 23px;
+    margin-top: 25px;
+  }
+  .aboutInner {
+    gap: 30px;
+  }
+  .highlights {
+    display: block;
+  }
+  .highlight {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 18px;
+    padding: 24px 20px;
+    min-height: 130px;
+    border-top: 0;
+    border-left: 3px solid var(--school-accent);
+    align-items: center;
+  }
+  .highlight + .highlight {
+    border-top: 1px solid var(--school-rule);
+    border-left: 3px solid var(--school-accent);
+  }
+  .factValue {
+    font-size: 33px;
+  }
+  .textValue {
+    font-size: 24px;
+    letter-spacing: -1px;
+  }
+  .information .highlight h3 {
+    font-size: 9px;
+    line-height: 1.7;
+    margin-top: 8px;
+  }
+  .information .highlight > p {
+    font-size: 10px;
+    line-height: 1.9;
+  }
+  .aboutBackdrop {
+    height: 195px;
+    width: 130%;
+    left: -15%;
+  }
+  .aboutBackdrop > img {
+    object-fit: cover;
+    object-position: center bottom;
+  }
+  .buildingCaption {
+    font-size: 4px;
+    letter-spacing: 0.7px;
+    right: 10px;
+    padding: 4px 6px;
+    bottom: 7px;
+  }
+  .purpose {
+    padding: 52px 0;
+  }
+  .purposeHeading {
+    gap: 19px;
+  }
+  .purposeHeading .title {
+    font-size: 36px;
+    margin-top: 0;
+    line-height: 1.15;
+  }
+  .information .purposeHeading > p {
+    font-size: 11px;
+    line-height: 1.9;
+  }
+  .purposeGrid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+    margin-top: 27px;
+  }
+  .purposeCard {
+    padding: 27px;
+  }
+  .purposeCardTop > span {
+    width: 50px;
+    height: 50px;
+  }
+  .purposeCardTop > span > svg {
+    width: 26px;
+    height: 26px;
+  }
+  .purposeCard h3 {
+    font-size: 30px;
+    margin-top: 22px;
+  }
+  .information .purposeCard > p {
+    font-size: 12px;
+    margin-top: 16px;
+  }
+  .purposeDetail {
+    font-size: 9px;
+    line-height: 1.8;
+    margin-top: 22px;
+    padding-top: 17px;
+  }
+  .families {
+    padding: 55px 0;
+  }
+  .familyInner {
+    gap: 31px;
+  }
+  .familyIntroduction .title {
+    font-size: 41px;
+    margin-top: 20px;
+  }
+  .information .familyIntroduction > p {
+    font-size: 12px;
+    line-height: 1.9;
+    margin-top: 21px;
+  }
+  .familyMark {
+    height: 51px;
+    width: 51px;
+    margin-bottom: 23px;
+  }
+  .familyMark > svg {
+    width: 29px;
+    height: 29px;
+  }
+  .textAction {
+    font-size: 10px;
+    gap: 18px;
+    margin-top: 22px;
+  }
+  .familyStep {
+    grid-template-columns: 26px 1fr;
+    gap: 15px;
+    padding: 24px 0;
+  }
+  .familyStep > span {
+    font-size: 24px;
+  }
+  .information .familyStep h3 {
+    font-size: 25px;
+  }
+  .information .familyStep p {
+    font-size: 11px;
+    line-height: 1.9;
+    margin-top: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .information * {
+    transition: none !important;
+  }
+  .action:hover > svg,
+  .textAction:hover > svg {
+    transform: none;
+  }
+}

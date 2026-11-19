@@ -1,0 +1,414 @@
+.section {
+  padding: 88px 0 64px;
+  background: #f1eee5;
+  color: #142b49;
+  font-family: "DM Sans", sans-serif;
+  scroll-margin-top: 100px;
+}
+.wrap {
+  width: min(1200px, calc(100% - 96px));
+  margin-inline: auto;
+}
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 32px;
+  margin-bottom: 36px;
+}
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+.eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 2px;
+  background: #a47a36;
+}
+.section .heading h2 {
+  margin: 0;
+  font-family: "DM Serif Display", serif;
+  font-size: clamp(2.25rem, 3.5vw, 3.25rem);
+  font-weight: 400;
+  line-height: 1.13;
+  letter-spacing: -0.045em;
+}
+.headingNote {
+  padding-bottom: 6px;
+  max-width: 330px;
+}
+.headingNote > svg {
+  color: #a47a36;
+  margin-bottom: 12px;
+}
+.section .headingNote p {
+  margin: 0;
+  color: #596678;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+.tile {
+  --card-ink: #142b49;
+  --card-muted: #526473;
+  --card-accent: #936924;
+  position: relative;
+  min-width: 0;
+  border-radius: 22px;
+}
+.section .card {
+  position: relative;
+  display: block;
+  height: 100%;
+  min-height: 270px;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid #142b490e;
+  border-radius: inherit;
+  background: #fcfaf4;
+  color: var(--card-ink);
+  text-decoration: none;
+  transition:
+    box-shadow 0.3s,
+    transform 0.3s;
+}
+.card:focus-visible {
+  outline: 3px solid #a47a36;
+  outline-offset: 5px;
+}
+.cardImage {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+}
+.cardImage img {
+  object-fit: cover;
+  transition: transform 0.65s cubic-bezier(0.2, 0.65, 0.3, 1);
+}
+.cardInner {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  height: 100%;
+  padding: 28px;
+}
+.cardHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  color: var(--card-accent);
+}
+.classes {
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.cardContent {
+  margin-top: 24px;
+}
+.section .card h3 {
+  margin: 0;
+  max-width: 100%;
+  font-family: "DM Serif Display", serif;
+  font-size: 1.875rem;
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+}
+.section .card p {
+  margin: 12px 0 0;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--card-muted);
+}
+.cardLink {
+  display: block;
+  align-self: flex-start;
+  width: fit-content;
+  margin-top: auto;
+  padding-top: 22px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: #a47a3655;
+  text-underline-offset: 6px;
+  transition: text-decoration-color 0.25s;
+}
+.tile[data-tone="kindergarten"] {
+  --card-ink: #fffaf0;
+  --card-muted: #f0eee5;
+  --card-accent: #efd29a;
+  grid-column: span 2;
+  grid-row: span 2;
+}
+.tile[data-tone="kindergarten"] .card {
+  background: #142b49;
+}
+.tile[data-tone="kindergarten"] .card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    180deg,
+    #0d223e55 0%,
+    #0d223e00 28%,
+    #0d223e88 53%,
+    #0d223ef5 100%
+  );
+}
+.tile[data-tone="kindergarten"] .cardImage img {
+  object-position: 48% center;
+}
+.tile[data-tone="kindergarten"] .cardInner {
+  padding: 32px;
+}
+.tile[data-tone="kindergarten"] .cardHeader {
+  align-self: flex-start;
+  padding: 8px 15px 8px 8px;
+  border: 1px solid #ffffff40;
+  border-radius: 40px;
+  background: #142b4999;
+  backdrop-filter: blur(10px);
+}
+.tile[data-tone="kindergarten"] .icon {
+  width: 35px;
+  height: 35px;
+  border: 0;
+  background: #ffffff18;
+}
+.tile[data-tone="kindergarten"] .cardContent {
+  margin-top: auto;
+  padding-top: 120px;
+}
+.featureLabel {
+  display: block;
+  margin-bottom: 12px;
+  color: #efd29a;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+}
+.section .tile[data-tone="kindergarten"] h3 {
+  font-size: clamp(2.25rem, 3.6vw, 3.5rem);
+}
+.tile[data-tone="kindergarten"] p {
+  max-width: 350px;
+}
+.tile[data-tone="kindergarten"] .cardLink {
+  margin-top: 0;
+  text-decoration-color: #efd29a99;
+}
+.tile[data-tone="primary"] {
+  grid-column: span 2;
+}
+.tile[data-tone="primary"] .cardImage {
+  left: 58%;
+  z-index: -1;
+}
+.tile[data-tone="primary"] .cardImage img {
+  object-position: 35% center;
+}
+.tile[data-tone="primary"] .cardInner {
+  width: 61%;
+  padding-right: 28px;
+  background: linear-gradient(90deg, #fcfaf4 87%, #fcfaf400);
+}
+.tile[data-tone="primary"] .cardContent {
+  padding-right: 6px;
+}
+.tile[data-tone="middle"] .card {
+  background: #e2e8dc;
+}
+.tile[data-tone="middle"] {
+  --card-accent: #48634b;
+  --card-muted: #4b6052;
+}
+.tile[data-tone="senior"] {
+  --card-ink: #fffaf0;
+  --card-muted: #d2dbe4;
+  --card-accent: #e7c17e;
+}
+.tile[data-tone="senior"] .card {
+  background: #142b49;
+}
+.tile[data-tone="senior"] .card::before,
+.tile[data-tone="middle"] .card::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 200px;
+  height: 200px;
+  right: -105px;
+  top: -110px;
+  border: 1px solid #d7ad6645;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 22px #d7ad6612,
+    0 0 0 44px #d7ad660b;
+}
+.tile[data-tone="middle"] .card::before {
+  border-color: #48634b22;
+  box-shadow:
+    0 0 0 22px #48634b08,
+    0 0 0 44px #48634b05;
+}
+.section .footnote {
+  margin: 24px 0 0;
+  text-align: center;
+  font-size: 0.875rem;
+  line-height: 1.65;
+  color: #596678;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .section .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 32px #142b4915;
+  }
+  .card:hover .cardImage img {
+    transform: scale(1.045);
+  }
+  .card:hover .cardLink {
+    text-decoration-color: currentColor;
+  }
+}
+@media (max-width: 1100px) {
+  .cardInner {
+    padding: 24px;
+  }
+  .cardHeader {
+    gap: 10px;
+  }
+  .tile[data-tone="primary"] .cardHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .section .card h3 {
+    font-size: 1.65rem;
+  }
+}
+@media (max-width: 900px) {
+  .wrap {
+    width: calc(100% - 64px);
+  }
+  .heading {
+    display: block;
+  }
+  .headingNote {
+    margin-top: 22px;
+    max-width: none;
+  }
+  .headingNote > svg,
+  .headingNote br {
+    display: none;
+  }
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tile[data-tone="kindergarten"] {
+    grid-column: span 1;
+    grid-row: span 2;
+  }
+  .tile[data-tone="primary"] {
+    grid-column: span 1;
+  }
+  .tile[data-tone="primary"] .cardImage {
+    left: 72%;
+    opacity: 0.5;
+  }
+  .tile[data-tone="primary"] .cardInner {
+    width: 100%;
+    background: linear-gradient(90deg, #fcfaf4 66%, #fcfaf422);
+  }
+  .tile[data-tone="primary"] .cardHeader {
+    flex-direction: row;
+    align-items: center;
+  }
+  .tile[data-tone="senior"] {
+    grid-column: span 2;
+  }
+  .tile[data-tone="senior"] .card {
+    min-height: 240px;
+  }
+  .tile[data-tone="kindergarten"] .cardInner {
+    padding: 26px;
+  }
+}
+@media (max-width: 600px) {
+  .section {
+    padding: 56px 0 42px;
+  }
+  .wrap {
+    width: calc(100% - 40px);
+  }
+  .heading {
+    margin-bottom: 28px;
+  }
+  .section .heading h2 {
+    font-size: clamp(1.875rem, 7.5vw, 2.65rem);
+  }
+  .headingNote {
+    margin-top: 18px;
+  }
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .tile[data-tone] {
+    grid-column: auto;
+    grid-row: auto;
+  }
+  .tile[data-tone="kindergarten"] .card {
+    min-height: 460px;
+  }
+  .tile[data-tone="kindergarten"] .cardInner {
+    min-height: inherit;
+  }
+  .tile[data-tone="primary"] .cardImage {
+    left: 62%;
+    opacity: 1;
+  }
+  .tile[data-tone="primary"] .cardInner {
+    width: 76%;
+    background: linear-gradient(90deg, #fcfaf4 78%, #fcfaf400);
+  }
+  .tile[data-tone="primary"] .cardHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .tile[data-tone="middle"] .card,
+  .tile[data-tone="senior"] .card {
+    min-height: 260px;
+  }
+  .section .card h3 {
+    font-size: 1.875rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .section .card,
+  .cardImage img,
+  .cardLink {
+    transition: none;
+  }
+}

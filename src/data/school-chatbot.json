@@ -1,0 +1,452 @@
+{
+  "welcome": "Hello! Welcome to Oakfield School. I can help with classes, academics, admissions and school life. What would you like to know?",
+  "fallback": "I couldn’t find a clear answer to that question. I can help with school and academic questions, such as admissions, classes, subjects and school life. For anything else, please contact the school team.",
+  "suggestions": [
+    { "label": "Admissions", "question": "How do I apply for admission?" },
+    { "label": "Classes offered", "question": "Which classes do you offer?" },
+    { "label": "Academics", "question": "What is your approach to academics?" },
+    { "label": "School visit", "question": "Can we visit the school?" }
+  ],
+  "faqs": [
+    {
+      "id": "events",
+      "question": "Where can I find school events and notices?",
+      "phrases": [
+        "events",
+        "notices",
+        "notice board",
+        "calendar",
+        "school updates",
+        "circulars",
+        "announcements"
+      ],
+      "answer": "The Events & Notices page brings together school events and information for families. You can filter the updates and open each item for details. Current entries are clearly marked samples; please confirm any real dates and arrangements with the school.",
+      "link": { "label": "Explore events and notices", "href": "/events/" }
+    },
+    {
+      "id": "gallery",
+      "question": "Where can I see school photos?",
+      "phrases": [
+        "gallery",
+        "photos",
+        "pictures",
+        "school photographs",
+        "photo gallery"
+      ],
+      "answer": "Visit the Gallery to explore photographs grouped into Learning, Creativity and Community. Select an image to open the photo viewer. These are illustrative sample photographs, rather than verified images of an Oakfield campus.",
+      "link": { "label": "Open the gallery", "href": "/gallery/" }
+    },
+    {
+      "id": "admissions",
+      "question": "How do I apply for admission?",
+      "phrases": [
+        "admission",
+        "admissions",
+        "apply",
+        "application process",
+        "admission process",
+        "enrol",
+        "enroll",
+        "join school",
+        "admission enquiry"
+      ],
+      "answer": "Start by completing the admission enquiry form with your contact details and the class you are interested in. The school team can explain availability, application requirements and the next steps. An enquiry does not reserve a place.",
+      "link": {
+        "label": "Send an admission enquiry",
+        "href": "/contact/#enquiry"
+      }
+    },
+    {
+      "id": "classes",
+      "question": "Which classes do you offer?",
+      "phrases": [
+        "classes",
+        "grades",
+        "class range",
+        "classes offered",
+        "lkg to 12",
+        "kindergarten to class 12",
+        "which standards"
+      ],
+      "answer": "Oakfield’s school journey runs from LKG and UKG through Classes 1–12. The four learning stages are early years, primary, middle and senior school. Please confirm places for your preferred class with the school.",
+      "link": { "label": "Explore the learning stages", "href": "/academics/" }
+    },
+    {
+      "id": "academics",
+      "question": "What is your approach to academics?",
+      "phrases": [
+        "academics",
+        "academic approach",
+        "learning approach",
+        "teaching method",
+        "education approach",
+        "curriculum",
+        "syllabus",
+        "how do teachers teach"
+      ],
+      "answer": "Our approach combines strong subject foundations with curiosity, active discovery, creative projects and collaboration. Learning develops through early years, primary, middle and senior school. Ask the school team for the confirmed syllabus and subject options for a particular class.",
+      "link": {
+        "label": "Discover our learning approach",
+        "href": "/academics/"
+      }
+    },
+    {
+      "id": "early-years",
+      "question": "What do children learn in LKG and UKG?",
+      "phrases": [
+        "lkg",
+        "ukg",
+        "kindergarten",
+        "early years",
+        "nursery",
+        "lkg ukg learning",
+        "kindergarten learning"
+      ],
+      "answer": "The early-years stage covers LKG and UKG, with stories, play, music and hands-on discovery to support first learning, confidence and friendships. Nursery provision and age eligibility are not confirmed; please ask the school team.",
+      "link": {
+        "label": "Early-years learning",
+        "href": "/academics/#early-years"
+      }
+    },
+    {
+      "id": "primary",
+      "question": "What is the primary-school learning stage?",
+      "phrases": [
+        "primary",
+        "primary school learning",
+        "class 1",
+        "class 2",
+        "class 3",
+        "class 4",
+        "class 5",
+        "classes 1 to 5"
+      ],
+      "answer": "Primary school covers Classes 1–5. The focus is on language, mathematics and science foundations, with projects, creative expression and collaborative learning.",
+      "link": { "label": "Primary learning", "href": "/academics/#primary" }
+    },
+    {
+      "id": "middle",
+      "question": "What is the middle-school learning stage?",
+      "phrases": [
+        "middle school",
+        "middle stage",
+        "class 6",
+        "class 7",
+        "class 8",
+        "classes 6 to 8"
+      ],
+      "answer": "Middle school covers Classes 6–8. Students deepen subject understanding, practise critical thinking and communication, and develop independence through inquiry, creative projects and teamwork.",
+      "link": {
+        "label": "Middle-school learning",
+        "href": "/academics/#middle"
+      }
+    },
+    {
+      "id": "senior",
+      "question": "What is the senior-school learning stage?",
+      "phrases": [
+        "senior school",
+        "secondary",
+        "higher secondary",
+        "high school",
+        "class 9",
+        "class 10",
+        "class 11",
+        "class 12",
+        "classes 9 to 12"
+      ],
+      "answer": "Senior school covers Classes 9–12, with subject depth, independent study and thoughtful preparation for the next stage. Please confirm the available subjects, streams and examination arrangements directly with the school.",
+      "link": {
+        "label": "Senior-school learning",
+        "href": "/academics/#senior"
+      }
+    },
+    {
+      "id": "subjects",
+      "question": "Which subjects and streams are available?",
+      "phrases": [
+        "subjects",
+        "subject options",
+        "streams",
+        "science stream",
+        "commerce",
+        "humanities",
+        "pcm",
+        "pcb",
+        "mathematics",
+        "maths",
+        "science subjects"
+      ],
+      "answer": "The learning approach includes language, mathematics and science foundations. A verified class-wise subject list and senior-school streams have not been published. Please request the current options for your child’s class from the school team.",
+      "link": { "label": "Ask about subjects", "href": "/contact/#enquiry" }
+    },
+    {
+      "id": "board",
+      "question": "Which board is the school affiliated with?",
+      "phrases": [
+        "board",
+        "affiliation",
+        "cbse",
+        "icse",
+        "isc",
+        "state board",
+        "karnataka board",
+        "cbse affiliated"
+      ],
+      "answer": "Board affiliation is yet to be confirmed on this website. Please ask the school for its verified affiliation details before making an admission decision.",
+      "link": { "label": "Request board details", "href": "/contact/#enquiry" }
+    },
+    {
+      "id": "fees",
+      "question": "What is the school fee structure?",
+      "phrases": [
+        "fees",
+        "fee structure",
+        "tuition fee",
+        "admission fee",
+        "school cost",
+        "payment",
+        "installments",
+        "instalments",
+        "scholarship"
+      ],
+      "answer": "The website does not publish a verified fee schedule, payment plan or scholarship policy. Please request the current fees and any additional charges for your preferred class directly from the school team.",
+      "link": {
+        "label": "Request the fee details",
+        "href": "/contact/#enquiry"
+      }
+    },
+    {
+      "id": "visit",
+      "question": "Can we visit the school?",
+      "phrases": [
+        "visit",
+        "campus visit",
+        "school tour",
+        "visit appointment",
+        "open house",
+        "see campus"
+      ],
+      "answer": "You can request a visit using the enquiry form. Choose “Campus visit” and share your questions. Visits are subject to prior confirmation; sending the form does not book an appointment.",
+      "link": { "label": "Request a school visit", "href": "/contact/#enquiry" }
+    },
+    {
+      "id": "location",
+      "question": "Where is Oakfield School located?",
+      "phrases": [
+        "location",
+        "located",
+        "address",
+        "where",
+        "bangalore",
+        "bengaluru",
+        "directions",
+        "map"
+      ],
+      "answer": "Oakfield is presented as a school in Bengaluru, Karnataka, India. A verified street address has not been added. Please contact the school to confirm the exact address and directions before planning a visit.",
+      "link": { "label": "Contact the school", "href": "/contact/" }
+    },
+    {
+      "id": "contact",
+      "question": "How can I contact the school?",
+      "phrases": [
+        "contact",
+        "phone",
+        "telephone",
+        "email",
+        "call",
+        "speak to someone",
+        "school team",
+        "contact number"
+      ],
+      "answer": "Use the Contact page to send a school or admission enquiry. A verified public phone number and email address have not been added yet.",
+      "link": { "label": "Open the Contact page", "href": "/contact/" }
+    },
+    {
+      "id": "timings",
+      "question": "What are the school timings?",
+      "phrases": [
+        "timings",
+        "school hours",
+        "opening time",
+        "closing time",
+        "start time",
+        "end time",
+        "school schedule",
+        "school days",
+        "saturday"
+      ],
+      "answer": "Confirmed school timings and working days are not published here. Please ask the school team for the current schedule for your child’s class.",
+      "link": {
+        "label": "Ask about school timings",
+        "href": "/contact/#enquiry"
+      }
+    },
+    {
+      "id": "documents",
+      "question": "Which documents are needed for admission?",
+      "phrases": [
+        "documents",
+        "admission documents",
+        "birth certificate",
+        "transfer certificate",
+        "report card",
+        "application documents"
+      ],
+      "answer": "The required documents can depend on the class and admission stage. Please request the official checklist from the school before submitting documents. Do not share personal documents in this chat.",
+      "link": {
+        "label": "Request the document checklist",
+        "href": "/contact/#enquiry"
+      }
+    },
+    {
+      "id": "eligibility",
+      "question": "What are the admission age and eligibility requirements?",
+      "phrases": [
+        "age",
+        "eligibility",
+        "minimum age",
+        "age limit",
+        "entry requirements",
+        "entrance test",
+        "admission test",
+        "admission interview"
+      ],
+      "answer": "The current age criteria, entry requirements and any assessment or interview arrangements must be confirmed directly with the school for the class you are considering.",
+      "link": {
+        "label": "Check admission eligibility",
+        "href": "/contact/#enquiry"
+      }
+    },
+    {
+      "id": "availability",
+      "question": "Are admission seats available?",
+      "phrases": [
+        "seats",
+        "availability",
+        "vacancies",
+        "admission open",
+        "last date",
+        "admission deadline",
+        "application deadline"
+      ],
+      "answer": "Seat availability, admission dates and deadlines change by class and year. Please confirm the current position with the school. This chatbot cannot reserve a seat or confirm an admission.",
+      "link": {
+        "label": "Enquire about availability",
+        "href": "/contact/#enquiry"
+      }
+    },
+    {
+      "id": "transport",
+      "question": "Does the school provide transport?",
+      "phrases": [
+        "transport",
+        "bus",
+        "bus routes",
+        "bus facility",
+        "pickup",
+        "pick up",
+        "drop off",
+        "school van"
+      ],
+      "answer": "Transport availability, routes, stops and charges have not been confirmed on the website. Please share your locality with the school team through the enquiry form and ask about the current arrangements.",
+      "link": { "label": "Ask about transport", "href": "/contact/#enquiry" }
+    },
+    {
+      "id": "activities",
+      "question": "What activities are part of school life?",
+      "phrases": [
+        "activities",
+        "extracurricular",
+        "extra curricular",
+        "co curricular",
+        "sports",
+        "art",
+        "music",
+        "clubs",
+        "school life"
+      ],
+      "answer": "Our vision for school life makes room for creativity, reading, movement, teamwork and discovery beyond lessons. Please confirm the current activities, facilities and class-wise arrangements with the school.",
+      "link": { "label": "Explore life at Oakfield", "href": "/campus/" }
+    },
+    {
+      "id": "languages",
+      "question": "Which languages are taught?",
+      "phrases": [
+        "languages",
+        "english",
+        "kannada",
+        "hindi",
+        "medium of instruction",
+        "second language",
+        "third language"
+      ],
+      "answer": "Language options and the medium of instruction have not been verified on the website. Please ask the school for the current choices and requirements for your preferred class.",
+      "link": {
+        "label": "Ask about language options",
+        "href": "/contact/#enquiry"
+      }
+    },
+    {
+      "id": "assessment",
+      "question": "How are students assessed?",
+      "phrases": [
+        "assessment",
+        "exams",
+        "examinations",
+        "tests",
+        "grading",
+        "progress report",
+        "academic progress"
+      ],
+      "answer": "Please ask the school for its class-wise assessment pattern, examination schedule and progress-reporting arrangements. These details have not been published here. The learning approach values subject understanding, independent thinking and steady progress.",
+      "link": { "label": "Ask about assessment", "href": "/contact/#enquiry" }
+    },
+    {
+      "id": "homework",
+      "question": "What is the homework policy?",
+      "phrases": ["homework", "home work", "assignments", "home learning"],
+      "answer": "A class-wise homework policy has not been published on the website. Please ask the school about home-learning expectations and how families can support their child’s progress.",
+      "link": {
+        "label": "Ask about home learning",
+        "href": "/contact/#enquiry"
+      }
+    },
+    {
+      "id": "support",
+      "question": "What learning support is available?",
+      "phrases": [
+        "learning support",
+        "special education",
+        "additional needs",
+        "counselling",
+        "counseling",
+        "extra help",
+        "remedial"
+      ],
+      "answer": "Please discuss your child’s learning needs directly with the school. Specific support provision, staffing and accessibility arrangements have not been confirmed on the website.",
+      "link": { "label": "Discuss learning needs", "href": "/contact/#enquiry" }
+    },
+    {
+      "id": "uniform",
+      "question": "What is the school uniform?",
+      "phrases": ["uniform", "dress code", "school dress", "uniform shop"],
+      "answer": "The official uniform, dress requirements and purchase details have not been published. Please request the current guidance from the school team.",
+      "link": { "label": "Ask about the uniform", "href": "/contact/#enquiry" }
+    },
+    {
+      "id": "values",
+      "question": "What are the school’s values?",
+      "phrases": [
+        "values",
+        "vision",
+        "mission",
+        "about oakfield",
+        "school philosophy",
+        "indian values"
+      ],
+      "answer": "Oakfield’s vision brings Indian values and an enquiring approach to learning together. It emphasises knowledge with character, confidence with kindness, responsibility and a close partnership with families.",
+      "link": { "label": "Get to know Oakfield", "href": "/about/" }
+    }
+  ]
+}

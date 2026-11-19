@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+out.rar
+dist/
+.env*
+!.env.example
+*.tsbuildinfo
+.sites-runtime/
+.sites-workflow/
+playwright-report/
+test-results/
+.artifacts/
