@@ -360,14 +360,22 @@
         "extracurricular",
         "extra curricular",
         "co curricular",
+        "robotics",
+        "robotics classes",
+        "exam coaching",
+        "olympiad coaching",
+        "school exam coaching",
         "sports",
         "art",
         "music",
         "clubs",
         "school life"
       ],
-      "answer": "Our vision for school life makes room for creativity, reading, movement, teamwork and discovery beyond lessons. Please confirm the current activities, facilities and class-wise arrangements with the school.",
-      "link": { "label": "Explore life at Gurukul", "href": "/campus/" }
+      "answer": "Gurukul School’s enrichment activities include robotics classes, preparation for school exams and Olympiads, arts and creative activities, and sports and movement. Ask the school team about age groups, schedules and class-wise arrangements.",
+      "link": {
+        "label": "Explore enrichment activities",
+        "href": "/#enrichment"
+      }
     },
     {
       "id": "languages",

@@ -1,0 +1,78 @@
+export const enrichmentActivities = [
+  {
+    id: "robotics",
+    label: "Robotics classes",
+    shortDescription: "Build & code",
+    category: "BUILD · CODE · DISCOVER",
+    title: "Little makers.\nBig ideas.",
+    description:
+      "Hands-on robotics introduces students to designing, building and simple coding. Children learn by trying ideas, solving problems and bringing their creations to life.",
+    skills: [
+      "Build and test simple models",
+      "Explore beginner coding and logical thinking",
+      "Collaborate, experiment and solve problems",
+    ],
+    image: "/images/robotics-workshop.jpg",
+    alt: "Illustrative educational robot and coding tablet on a classroom desk",
+    caption: "Create. Test. Try again.",
+    linkLabel: "Ask about robotics classes",
+    icon: "robotics",
+  },
+  {
+    id: "exam-coaching",
+    label: "Exam coaching",
+    shortDescription: "School exams & Olympiads",
+    category: "SCHOOL EXAMS & OLYMPIADS",
+    title: "Strong preparation.\nGrowing confidence.",
+    description:
+      "Guided revision and practice help students strengthen classroom concepts, tackle unfamiliar questions and prepare with confidence for school exams and Olympiads.",
+    skills: [
+      "School-exam revision and subject practice",
+      "Olympiad problem-solving and logical thinking",
+      "Practice questions and preparation strategies",
+    ],
+    image: "/images/india-classroom.jpg",
+    alt: "Schoolchildren studying together in an illustrative classroom photograph",
+    caption: "Prepare with purpose.",
+    linkLabel: "Ask about exam coaching",
+    icon: "coaching",
+  },
+  {
+    id: "arts-creativity",
+    label: "Arts & creativity",
+    shortDescription: "Create & express",
+    category: "IMAGINE · CREATE · EXPRESS",
+    title: "A little imagination.\nA world of expression.",
+    description:
+      "Art, stories and creative activities give children the space to explore ideas, express themselves and discover their interests beyond textbooks.",
+    skills: [
+      "Art and hands-on creative projects",
+      "Storytelling, reading and imagination",
+      "Confidence in sharing ideas",
+    ],
+    image: "/images/creative.jpg",
+    alt: "Colourful paint and brushes for creative activities",
+    caption: "Room for every imagination.",
+    linkLabel: "Ask about creative activities",
+    icon: "creativity",
+  },
+  {
+    id: "sports-movement",
+    label: "Sports & movement",
+    shortDescription: "Move & connect",
+    category: "MOVE · PLAY · CONNECT",
+    title: "Active bodies.\nConfident minds.",
+    description:
+      "Movement, team games and active play help students build coordination, enjoy participation and learn to work together.",
+    skills: [
+      "Physical activity and playful movement",
+      "Teamwork and participation",
+      "Confidence, coordination and healthy habits",
+    ],
+    image: "/images/sport.jpg",
+    alt: "Illustrative photograph of children playing a team sport with a coach",
+    caption: "Energy. Teamwork. Belonging.",
+    linkLabel: "Ask about sports and movement",
+    icon: "sports",
+  },
+] as const;

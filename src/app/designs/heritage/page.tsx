@@ -1,5 +1,6 @@
 import { HeritageFamilies } from "@/components/school/heritage-families";
 import { HeritageAdmissions } from "@/components/school/heritage-admissions";
+import { EnrichmentProgrammes } from "@/components/school/enrichment-programmes";
 import { HeritageAbout } from "@/components/school/heritage-about";
 import { SchoolWhyChooseUs } from "@/components/school/school-why-choose-us";
 import { SchoolHighlightsTicker } from "@/components/school/school-highlights-ticker";
@@ -136,6 +137,7 @@ export default function HeritagePage() {
         </section>
         <SchoolWhyChooseUs />
         <HeritageLearning />
+        <EnrichmentProgrammes />
         <HeritageFamilies />
         <HeritageAdmissions />
       </main>
