@@ -1,0 +1,95 @@
+.bar {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .bar {
+    position: fixed;
+    inset: auto max(16px, env(safe-area-inset-right, 0px))
+      calc(10px + env(safe-area-inset-bottom, 0px))
+      max(16px, env(safe-area-inset-left, 0px));
+    z-index: 70;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+    max-width: 420px;
+    margin-inline: auto;
+    padding: 5px;
+    border: 1px solid #e5c58b3d;
+    border-radius: 18px;
+    background: #102640f5;
+    color: #fffaf0;
+    font-family: "DM Sans", sans-serif;
+    box-shadow: 0 12px 32px #0716264d, 0 2px 8px #07162633;
+    backdrop-filter: blur(14px);
+  }
+
+  .bar a {
+    display: flex;
+    position: relative;
+    min-width: 0;
+    min-height: 58px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    padding: 6px 3px;
+    border-radius: 13px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+    transition:
+      background 0.2s,
+      color 0.2s,
+      transform 0.2s;
+  }
+
+  .bar a > svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .bar .apply {
+    background: #d7ad66;
+    color: #102640;
+  }
+
+  .bar .whatsapp,
+  .bar .call {
+    background: transparent;
+    color: #fffaf0;
+  }
+
+  .whatsapp svg {
+    color: #9cdcc8;
+  }
+
+  .call svg {
+    color: #e5c58b;
+  }
+
+  .bar a:hover,
+  .bar a:active {
+    background: #ffffff0c;
+    transform: translateY(-1px);
+  }
+
+  .bar .apply:hover,
+  .bar .apply:active {
+    background: #e5c58b;
+  }
+
+  .bar a:focus-visible {
+    position: relative;
+    z-index: 1;
+    outline: 2px solid currentColor;
+    outline-offset: -5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bar a {
+    transition: none;
+  }
+}

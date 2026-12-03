@@ -3,7 +3,7 @@ import { mkdir } from "node:fs/promises";
 
 test.beforeEach(async ({ page }) => {
   await page.addInitScript(() => {
-    sessionStorage.setItem("admissions-popup-2026-2027", "shown");
+    sessionStorage.setItem("admissions-popup-2027-2028", "shown");
   });
 });
 

@@ -29,3 +29,9 @@
 .contacts > span {
   white-space: nowrap;
 }
+
+@media (max-width: 760px) {
+  .bar[class] {
+    display: none;
+  }
+}

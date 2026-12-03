@@ -50,47 +50,72 @@ export const schoolPurpose = [
 
 export const whyChooseUs = [
   {
-    title: "Cambridge foundations",
+    title: "Activity-Based Learning",
     description:
-      "An enquiry-led curriculum from Nursery to Grade 5 that nurtures curiosity, understanding and confident learning.",
-    icon: "curriculum",
+      "Hands-on activities and projects make complex ideas easier to grasp and help students build a deeper understanding.",
+    icon: "activities",
   },
   {
-    title: "Olympiad opportunities",
+    title: "Discipline & Behaviour",
     description:
-      "Olympiad exams encourage children to stretch their thinking, solve problems and enjoy an academic challenge.",
-    icon: "olympiad",
+      "Clear expectations help students practise respect, build character and develop strong values alongside their academic work.",
+    icon: "discipline",
   },
   {
-    title: "Learning by doing",
+    title: "Communication Skills",
     description:
-      "Stories, creative projects and hands-on discovery help children connect classroom ideas with the world around them.",
-    icon: "discovery",
+      "The SPARK Program builds confidence from the early years through speech activities, project presentations and public speaking.",
+    icon: "communication",
   },
   {
-    title: "Character & confidence",
+    title: "Robotics & AI (Classes 1–10)",
     description:
-      "Kindness, respect and responsibility are part of everyday learning, helping children grow in confidence and care for others.",
-    icon: "character",
+      "Students become active creators and innovators by designing and building with technology.",
+    icon: "robotics",
   },
   {
-    title: "Room to be themselves",
+    title: "IIT Parallel Program",
     description:
-      "Art, movement and imagination make space for individual interests, creative expression and a growing sense of independence.",
-    icon: "creativity",
+      "Students in Classes 6–10 follow the state syllabus and prepare for IIT entrance exams within the school programme.",
+    icon: "iit",
   },
   {
-    title: "Families as partners",
+    title: "Cambridge Curriculum & Olympiads (Nursery–Grade 5)",
     description:
-      "Open conversations and a close partnership with parents help us understand each child and support their next steps together.",
-    icon: "families",
+      "The Cambridge curriculum focuses on understanding concepts, thinking analytically and applying what students learn to real-world situations.",
+    icon: "cambridge",
+  },
+  {
+    title: "Small Class Sizes (20 per class)",
+    description:
+      "Small classes give every child personal attention, guidance and care.",
+    icon: "classSize",
+  },
+  {
+    title: "Sports",
+    description:
+      "Sports build physical fitness, focus and teamwork while supporting students’ holistic development.",
+    icon: "sports",
+  },
+  {
+    title: "TARANGA Weekly Activities",
+    description:
+      "Colour days, festivals and themed days give students a chance to learn beyond textbooks every week.",
+    icon: "taranga",
   },
 ] as const;
 
 export const schoolAnnouncements = [
-  "Cambridge curriculum: Nursery to Grade 5",
+  "20 students per class",
+  "Cambridge curriculum (Nursery–Grade 5)",
   "Olympiad exams",
-  ...whyChooseUs.slice(2).map(({ title }) => title),
+  "English (LSRW Skills)",
+  "Robotics & AI",
+  "IIT/NEET Foundation",
+  "Core values & discipline",
+  "Life skills",
+  "Sports",
+  "Extracurricular and co-curricular activities",
 ];
 
 export const familyConversations = [

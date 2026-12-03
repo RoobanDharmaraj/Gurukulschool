@@ -1,76 +1,71 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { PageHero } from "@/components/ui/page-hero";
 import { Admissions } from "@/components/sections/admissions";
-import { MapPin, Clock3, Send } from "@/components/ui/icon";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { school } from "@/config/school";
+import { SocialLinks } from "@/components/ui/social-links";
+import styles from "./contact.module.css";
 
 export const metadata: Metadata = {
   title: "Contact & admission enquiries",
   description:
-    "Get in touch about Gurukul School, Bengaluru. Enquire about LKG–Class 12 admissions or request a campus visit.",
+    "Contact Gurukul School, Tadipatri by phone or email. Find school directions, social media links and admission enquiry information.",
   alternates: { canonical: "/contact/" },
 };
 export default function ContactPage() {
   return (
     <>
-      <PageHero
-        breadcrumb="Contact"
-        label="LET’S START A CONVERSATION"
-        title={
-          <>
-            Your questions.
-            <br />
-            Our full <em>attention.</em>
-          </>
-        }
-        text="Have a question about school life, admissions or a visit? Tell us what’s on your mind and help us point you in the right direction."
-      />
-      <section className="section contact-section">
-        <div className="container contact-info-grid">
-          <article className="contact-info">
+      <Admissions />
+      <section className={`section contact-section ${styles.section}`}>
+        <div className={`container contact-info-grid ${styles.grid}`}>
+          <article className={`contact-info ${styles.contactCard}`}>
             <MapPin size={25} />
-            <h3>Find us in Bengaluru.</h3>
+            <h3>Find us in Tadipatri.</h3>
             <p>
               {school.address}
               <br />
-              The precise campus address will be added when confirmed.
+              Follow our Maps pin for directions. School visits are by prior appointment.
             </p>
             <a
-              href="https://www.google.com/maps/search/Bengaluru+Karnataka"
+              href={school.mapsUrl}
               target="_blank"
               rel="noopener noreferrer"
             >
-              Explore Bengaluru ↗
+              Get directions
             </a>
           </article>
-          <article className="contact-info">
-            <Clock3 size={25} />
-            <h3>A time to connect.</h3>
+          <article className={`contact-info ${styles.contactCard}`}>
+            <Phone size={25} />
+            <h3>Give us a call.</h3>
             <p>
-              School visits are by prior appointment. Share a convenient time in
-              your enquiry and ask the team to confirm.
+              Speak with the school team about admissions, school life or arranging a visit.
             </p>
-            <Link href="#enquiry">Request a campus visit ↗</Link>
+            <div className={styles.linkGroup}>
+              {[school.phone, school.secondaryPhone].map((phone) => (
+                <a href={`tel:${phone.replace(/\s/g, "")}`} key={phone}>{phone}</a>
+              ))}
+            </div>
           </article>
-          <article className="contact-info">
-            <Send size={25} />
-            <h3>A friendly hello.</h3>
+          <article className={`contact-info ${styles.contactCard}`}>
+            <Mail size={25} />
+            <h3>Write to us.</h3>
             <p>
-              {school.email ||
-                "Our verified email and phone details will be added before launch."}
-              <br />
-              Use the form below to prepare an admission enquiry.
+              Share your questions with us. We’ll help you find the right information and next steps.
             </p>
-            {school.phone && (
-              <a href={`tel:${school.phone.replace(/\s/g, "")}`}>
-                {school.phone}
-              </a>
-            )}
+            <div className={styles.linkGroup}>
+              {[school.email, school.secondaryEmail].map((email) => (
+                <a href={`mailto:${email}`} key={email}>{email}</a>
+              ))}
+            </div>
           </article>
         </div>
+        <div className={`container ${styles.followRow}`}>
+          <div>
+            <h3>Stay connected with Gurukul.</h3>
+            <p>Follow our school news, learning moments and community updates.</p>
+          </div>
+          <SocialLinks />
+        </div>
       </section>
-      <Admissions />
     </>
   );
 }

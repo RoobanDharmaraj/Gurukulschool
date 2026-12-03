@@ -1,0 +1,89 @@
+.section {
+  padding-block: clamp(52px, 8vw, 96px);
+  background: #f4f5f7;
+  color: #142b49;
+}
+
+.wrap {
+  width: min(1080px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.heading {
+  max-width: 590px;
+  margin: 0 auto clamp(28px, 5vw, 52px);
+  text-align: center;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 12px;
+  color: #87622f;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+}
+
+.section .heading h2 {
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  line-height: 1.12;
+}
+
+.section .heading p {
+  margin-top: 14px;
+  color: #526178;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.card {
+  padding: clamp(20px, 3vw, 30px);
+  border: 1px solid #dae0e7;
+  border-top: 2px solid #b28d53;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 4px 12px #142b4909;
+}
+
+.icon {
+  display: inline-grid;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 18px;
+  place-items: center;
+  border-radius: 10px;
+  background: #f0f2f5;
+}
+
+.section .card h3 {
+  font-size: clamp(1.15rem, 2.5vw, 1.5rem);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.section .detail {
+  margin-top: 5px;
+  color: #526178;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.section .description {
+  margin-top: 14px;
+  color: #526178;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+}
+
+@media (max-width: 720px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

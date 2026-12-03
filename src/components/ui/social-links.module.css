@@ -1,0 +1,33 @@
+.links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: #142b49;
+}
+.links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #b28d5370;
+  border-radius: 10px;
+  color: inherit;
+  text-decoration: none;
+  transition: background 0.2s, border-color 0.2s;
+}
+.links a:hover {
+  border-color: #b28d53;
+  background: #b28d531c;
+}
+.links a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+.light {
+  color: #e5c58b;
+}
+.xMark {
+  font: 23px/1 Arial, sans-serif;
+}

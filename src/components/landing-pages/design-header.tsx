@@ -1,80 +1,76 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
 import {
   ArrowUpRight,
-  Flower2,
-  Leaf,
   Menu,
   MessageCircle,
   Phone,
-  Shield,
-  Sparkles,
   X,
 } from "lucide-react";
 import type { DesignSlug } from "@/config/designs";
-import { DesignDropdown } from "@/components/ui/design-dropdown";
+import { navigation, school } from "@/config/school";
+import { SchoolLogo } from "@/components/ui/school-logo";
 import styles from "./landing-pages.module.css";
 
-const marks = {
-  heritage: Shield,
-  horizon: Sparkles,
-  bloom: Flower2,
-  grove: Leaf,
-};
-export function DesignHeader({ variant }: { variant: DesignSlug }) {
+const scholarshipHref = "/scholarship/";
+
+export function DesignHeader({
+  variant,
+  className = "",
+}: {
+  variant: DesignSlug;
+  className?: string;
+}) {
   const [open, setOpen] = useState(false);
-  const Mark = marks[variant];
-  const links = [
-    { href: "#school", label: "Our school" },
-    { href: "#learning", label: "Learning" },
-    { href: "#life", label: "School life" },
-  ];
+  const pathname = usePathname();
+  const currentPath = pathname === "/" ? "/" : `${pathname.replace(/\/$/, "")}/`;
+  useEffect(() => setOpen(false), [pathname]);
   return (
-    <header className={styles.header}>
+    <header className={`${styles.header} ${className}`}>
       <div className={styles.headerInner}>
         <Link
-          href={variant === "heritage" ? "/" : `/designs/${variant}/`}
+          href="/"
           className={styles.wordmark}
-          aria-label="Gurukul School landing page"
+          aria-label="Gurukul School home"
         >
-          <span className={styles.brandSymbol}>
-            <Mark size={27} strokeWidth={1.35} />
-          </span>
-          <span>
-            Gurukul<span>SCHOOL · BENGALURU</span>
-          </span>
+          <SchoolLogo />
         </Link>
         <nav
           className={styles.desktopLinks}
-          aria-label="Landing page navigation"
+          aria-label="Main navigation"
         >
-          {links.map((link) => (
-            <a key={link.href} href={link.href}>
+          {navigation.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              aria-current={currentPath === link.href ? "page" : undefined}
+            >
               {link.label}
-            </a>
+            </Link>
           ))}
-          <Link href="/events/">Events & Notices</Link>
-          <Link href="/gallery/">Gallery</Link>
-          <Link href="/contact/">Contact</Link>
-          <DesignDropdown />
         </nav>
         <div className={styles.headerActions}>
-          <a className={styles.headerCall} href="tel:+919059056013">
+          <a className={styles.headerCall} href={school.phoneHref}>
             <Phone size={16} aria-hidden="true" /> Call
           </a>
           <a
             className={styles.headerWhatsapp}
-            href="https://wa.me/919059056013"
+            href={school.whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
           >
             <MessageCircle size={17} aria-hidden="true" /> WhatsApp
           </a>
-          <a className={styles.headerEnquire} href="#admissions">
-            Enquire now <ArrowUpRight size={16} />
-          </a>
+          <Link
+            className={styles.headerEnquire}
+            href={scholarshipHref}
+            aria-current={currentPath === scholarshipHref ? "page" : undefined}
+          >
+            Scholarship <ArrowUpRight size={16} aria-hidden="true" />
+          </Link>
         </div>
         <button
           type="button"
@@ -91,37 +87,29 @@ export function DesignHeader({ variant }: { variant: DesignSlug }) {
         <nav
           id={`design-menu-${variant}`}
           className={styles.mobileLinks}
-          aria-label="Mobile landing navigation"
+          aria-label="Mobile navigation"
           onKeyDown={(event) => {
             if (event.key === "Escape") setOpen(false);
           }}
         >
-          {links.map((link) => (
-            <a key={link.href} href={link.href} onClick={() => setOpen(false)}>
+          {navigation.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              aria-current={currentPath === link.href ? "page" : undefined}
+              onClick={() => setOpen(false)}
+            >
               {link.label}
-              <ArrowUpRight size={16} />
-            </a>
+            </Link>
           ))}
-          <Link href="/events/" onClick={() => setOpen(false)}>
-            Events & Notices
-            <ArrowUpRight size={16} />
+          <Link
+            className={`${styles.headerEnquire} ${styles.mobileScholarship}`}
+            href={scholarshipHref}
+            aria-current={currentPath === scholarshipHref ? "page" : undefined}
+            onClick={() => setOpen(false)}
+          >
+            Scholarship <ArrowUpRight size={16} aria-hidden="true" />
           </Link>
-          <Link href="/gallery/" onClick={() => setOpen(false)}>
-            Gallery
-            <ArrowUpRight size={16} />
-          </Link>
-          <Link href="/contact/" onClick={() => setOpen(false)}>
-            Contact
-            <ArrowUpRight size={16} />
-          </Link>
-          <DesignDropdown
-            placement="mobile"
-            onNavigate={() => setOpen(false)}
-          />
-          <a href="#admissions" onClick={() => setOpen(false)}>
-            Admission enquiry
-            <ArrowUpRight size={16} />
-          </a>
         </nav>
       )}
     </header>

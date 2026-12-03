@@ -1,9 +1,12 @@
 import Link from "next/link";
 import {
+  Activity,
   BookOpen,
+  Bot,
+  GraduationCap,
   Heart,
-  Lightbulb,
-  Palette,
+  Mic,
+  ShieldCheck,
   Trophy,
   Users,
 } from "lucide-react";
@@ -11,12 +14,15 @@ import { whyChooseUs } from "@/config/school-content";
 import styles from "./school-why-choose-us.module.css";
 
 const icons = {
-  curriculum: BookOpen,
-  olympiad: Trophy,
-  discovery: Lightbulb,
-  character: Heart,
-  creativity: Palette,
-  families: Users,
+  activities: Activity,
+  discipline: ShieldCheck,
+  communication: Mic,
+  robotics: Bot,
+  iit: BookOpen,
+  cambridge: GraduationCap,
+  classSize: Users,
+  sports: Trophy,
+  taranga: Heart,
 };
 
 export function SchoolWhyChooseUs() {
@@ -29,16 +35,16 @@ export function SchoolWhyChooseUs() {
       <div className={styles.wrap}>
         <div className={styles.heading} data-animate>
           <div>
-            <span className={styles.eyebrow}>WHY CHOOSE US</span>
+            <span className={styles.eyebrow}>WHY GURUKUL?</span>
             <h2 id="why-choose-us-title">
-              A school for learning.
+              An ecosystem for
               <br />
-              <em>A place for growing.</em>
+              <em>future leaders.</em>
             </h2>
           </div>
           <p>
-            A thoughtful balance of strong academics, everyday values and space
-            for every child to find their confidence.
+            Nine reasons why forward-thinking parents choose Gurukul in
+            Tadipatri.
           </p>
         </div>
 

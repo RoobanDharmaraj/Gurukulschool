@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { Mail, MapPin, MessageCircle, Phone, Shield, Sprout } from "lucide-react";
+import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { navigation, programmes, school } from "@/config/school";
-import { DesignDropdown } from "@/components/ui/design-dropdown";
+import { SchoolLogo } from "@/components/ui/school-logo";
+import { SocialLinks } from "@/components/ui/social-links";
 import styles from "./site-footer.module.css";
 
 export function SiteFooter() {
@@ -15,12 +16,10 @@ export function SiteFooter() {
               className={styles.brand}
               aria-label={`${school.name} home`}
             >
-              <span className={styles.brandMark} aria-hidden="true">
-                <Shield size={28} strokeWidth={1.4} />
-              </span>
-              <span>{school.name}</span>
+              <SchoolLogo footer />
             </Link>
             <p>{school.tagline}</p>
+            <div className={styles.socials}><SocialLinks light /></div>
           </div>
           <div className={styles.admissions}>
             <Link className={styles.enquiry} href="/contact/#enquiry">
@@ -65,36 +64,45 @@ export function SiteFooter() {
             <h2>Visit {school.shortName}.</h2>
             <address className={styles.address}>
               <MapPin size={21} strokeWidth={1.5} aria-hidden="true" />
-              <span>{school.address}</span>
+              <a href={school.mapsUrl} target="_blank" rel="noopener noreferrer">
+                {school.address}
+              </a>
             </address>
-            {school.email && (
-              <a className={styles.contact} href={`mailto:${school.email}`}>
+            <div className={styles.contactGrid}>
+              <div className={styles.contactGroup}>
                 <Mail size={18} aria-hidden="true" />
-                {school.email}
-              </a>
-            )}
-            {school.phone && (
-              <a
-                className={styles.contact}
-                href={`tel:${school.phone.replace(/\s/g, "")}`}
-              >
+                <div className={styles.contactValues}>
+                  {[school.email, school.secondaryEmail].map((email) => (
+                    <a
+                      className={styles.contact}
+                      href={`mailto:${email}`}
+                      key={email}
+                    >
+                      {email}
+                    </a>
+                  ))}
+                </div>
+              </div>
+              <div className={styles.contactGroup}>
                 <Phone size={18} aria-hidden="true" />
-                {school.phone}
-              </a>
-            )}
+                <div className={styles.contactValues}>
+                  {[school.phone, school.secondaryPhone].map((phone) => (
+                    <a
+                      className={styles.contact}
+                      href={`tel:${phone.replace(/\s/g, "")}`}
+                      key={phone}
+                    >
+                      {phone}
+                    </a>
+                  ))}
+                </div>
+              </div>
+            </div>
             <Link className={styles.visitLink} href="/contact/#enquiry">
               Request a school visit
             </Link>
             <p className={styles.visitNote}>Visits by prior confirmation.</p>
           </div>
-        </div>
-
-        <div className={styles.signature}>
-          <div className={styles.wordmark} aria-hidden="true">
-            <span>{school.shortName}</span>
-            <Sprout strokeWidth={1} />
-          </div>
-          <p>A place to belong. A world to discover.</p>
         </div>
 
         <div className={styles.bottom}>
@@ -104,7 +112,6 @@ export function SiteFooter() {
           </p>
           <div className={styles.utilities}>
             <Link href="/privacy/">Privacy & enquiry information</Link>
-            <DesignDropdown placement="footer" />
           </div>
           <a className={styles.backTop} href="#top">
             Back to top

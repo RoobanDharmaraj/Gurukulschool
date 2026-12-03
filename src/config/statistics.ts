@@ -5,10 +5,14 @@ type SchoolStatistic = {
   suffix: "+" | "%";
 };
 
-// Replace null only when the school's actual figures are supplied.
 export const schoolStatistics: SchoolStatistic[] = [
-  { id: "students", label: "Students enrolled", value: null, suffix: "+" },
-  { id: "teachers", label: "Expert teachers", value: null, suffix: "+" },
-  { id: "experience", label: "Years of trust", value: null, suffix: "+" },
-  { id: "results", label: "Board pass rate", value: null, suffix: "%" },
+  { id: "students", label: "Students enrolled", value: 1000, suffix: "+" },
+  { id: "teachers", label: "Expert teachers", value: 50, suffix: "+" },
+  {
+    id: "results",
+    label: "Pass rate in SSC board exams",
+    value: 100,
+    suffix: "%",
+  },
+  { id: "experience", label: "Years of trust", value: 8, suffix: "+" },
 ];

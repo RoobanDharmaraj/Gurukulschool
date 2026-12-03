@@ -88,6 +88,19 @@ test("an unconfirmed provider response is treated as a delivery failure", async 
     502,
   );
 });
+test("scholarship enquiries retain their category when sent to admissions", async () => {
+  let subject: string | undefined;
+  const response = await handleAdmission(
+    request({ ...valid, grade: "Class 6", enquiryType: "Scholarship enquiry" }),
+    env,
+    async (_url, init) => {
+      ({ subject } = JSON.parse(String(init?.body)));
+      return Response.json({ id: "email-confirmation" });
+    },
+  );
+  assert.equal(response.status, 200);
+  assert.equal(subject, "Scholarship enquiry · Class 6 · Gurukul School");
+});
 test("oversized and malformed requests are rejected", async () => {
   assert.equal(
     (

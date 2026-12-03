@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
-import { PageHero } from "@/components/ui/page-hero";
-import { SectionHeading } from "@/components/ui/section-heading";
 import { Admissions } from "@/components/sections/admissions";
+import { SectionHeading } from "@/components/ui/section-heading";
 import { Faq } from "@/components/sections/faq";
 
 export const metadata: Metadata = {
   title: "Admissions & school visits",
   description:
-    "Start an admission enquiry for LKG–Class 12 at Gurukul School, Bengaluru, or request a school visit.",
+    "Start an admission enquiry for LKG–Class 12 at Gurukul School, Tadipatri, or request a school visit.",
   alternates: { canonical: "/admissions/" },
 };
 const steps = [
@@ -30,19 +29,9 @@ const steps = [
 export default function AdmissionsPage() {
   return (
     <>
-      <PageHero
-        breadcrumb="Admissions"
-        label="A THOUGHTFUL NEXT CHAPTER"
-        title={
-          <>
-            The beginning of
-            <br />
-            something <em>wonderful.</em>
-          </>
-        }
-        text="Choosing a school is a family decision. Start with a conversation, ask your questions and take the time to discover what feels right for your child."
-      />
-      <section className="section">
+      <h1 className="sr-only">Admissions</h1>
+      <Admissions detailsHref="#admission-steps" />
+      <section className="section" id="admission-steps">
         <div className="container">
           <SectionHeading
             label="ONE STEP AT A TIME"
@@ -53,6 +42,7 @@ export default function AdmissionsPage() {
                 <em>A personal conversation.</em>
               </>
             }
+            text="Choosing a school is a family decision. Start with a conversation, ask your questions and take the time to discover what feels right for your child."
           />
           <div className="admission-steps">
             {steps.map((step, index) => (
@@ -70,7 +60,6 @@ export default function AdmissionsPage() {
           </div>
         </div>
       </section>
-      <Admissions />
       <Faq />
     </>
   );

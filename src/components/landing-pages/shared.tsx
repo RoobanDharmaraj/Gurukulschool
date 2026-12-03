@@ -70,7 +70,7 @@ export function AdmissionCta({
           <Link href="/admissions/" className={styles.inlineLink}>
             Understand the process <ArrowRight size={16} />
           </Link>
-          <span>LKG & UKG · Classes 1–12 · Bengaluru</span>
+          <span>LKG & UKG · Classes 1–12 · Tadipatri</span>
         </div>
       </div>
     </section>

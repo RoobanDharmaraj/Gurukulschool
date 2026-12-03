@@ -11,7 +11,11 @@ import {
 import { school } from "@/config/school";
 import { ArrowUpRight, CircleCheck, Send } from "@/components/ui/icon";
 
-export function AdmissionForm() {
+export function AdmissionForm({
+  defaultEnquiryType = "Admission enquiry",
+}: {
+  defaultEnquiryType?: AdmissionInput["enquiryType"];
+}) {
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [status, setStatus] = useState<
     "idle" | "sending" | "success" | "error"
@@ -191,7 +195,7 @@ export function AdmissionForm() {
                 <select
                   id="enquiryType"
                   name="enquiryType"
-                  defaultValue="Admission enquiry"
+                  defaultValue={defaultEnquiryType}
                   {...fieldProps("enquiryType")}
                 >
                   {enquiryTypes.map((type) => (

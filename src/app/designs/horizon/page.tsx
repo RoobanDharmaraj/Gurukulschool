@@ -14,9 +14,7 @@ import {
   Globe2,
   Palette,
 } from "lucide-react";
-import { DesignHeader } from "@/components/landing-pages/design-header";
 import {
-  AdmissionCta,
   Photo,
   StageCards,
 } from "@/components/landing-pages/shared";
@@ -26,19 +24,18 @@ import styles from "@/components/landing-pages/landing-pages.module.css";
 export const metadata: Metadata = {
   title: "Horizon",
   description:
-    "A bold, contemporary Indian school landing page for curious minds at Gurukul School, Bengaluru.",
+    "A bold, contemporary Indian school landing page for curious minds at Gurukul School, Tadipatri.",
   alternates: { canonical: "/designs/horizon/" },
 };
 export default function HorizonPage() {
   return (
     <div className={styles.horizon}>
-      <DesignHeader variant="horizon" />
       <main id="main">
         <section className={`${styles.wrap} ${styles.horizonHero}`}>
           <div className={styles.horizonCopy}>
             <span className={styles.horizonTag}>
               <span />
-              MADE FOR CURIOUS MINDS. ROOTED IN BENGALURU.
+              MADE FOR CURIOUS MINDS. ROOTED IN TADIPATRI.
             </span>
             <h1>
               Big ideas.
@@ -77,7 +74,7 @@ export default function HorizonPage() {
             <div className={styles.horizonLocation}>
               <Globe2 size={22} strokeWidth={1.3} />
               <span>
-                Bengaluru minds.
+                Tadipatri minds.
                 <br />
                 Global possibilities.
               </span>
@@ -178,16 +175,6 @@ export default function HorizonPage() {
           </div>
         </section>
         <SchoolFamilies variant="horizon" />
-        <AdmissionCta
-          eyebrow="BIG THINGS START SMALL."
-          title={
-            <>
-              Your child’s next
-              <br />
-              big idea starts here.
-            </>
-          }
-        />
       </main>
     </div>
   );

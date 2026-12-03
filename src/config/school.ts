@@ -2,13 +2,19 @@
 export const school = {
   name: "Gurukul School",
   shortName: "Gurukul",
-  location: "Bengaluru, Karnataka",
+  location: "Tadipatri, Andhra Pradesh",
+  admissionsYear: "2027–2028",
   grades: "LKG – Class 12",
   tagline: "Rooted in care. Growing with curiosity.",
   isDemo: true,
-  email: "", // Add the school's verified public contact email.
-  phone: "", // Add the school's verified public phone number.
-  address: "Bengaluru, Karnataka, India",
+  email: "contact@gurukulschool.info",
+  secondaryEmail: "info@gurukulschool.info",
+  phone: "+91 94409 00421",
+  secondaryPhone: "+91 99632 08266",
+  phoneHref: "tel:+919440900421",
+  whatsappUrl: "https://wa.me/919440900421",
+  address: "Tadipatri, Andhra Pradesh, India",
+  mapsUrl: "https://maps.app.goo.gl/LfbRX3eYoYcGUWpK9",
   board: "Board affiliation to be confirmed",
   siteUrl:
     process.env.NEXT_PUBLIC_SITE_URL ||
@@ -17,14 +23,32 @@ export const school = {
     process.env.NEXT_PUBLIC_ADMISSIONS_ENDPOINT || "/api/admissions",
 };
 
+export const socialLinks = [
+  {
+    label: "Facebook",
+    href: "https://www.facebook.com/profile.php?id=100067344997063",
+  },
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/gurukul_em_school_tadipatri?cnvx=cGw4bm1ybnptanYy",
+  },
+  {
+    label: "YouTube",
+    href: "https://youtube.com/@gurukulschooltadipatri.3251?si=C_N-0wIEzzwodq95",
+  },
+  { label: "X", href: "https://x.com/GurukulSchool5" },
+];
+
 export const navigation = [
-  { label: "Our school", href: "/about/" },
-  { label: "Learning", href: "/academics/" },
-  { label: "Life at Gurukul", href: "/campus/" },
+  { label: "Home", href: "/" },
+  { label: "About Us", href: "/about/" },
+  { label: "Academics", href: "/academics/" },
   { label: "Admissions", href: "/admissions/" },
-  { label: "Events & Notices", href: "/events/" },
-  { label: "Gallery", href: "/gallery/" },
+  { label: "Robotics & AI", href: "/robotics-ai/" },
+  { label: "Careers", href: "/careers/" },
   { label: "Contact", href: "/contact/" },
+  { label: "Gallery", href: "/gallery/" },
+  { label: "News & Events", href: "/events/" },
 ];
 
 export const programmes = [

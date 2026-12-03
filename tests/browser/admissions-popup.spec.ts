@@ -21,7 +21,7 @@ test("admissions popup appears after scrolling and only once per session", async
   await expect(popup).toBeHidden();
   await scrollPage(page, 0.5);
   await expect(popup).toBeVisible();
-  await expect(popup).toContainText("ADMISSIONS OPEN · 2026–2027");
+  await expect(popup).toContainText("ADMISSIONS OPEN · 2027–2028");
   expect(
     await popup.evaluate((element) => element.contains(document.activeElement)),
   ).toBe(true);
@@ -52,11 +52,11 @@ test("admissions popup offers contact links and opens the existing visit enquiry
   await expect(popup).toBeVisible();
   await expect(popup.getByRole("link", { name: "Call us" })).toHaveAttribute(
     "href",
-    "tel:+919059056013",
+    "tel:+919440900421",
   );
   await expect(popup.getByRole("link", { name: "WhatsApp" })).toHaveAttribute(
     "href",
-    "https://wa.me/919059056013",
+    "https://wa.me/919440900421",
   );
   expect(
     await page.evaluate(

@@ -9,6 +9,7 @@ export const enquiryTypes = [
   "Admission enquiry",
   "Campus visit",
   "General question",
+  "Scholarship enquiry",
 ] as const;
 export const admissionSchema = z.object({
   parentName: z.string().trim().min(2, "Please enter your full name.").max(100),

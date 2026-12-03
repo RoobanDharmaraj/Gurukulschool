@@ -147,7 +147,11 @@ export function EnrichmentProgrammes() {
                 </li>
               ))}
             </ul>
-            <Link href="/contact/#enquiry">{activity.linkLabel}</Link>
+            <Link
+              href={activity.id === "robotics" ? "/robotics-ai/" : "/contact/#enquiry"}
+            >
+              {activity.id === "robotics" ? "Explore Robotics & AI" : activity.linkLabel}
+            </Link>
           </div>
         </div>
       </div>

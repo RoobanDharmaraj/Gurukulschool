@@ -11,7 +11,7 @@ export function HomeHero() {
           <span className={styles.leaf}>
             <Leaf size={15} />
           </span>
-          ROOTED IN BENGALURU. OPEN TO THE WORLD.
+          ROOTED IN TADIPATRI. OPEN TO THE WORLD.
         </span>
         <h1 id="home-hero-title" className={styles.title}>
           <span>A place to belong.</span>
@@ -91,7 +91,7 @@ export function HomeHero() {
             Happy hearts. Curious minds. Endless possibilities.
           </span>
           <span className={styles.coordinates}>
-            12.9716° N &nbsp; 77.5946° E &nbsp; / &nbsp; BENGALURU
+            14.8968° N &nbsp; 78.0012° E &nbsp; / &nbsp; TADIPATRI
           </span>
         </div>
       </div>

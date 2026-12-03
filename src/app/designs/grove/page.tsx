@@ -13,9 +13,7 @@ import {
   Sprout,
   Sun,
 } from "lucide-react";
-import { DesignHeader } from "@/components/landing-pages/design-header";
 import {
-  AdmissionCta,
   Photo,
   StageCards,
 } from "@/components/landing-pages/shared";
@@ -25,18 +23,17 @@ import styles from "@/components/landing-pages/landing-pages.module.css";
 export const metadata: Metadata = {
   title: "Home 3",
   description:
-    "A calm, nature-inspired Indian school landing page for Gurukul School, Bengaluru. Rooted in care, LKG to Class 12.",
+    "A calm, nature-inspired Indian school landing page for Gurukul School, Tadipatri. Rooted in care, LKG to Class 12.",
   alternates: { canonical: "/designs/grove/" },
 };
 export default function GrovePage() {
   return (
     <div className={styles.grove}>
-      <DesignHeader variant="grove" />
       <main id="main">
         <section className={styles.groveHero}>
           <div className={styles.wrap}>
             <span className={styles.groveEyebrow}>
-              <Leaf size={17} strokeWidth={1.2} />A BENGALURU SCHOOL. A SENSE OF
+              <Leaf size={17} strokeWidth={1.2} />A TADIPATRI SCHOOL. A SENSE OF
               BELONGING.
             </span>
             <h1>
@@ -122,16 +119,6 @@ export default function GrovePage() {
           </div>
         </section>
         <SchoolFamilies variant="grove" />
-        <AdmissionCta
-          eyebrow="LET’S PLANT THE FIRST SEED"
-          title={
-            <>
-              Their next chapter.
-              <br />
-              <em>Our shared journey.</em>
-            </>
-          }
-        />
       </main>
     </div>
   );

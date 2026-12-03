@@ -5,7 +5,7 @@ import { GalleryExplorer } from "@/components/sections/gallery-explorer";
 export const metadata: Metadata = {
   title: "School Gallery",
   description:
-    "Browse an illustrative photo gallery of learning, creativity and community at Gurukul School, Bengaluru, from early years to Class 12.",
+    "Browse an illustrative photo gallery of learning, creativity and community at Gurukul School, Tadipatri, from early years to Class 12.",
   alternates: { canonical: "/gallery/" },
 };
 

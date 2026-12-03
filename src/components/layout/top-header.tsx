@@ -1,17 +1,24 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { school } from "@/config/school";
 import styles from "./top-header.module.css";
 
 export function TopHeader({ className }: { className: string }) {
   return (
     <div className={`${className} ${styles.bar}`}>
       <div className={styles.contacts}>
-        <a href="tel:+919059056013">+91 90590 56013</a>
-        <a href="mailto:admin@adityaschool.info">admin@adityaschool.info</a>
-        <span>Sajjapuram, Tanuku</span>
+        {[school.phone, school.secondaryPhone].map((phone) => (
+          <a href={`tel:${phone.replace(/\s/g, "")}`} key={phone}>{phone}</a>
+        ))}
+        {[school.email, school.secondaryEmail].map((email) => (
+          <a href={`mailto:${email}`} key={email}>{email}</a>
+        ))}
+        <a href={school.mapsUrl} target="_blank" rel="noopener noreferrer">
+          {school.location}
+        </a>
       </div>
       <div className={styles.admissions}>
-        <span>Admissions Open 2026–27</span>
+        <span>Admissions Open {school.admissionsYear}</span>
         <Link href="/admissions/">
           APPLY NOW <ArrowUpRight size={13} />
         </Link>

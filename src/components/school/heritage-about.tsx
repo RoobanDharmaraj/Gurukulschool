@@ -25,9 +25,18 @@ export function HeritageAbout() {
             </h2>
             <p className={styles.tagline}>{schoolIntroduction.title}</p>
             <div className={styles.description}>
-              {schoolIntroduction.paragraphs.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
-              ))}
+              <p>
+                In 2026-27, we made history by becoming one of Tadipatri&apos;s
+                first schools to introduce{" "}
+                <strong>Robotics &amp; Artificial Intelligence</strong> into
+                our curriculum.
+              </p>
+              <p>
+                Gurukul Next Gen English, Robotics &amp; AI (ERA) school was
+                founded with a vision to redefine modern education. We are
+                moving beyond traditional textbooks to provide hands-on,
+                experiential learning.
+              </p>
             </div>
             <div className={styles.actions}>
               <Link className={styles.primaryAction} href="/about/">

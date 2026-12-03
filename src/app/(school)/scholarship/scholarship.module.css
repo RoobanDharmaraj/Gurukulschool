@@ -1,0 +1,143 @@
+.hero,
+.process {
+  background: var(--sage);
+}
+
+.opportunities,
+.steps,
+.details,
+.enquiry {
+  display: grid;
+  gap: clamp(16px, 3vw, 32px);
+}
+
+.opportunities,
+.steps {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 28px;
+}
+
+.opportunities {
+  list-style: none;
+  padding: 0;
+}
+
+.card {
+  padding: clamp(20px, 3vw, 30px);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--ivory);
+}
+
+.steps {
+  padding-inline-start: 1.5rem;
+}
+
+.steps li {
+  padding-inline-start: 5px;
+}
+
+.steps li::marker {
+  color: var(--forest);
+  font-weight: 700;
+}
+
+.details {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 36px;
+}
+
+.processTitle {
+  text-align: center;
+}
+
+.cardHeading,
+.eligibility li {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.cardHeading svg,
+.eligibility svg {
+  flex-shrink: 0;
+  align-self: center;
+  color: var(--forest);
+}
+
+.eligibility,
+.examFacts {
+  display: grid;
+  gap: 10px;
+  margin: 18px 0 0;
+  padding: 0;
+  color: var(--muted);
+}
+
+.eligibility,
+.subjects {
+  list-style: none;
+}
+
+.examFacts dt,
+.eligibility strong {
+  font-weight: 700;
+  color: var(--forest);
+}
+
+.examFacts dt,
+.examFacts dd {
+  display: inline;
+  margin: 0;
+}
+
+.examFacts dt::after {
+  content: ": ";
+}
+
+.subjects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0 0;
+  padding: 0;
+}
+
+.subjects li {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--sage);
+  color: var(--forest);
+  font-size: 0.85em;
+}
+
+.enquiry {
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: start;
+}
+
+.card p,
+.steps p,
+.enquiry > div > p {
+  margin-top: 10px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .opportunities {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .enquiry {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .opportunities,
+  .steps,
+  .details {
+    grid-template-columns: 1fr;
+  }
+}

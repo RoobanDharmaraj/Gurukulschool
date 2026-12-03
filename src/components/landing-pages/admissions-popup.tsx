@@ -3,9 +3,10 @@
 import Link from "next/link";
 import { useEffect, useId, useRef } from "react";
 import { ArrowUpRight, CalendarDays, MessageCircle, Phone, X } from "lucide-react";
+import { school } from "@/config/school";
 import styles from "./admissions-popup.module.css";
 
-const sessionKey = "admissions-popup-2026-2027";
+const sessionKey = `admissions-popup-${school.admissionsYear.replace("–", "-")}`;
 
 export function AdmissionsPopup() {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -67,7 +68,9 @@ export function AdmissionsPopup() {
         >
           <X size={20} />
         </button>
-        <span className={styles.status}>ADMISSIONS OPEN · 2026–2027</span>
+        <span className={styles.status}>
+          ADMISSIONS OPEN · {school.admissionsYear}
+        </span>
         <h2 id={`${id}-title`} className={styles.title}>
           A bright beginning
           <br />
@@ -90,11 +93,11 @@ export function AdmissionsPopup() {
         <div className={styles.contact}>
           <p className={styles.questions}>Still have questions? Let’s talk.</p>
           <div className={styles.contactButtons}>
-            <a href="tel:+919059056013" className={styles.call} onClick={close}>
+            <a href={school.phoneHref} className={styles.call} onClick={close}>
               <Phone size={16} aria-hidden="true" /> Call us
             </a>
             <a
-              href="https://wa.me/919059056013"
+              href={school.whatsappUrl}
               className={styles.whatsapp}
               target="_blank"
               rel="noopener noreferrer"

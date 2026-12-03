@@ -105,6 +105,12 @@ test("layout renders cleanly with loaded images", async ({
   const browserErrors: string[] = [];
   page.on("pageerror", (error) => browserErrors.push(error.message));
   await page.goto("/");
+  const hero = page.getByRole("heading", { level: 1 }).locator("..");
+  await expect(hero.getByRole("heading", { level: 1 })).toContainText(
+    "Gurukul Next Gen English (LSRW Skills), Robotics & AI School of New “ERA”",
+  );
+  await expect(hero.getByRole("listitem")).toHaveCount(3);
+  await expect(hero.getByText("Admissions Open 2027–2028")).toBeVisible();
   await page.evaluate(async () => {
     await document.fonts.ready;
   });
@@ -151,24 +157,46 @@ test("navigation works on its intended viewport", async ({
   page,
 }, testInfo) => {
   await page.goto("/");
-  if (testInfo.project.name === "mobile") {
-    await page.getByRole("button", { name: "Open navigation" }).click();
-    await expect(
-      page.getByRole("navigation", { name: "Mobile navigation" }),
-    ).toBeVisible();
-    await page
-      .getByRole("navigation", { name: "Mobile navigation" })
-      .getByRole("link", { name: "Our school" })
-      .click();
-    await expect(page).toHaveURL(/\/about\/$/);
-    await expect(
-      page.getByRole("button", { name: "Open navigation" }),
-    ).toHaveAttribute("aria-expanded", "false");
-  } else {
-    await page
-      .getByRole("navigation", { name: "Main navigation" })
-      .getByRole("link", { name: "Learning" })
-      .click();
-    await expect(page).toHaveURL(/\/academics\/$/);
+  const mobile = testInfo.project.name === "mobile";
+  const menuButton = page.getByRole("button", { name: "Open navigation" });
+  const navigation = page.getByRole("navigation", {
+    name: mobile ? "Mobile navigation" : "Main navigation",
+  });
+
+  if (!mobile) {
+    await page.evaluate(() => document.fonts.ready);
+    const centerOffset = await navigation.evaluate((menu) => {
+      const { left, width } = menu.getBoundingClientRect();
+      return Math.abs(
+        left + width / 2 - document.documentElement.clientWidth / 2,
+      );
+    });
+    expect(centerOffset).toBeLessThanOrEqual(2);
   }
+
+  for (const [label, href] of [
+    ["About Us", "/about/"],
+    ["Academics", "/academics/"],
+    ["Admissions", "/admissions/"],
+  ]) {
+    if (mobile) await menuButton.click();
+    await expect(navigation).toBeVisible();
+    await navigation.getByRole("link", { name: label, exact: true }).click();
+    await expect(page).toHaveURL(href);
+    if (mobile) await expect(menuButton).toHaveAttribute("aria-expanded", "false");
+  }
+
+  if (mobile) await menuButton.click();
+  const scholarship = (mobile ? navigation : page.locator("header"))
+    .getByRole("link", { name: "Scholarship", exact: true });
+  await expect(scholarship).toHaveAttribute("href", "/scholarship/");
+  await scholarship.click();
+  await expect(page).toHaveURL("/scholarship/");
+  await expect(page.getByRole("heading", { name: "Scholarship Talent Test" }))
+    .toBeVisible();
+  await page.getByRole("link", { name: "Enquire about the test" }).click();
+  await expect(page).toHaveURL("/scholarship/#enquiry");
+  await expect(page.getByLabel("How can we help?")).toHaveValue(
+    "Scholarship enquiry",
+  );
 });

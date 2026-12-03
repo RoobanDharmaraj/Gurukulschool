@@ -3,9 +3,9 @@ import { PageHero } from "@/components/ui/page-hero";
 import { UpdatesBoard } from "@/components/sections/updates-board";
 
 export const metadata: Metadata = {
-  title: "Events & Notices",
+  title: "News & Events",
   description:
-    "Explore Gurukul School’s sample events and notice board, with community activities, academic updates and information for families in Bengaluru.",
+    "Explore Gurukul School’s sample events and notice board, with community activities, academic updates and information for families in Tadipatri.",
   alternates: { canonical: "/events/" },
 };
 
@@ -13,7 +13,7 @@ export default function EventsPage() {
   return (
     <>
       <PageHero
-        breadcrumb="Events & Notices"
+        breadcrumb="News & Events"
         label="CONNECTED AS A COMMUNITY"
         title={
           <>

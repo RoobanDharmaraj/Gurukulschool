@@ -3,7 +3,7 @@ import { mkdir } from "node:fs/promises";
 
 test.beforeEach(async ({ page }) => {
   await page.addInitScript(() =>
-    sessionStorage.setItem("admissions-popup-2026-2027", "shown"),
+    sessionStorage.setItem("admissions-popup-2027-2028", "shown"),
   );
 });
 
@@ -45,7 +45,7 @@ test("the same single footer is rendered on every page and landing-page theme", 
       footer
         .getByRole("navigation", { name: "Footer school links", exact: true })
         .getByRole("link"),
-    ).toHaveCount(7);
+    ).toHaveCount(9);
     await expect(
       footer
         .getByRole("navigation", { name: "Footer learning links", exact: true })

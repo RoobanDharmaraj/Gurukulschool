@@ -80,7 +80,7 @@ export function SchoolAbout({
         </div>
       </div>
       <span className={styles.buildingCaption}>
-        ILLUSTRATIVE SCHOOL ARCHITECTURE · BENGALURU
+        ILLUSTRATIVE SCHOOL ARCHITECTURE · TADIPATRI
       </span>
     </section>
   );

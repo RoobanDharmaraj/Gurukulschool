@@ -1,13 +1,14 @@
 import { LandingGallery } from "@/components/sections/landing-gallery";
-import { HeritageAdmissions } from "@/components/school/heritage-admissions";
 import { EnrichmentProgrammes } from "@/components/school/enrichment-programmes";
 import { UpdatesBoard } from "@/components/sections/updates-board";
 import { SchoolLeadership } from "@/components/school/school-leadership";
 import { SchoolStatistics } from "@/components/school/school-statistics";
 import { HeritageAbout } from "@/components/school/heritage-about";
 import { SchoolWhyChooseUs } from "@/components/school/school-why-choose-us";
+import { AcademicFramework } from "@/components/school/academic-framework";
 import { SchoolHighlightsTicker } from "@/components/school/school-highlights-ticker";
 import type { Metadata } from "next";
+import { school } from "@/config/school";
 import Link from "next/link";
 import {
   ArrowUpRight,
@@ -17,8 +18,6 @@ import {
   Phone,
   ShieldCheck,
 } from "lucide-react";
-import { DesignHeader } from "@/components/landing-pages/design-header";
-import { TopHeader } from "@/components/layout/top-header";
 import { AdmissionsPopup } from "@/components/landing-pages/admissions-popup";
 import { HeritageLearning } from "@/components/landing-pages/heritage-learning";
 import { Photo } from "@/components/landing-pages/shared";
@@ -28,43 +27,48 @@ import styles from "@/components/landing-pages/landing-pages.module.css";
 export const metadata: Metadata = {
   title: "Home 2",
   description:
-    "A classic Indian school landing page in navy and gold, for Gurukul School, Bengaluru. LKG to Class 12.",
+    "A classic Indian school landing page in navy and gold, for Gurukul School, Tadipatri. LKG to Class 12.",
   alternates: { canonical: "/designs/heritage/" },
 };
 
 export default function HeritagePage() {
   return (
     <div className={styles.heritage}>
-      <TopHeader className={styles.heritageUtility} />
-      <DesignHeader variant="heritage" />
       <main id="main">
         <section className={styles.heritageHero}>
           <Photo {...images.classroom} priority sizes="100vw" />
           <div className={styles.heritageOverlay} />
           <div className={styles.wrap}>
             <span className={styles.kicker}>
-              AN INDIAN EDUCATION. A WORLD OF POSSIBILITY.
+              A thoughtful school journey here in Tadipatri.
             </span>
-            <h1>
-              Strong roots.
-              <br />
-              <em>Limitless futures.</em>
+            <h1 className={styles.homeHeroTitle}>
+              <span>Gurukul Next Gen</span>{" "}
+              <span className={styles.homeHeroProgramme}>
+                English (LSRW Skills),
+              </span>{" "}
+              <span className={styles.homeHeroProgramme}>Robotics &amp; AI</span>{" "}
+              <em>School of New “ERA”</em>
             </h1>
-            <p>
-              Knowledge gives them direction.
-              <br />
-              Values give them strength.
-              <br />A thoughtful school journey, here in Bengaluru.
-            </p>
+            <ul className={styles.homeHeroHighlights}>
+              <li>
+                Future-ready education with English skills, Robotics &amp; AI
+              </li>
+              <li>
+                Future-ready personality development with core values, discipline
+                and life skills
+              </li>
+              <li>Preparing students to build tomorrow</li>
+            </ul>
             <p className={styles.admissionsNotice}>
-              <strong>Admissions Open 2026–2027</strong>
+              <strong>Admissions Open {school.admissionsYear}</strong>
             </p>
             <div className={styles.heroButtons}>
               <a href="#admissions" className={styles.primaryButton}>
                 Book an admission <ArrowUpRight size={17} />
               </a>
               <a
-                href="tel:+919059056013"
+                href={school.phoneHref}
                 className={`${styles.primaryButton} ${styles.heroCall}`}
               >
                 Call us <Phone size={15} />
@@ -76,7 +80,6 @@ export default function HeritagePage() {
           </div>
         </section>
         <SchoolHighlightsTicker />
-        <SchoolStatistics />
         <div className={styles.heritagePillars}>
           <div className={styles.wrap}>
             {[
@@ -107,6 +110,8 @@ export default function HeritagePage() {
           </div>
         </div>
         <HeritageAbout />
+        <SchoolStatistics />
+        <SchoolLeadership />
         <section
           className={`${styles.section} ${styles.grove} ${styles.landingLife}`}
           id="life"
@@ -140,12 +145,11 @@ export default function HeritagePage() {
           </div>
         </section>
         <SchoolWhyChooseUs />
-        <SchoolLeadership />
+        <AcademicFramework />
         <HeritageLearning />
         <EnrichmentProgrammes />
         <UpdatesBoard preview />
         <LandingGallery />
-        <HeritageAdmissions />
       </main>
       <AdmissionsPopup />
     </div>

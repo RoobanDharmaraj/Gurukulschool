@@ -25,6 +25,7 @@ const greeting: Message = { id: 0, role: "assistant", text: knowledge.welcome };
 
 export function SchoolChatbot() {
   const [open, setOpen] = useState(false);
+  const [keyboardOpen, setKeyboardOpen] = useState(false);
   const [draft, setDraft] = useState("");
   const [messages, setMessages] = useState<Message[]>([greeting]);
   const launcher = useRef<HTMLButtonElement>(null);
@@ -40,6 +41,41 @@ export function SchoolChatbot() {
   useEffect(() => {
     if (open && log.current) log.current.scrollTop = log.current.scrollHeight;
   }, [messages, open]);
+
+  useEffect(() => {
+    if (!open) {
+      setKeyboardOpen(false);
+      return;
+    }
+
+    const root = document.documentElement;
+    const viewport = window.visualViewport;
+    const syncViewport = () => {
+      const visibleHeight = viewport?.height ?? window.innerHeight;
+      const viewportTop = viewport?.offsetTop ?? 0;
+      const keyboardOffset = Math.max(
+        0,
+        window.innerHeight - visibleHeight - viewportTop,
+      );
+
+      root.style.setProperty("--chat-viewport-height", `${visibleHeight}px`);
+      root.style.setProperty("--chat-keyboard-offset", `${keyboardOffset}px`);
+      setKeyboardOpen(keyboardOffset > 100);
+    };
+
+    syncViewport();
+    viewport?.addEventListener("resize", syncViewport);
+    viewport?.addEventListener("scroll", syncViewport);
+    window.addEventListener("resize", syncViewport);
+
+    return () => {
+      viewport?.removeEventListener("resize", syncViewport);
+      viewport?.removeEventListener("scroll", syncViewport);
+      window.removeEventListener("resize", syncViewport);
+      root.style.removeProperty("--chat-viewport-height");
+      root.style.removeProperty("--chat-keyboard-offset");
+    };
+  }, [open]);
 
   function close() {
     setOpen(false);
@@ -66,7 +102,19 @@ export function SchoolChatbot() {
   }
 
   return (
-    <div className={styles.widget}>
+    <div
+      className={`${styles.widget} ${open ? styles.open : ""} ${
+        keyboardOpen ? styles.keyboardOpen : ""
+      }`}
+    >
+      {open && (
+        <button
+          type="button"
+          className={styles.backdrop}
+          aria-label="Close school chatbot"
+          onClick={close}
+        />
+      )}
       {open && (
         <section
           id={`${id}-panel`}

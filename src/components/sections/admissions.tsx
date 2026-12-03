@@ -2,7 +2,11 @@ import Link from "next/link";
 import { AdmissionForm } from "@/components/forms/admission-form";
 import { ArrowUpRight, Leaf, MapPin } from "@/components/ui/icon";
 
-export function Admissions() {
+export function Admissions({
+  detailsHref = "/admissions/",
+}: {
+  detailsHref?: string;
+}) {
   return (
     <section className="section admissions-section" id="admissions">
       <div className="container admissions-layout">
@@ -39,10 +43,10 @@ export function Admissions() {
               <Leaf size={18} /> A learning journey from LKG to Class 12
             </span>
             <span>
-              <MapPin size={18} /> Rooted in Bengaluru
+              <MapPin size={18} /> Rooted in Tadipatri
             </span>
           </div>
-          <Link href="/admissions/" className="text-link">
+          <Link href={detailsHref} className="text-link">
             How admissions work <ArrowUpRight size={17} />
           </Link>
           <p className="admissions-note">

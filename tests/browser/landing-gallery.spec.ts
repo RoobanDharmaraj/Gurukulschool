@@ -3,7 +3,7 @@ import { mkdir } from "node:fs/promises";
 
 test.beforeEach(async ({ page }) => {
   await page.addInitScript(() =>
-    sessionStorage.setItem("admissions-popup-2026-2027", "shown"),
+    sessionStorage.setItem("admissions-popup-2027-2028", "shown"),
   );
 });
 
@@ -113,7 +113,11 @@ test("landing gallery replaces the family section and fits the viewport", async 
     );
   }
   await expect(page.locator("#families")).toHaveCount(0);
-  await expect(page.locator("#leadership li")).toHaveCount(2);
+  await expect(page.locator("#leadership li h3")).toHaveText([
+    "G. Trilochana Reddy",
+    "P Satish Kumar Reddy",
+    "T. Vivekananda Reddy",
+  ]);
   await expect(page.locator("#school-statistics dt")).toHaveCount(4);
   await expect(page.locator("#school-updates article")).toHaveCount(5);
   expect(

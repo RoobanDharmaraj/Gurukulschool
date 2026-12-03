@@ -14,9 +14,7 @@ import {
   Sparkles,
   Sun,
 } from "lucide-react";
-import { DesignHeader } from "@/components/landing-pages/design-header";
 import {
-  AdmissionCta,
   Photo,
   StageCards,
 } from "@/components/landing-pages/shared";
@@ -26,19 +24,18 @@ import styles from "@/components/landing-pages/landing-pages.module.css";
 export const metadata: Metadata = {
   title: "Home 4",
   description:
-    "A warm and playful Indian school landing page for Gurukul School, Bengaluru, from LKG to Class 12.",
+    "A warm and playful Indian school landing page for Gurukul School, Tadipatri, from LKG to Class 12.",
   alternates: { canonical: "/designs/bloom/" },
 };
 export default function BloomPage() {
   return (
     <div className={styles.bloom}>
-      <DesignHeader variant="bloom" />
       <main id="main">
         <section className={`${styles.wrap} ${styles.bloomHero}`}>
           <div>
             <span className={styles.bloomHello}>
               <Sun size={20} />
-              NAMASKARA, BENGALURU!
+              NAMASKARA, TADIPATRI!
             </span>
             <h1>
               Little steps.
@@ -146,16 +143,6 @@ export default function BloomPage() {
           </div>
         </section>
         <SchoolFamilies variant="bloom" />
-        <AdmissionCta
-          eyebrow="A LITTLE HELLO. A LOVELY BEGINNING."
-          title={
-            <>
-              Let’s grow something
-              <br />
-              <span>wonderful, together.</span>
-            </>
-          }
-        />
       </main>
     </div>
   );

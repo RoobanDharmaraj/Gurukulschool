@@ -7,7 +7,7 @@ import { SchoolDay } from "@/components/sections/school-day";
 export const metadata: Metadata = {
   title: "Life at Gurukul",
   description:
-    "Discover a vision for school life at Gurukul, Bengaluru: learning, creativity, books and outdoor exploration.",
+    "Discover a vision for school life at Gurukul, Tadipatri: learning, creativity, books and outdoor exploration.",
   alternates: { canonical: "/campus/" },
 };
 export default function CampusPage() {
