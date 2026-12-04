@@ -16,6 +16,7 @@ import { SchoolLogo } from "@/components/ui/school-logo";
 import styles from "./landing-pages.module.css";
 
 const scholarshipHref = "/scholarship/";
+const scholarshipLabel = "Scholarship Test";
 
 export function DesignHeader({
   variant,
@@ -69,7 +70,7 @@ export function DesignHeader({
             href={scholarshipHref}
             aria-current={currentPath === scholarshipHref ? "page" : undefined}
           >
-            Scholarship <ArrowUpRight size={16} aria-hidden="true" />
+            {scholarshipLabel} <ArrowUpRight size={16} aria-hidden="true" />
           </Link>
         </div>
         <button
@@ -108,7 +109,7 @@ export function DesignHeader({
             aria-current={currentPath === scholarshipHref ? "page" : undefined}
             onClick={() => setOpen(false)}
           >
-            Scholarship <ArrowUpRight size={16} aria-hidden="true" />
+            {scholarshipLabel} <ArrowUpRight size={16} aria-hidden="true" />
           </Link>
         </nav>
       )}

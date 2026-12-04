@@ -188,7 +188,7 @@ test("navigation works on its intended viewport", async ({
 
   if (mobile) await menuButton.click();
   const scholarship = (mobile ? navigation : page.locator("header"))
-    .getByRole("link", { name: "Scholarship", exact: true });
+    .getByRole("link", { name: "Scholarship Test", exact: true });
   await expect(scholarship).toHaveAttribute("href", "/scholarship/");
   await scholarship.click();
   await expect(page).toHaveURL("/scholarship/");
