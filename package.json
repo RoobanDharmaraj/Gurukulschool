@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsx scripts/dev.ts",
-    "build": "next build && node scripts/build-worker.mjs",
+    "build": "next build --webpack && node scripts/build-worker.mjs",
     "start": "tsx scripts/dev.ts --production",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts",
